@@ -1,5 +1,5 @@
 {
-  "verified": "2026-11-27",
+  "verified": "2026-11-28",
   "competitions": [
     {
       "id": "ligue2",
@@ -295,7 +295,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 9e journée",
+      "as_of": "Après la 9e journée (avant les matchs de la 10e journée des 28-29/11)",
       "verified": true,
       "rows": [
         {
@@ -616,7 +616,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 11e journée (avant les matchs de la 12e journée du 27/11)",
+      "as_of": "Après la 11e journée (avant les matchs de la 12e journée des 27-29/11)",
       "verified": true,
       "rows": [
         {
@@ -938,7 +938,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 7e journée (avant Tours – Montpellier du 26/11)",
+      "as_of": "Après la 7e journée (avant les matchs de la 8e journée des 26 et 28/11)",
       "verified": true,
       "rows": [
         {
@@ -1139,7 +1139,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 21/11/2026 (8e journée complète)",
+      "as_of": "Au 21/11/2026 (8e journée complète, avant la 9e journée du 28/11)",
       "verified": true,
       "rows": [
         {
