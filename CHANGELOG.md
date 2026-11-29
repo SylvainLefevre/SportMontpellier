@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-11-29 · Classements (passage du soir)
+
+Clé `verified` au 29/11.
+- Top 14 : classement mis à jour après la 10e journée, hors Clermont – Toulon du 29/11. Deux tableaux concordants (https://itsrugby.fr/competitions/top-14/ ; https://www.rugbyscope.fr/top-14/classement/) : Toulouse, Pau, Bordeaux-Bègles 32 pts, Lyon 28, Montpellier 5e (27 pts, était 3e) après sa défaite 40-10 à Bordeaux-Bègles. Clermont 40-14 Toulon le 29/11 (https://www.rugbyscope.fr/top-14-clermont-corrige-toulon-et-met-fin-a-la-belle-serie-varoise/ ; https://vibrez-rugby.com/clermont-toulon-en-direct-3/), pas encore intégré dans les tableaux ; Montpellier reste 5e quoi qu'il arrive.
+- Starligue : classement mis à jour après la 12e journée complète (Dunkerque 20-33 Paris, https://sports-infos-nord-de-france.fr/handball-usdk-tient-le-choc-une-mi-temps-contre-paris-saint-germain-psg/ ; Saran 37-35 Caen, https://www.playmakerstats.com/match/2026-11-29-saran-hb-caen-hb/12294505). Tableaux concordants : https://www.usdk.fr/lidl-starligue/classement/ ; https://www.teamchambe.com/equipe-premiere/classement/ (https://hbcnantes.com/equipe-professionnelle/classement/ encore sans Dunkerque – Paris et Saran – Caen). Montpellier 3e (18 pts), sans changement de rang.
+- Division 2 hockey : classement mis à jour au 28/11 (9e journée complète : Clermont-Ferrand 3-5 Montpellier, Toulon 7-5 Mulhouse, Roanne 6-3 HCMP, Dijon 4-5 a.p. Annecy, https://www.hockeyfrance.com/competitions/2026/11/28/d2-j9-resultats-deux-changements-de-leaders/). Tableaux concordants : https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements/ ; https://hccalessangliers.fr/ (mis à jour le 29/11). Montpellier passe 1er (22 pts en 9 matchs, était 2e), devant Clermont-Ferrand (20 pts en 8).
+- Ligue A volley : 8e journée terminée le 28/11 (Toulouse 3-0 Paris, Plessis-Robinson 0-3 Saint-Nazaire, Tourcoing 2-3 Poitiers, Sète 2-3 Narbonne, Chaumont 2-3 Cannes, Royan 1-3 Nice ; Tours 3-2 Montpellier le 26/11). Un seul tableau complet après 8 journées (https://spikelive.fr/ligue/lam : Montpellier 9e, 7 pts), cohérent avec le recalcul et avec l'extrait rangs 4 à 8 de https://scores24.live/fr/volleyball/m-28-11-2026-tourcoing-lille-metropole-stade-poitevin-poitiers-prediction ; 365Scores, scores24 (page classement), Eurosport et volleybox inaccessibles. Pas de deuxième tableau complet : classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts), `as_of` précisé.
+- Ligue 2 (Coupe de France ce week-end, 14e journée le 05/12), Champions Cup (décembre), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12) : sans changement.
+
 ## 2026-11-28 · Classements (passage du soir)
 
 Clé `verified` au 28/11 ; aucune ligne modifiée, `as_of` précisés (Top 14, Starligue, Ligue A volley, Division 2 hockey).

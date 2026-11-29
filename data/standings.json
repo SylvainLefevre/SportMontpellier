@@ -1,5 +1,5 @@
 {
-  "verified": "2026-11-28",
+  "verified": "2026-11-29",
   "competitions": [
     {
       "id": "ligue2",
@@ -295,20 +295,20 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 9e journée (avant les matchs de la 10e journée des 28-29/11)",
+      "as_of": "Après la 10e journée, avant Clermont – Toulon du 29/11 (40-14, pas encore intégré par deux sources)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Stade Toulousain",
           "values": [
-            9,
+            10,
             7,
             0,
-            2,
-            277,
-            209,
-            "+68",
+            3,
+            299,
+            244,
+            "+55",
             32
           ]
         },
@@ -316,46 +316,74 @@
           "rank": 2,
           "team": "Section Paloise",
           "values": [
-            9,
+            10,
             7,
             0,
-            2,
-            356,
-            262,
-            "+94",
-            31
+            3,
+            383,
+            291,
+            "+92",
+            32
           ]
         },
         {
           "rank": 3,
-          "team": "Montpellier",
+          "team": "Bordeaux-Bègles",
           "values": [
-            9,
-            6,
+            10,
+            7,
             0,
             3,
-            273,
-            168,
-            "+105",
-            27
+            313,
+            217,
+            "+96",
+            32
           ]
         },
         {
           "rank": 4,
-          "team": "Bordeaux-Bègles",
+          "team": "Lyon (LOU)",
           "values": [
-            9,
+            10,
             6,
             0,
-            3,
-            273,
-            207,
-            "+66",
-            27
+            4,
+            326,
+            297,
+            "+29",
+            28
           ]
         },
         {
           "rank": 5,
+          "team": "Montpellier",
+          "values": [
+            10,
+            6,
+            0,
+            4,
+            283,
+            208,
+            "+75",
+            27
+          ]
+        },
+        {
+          "rank": 6,
+          "team": "Stade Rochelais",
+          "values": [
+            10,
+            6,
+            0,
+            4,
+            243,
+            244,
+            "-1",
+            26
+          ]
+        },
+        {
+          "rank": 7,
           "team": "Toulon",
           "values": [
             9,
@@ -369,63 +397,49 @@
           ]
         },
         {
-          "rank": 6,
-          "team": "Lyon (LOU)",
-          "values": [
-            9,
-            5,
-            0,
-            4,
-            291,
-            275,
-            "+16",
-            24
-          ]
-        },
-        {
-          "rank": 7,
-          "team": "Stade Rochelais",
-          "values": [
-            9,
-            5,
-            0,
-            4,
-            209,
-            221,
-            "-12",
-            22
-          ]
-        },
-        {
           "rank": 8,
           "team": "Bayonne",
           "values": [
-            9,
-            4,
+            10,
+            5,
             0,
             5,
-            249,
-            286,
-            "-37",
-            20
+            290,
+            298,
+            "-8",
+            25
           ]
         },
         {
           "rank": 9,
           "team": "Stade Français",
           "values": [
-            9,
+            10,
             4,
-            0,
+            1,
             5,
-            221,
-            241,
+            249,
+            269,
             "-20",
-            19
+            21
           ]
         },
         {
           "rank": 10,
+          "team": "Racing 92",
+          "values": [
+            10,
+            4,
+            0,
+            6,
+            249,
+            308,
+            "-59",
+            19
+          ]
+        },
+        {
+          "rank": 11,
           "team": "Clermont",
           "values": [
             9,
@@ -439,30 +453,16 @@
           ]
         },
         {
-          "rank": 11,
-          "team": "Racing 92",
-          "values": [
-            9,
-            3,
-            0,
-            6,
-            220,
-            281,
-            "-61",
-            15
-          ]
-        },
-        {
           "rank": 12,
           "team": "Perpignan",
           "values": [
-            9,
+            10,
             3,
             0,
-            6,
-            249,
-            325,
-            "-76",
+            7,
+            272,
+            359,
+            "-87",
             15
           ]
         },
@@ -470,13 +470,13 @@
           "rank": 13,
           "team": "Castres",
           "values": [
-            9,
+            10,
             3,
             0,
-            6,
-            180,
-            260,
-            "-80",
+            7,
+            192,
+            301,
+            "-109",
             14
           ]
         },
@@ -484,26 +484,21 @@
           "rank": 14,
           "team": "Vannes",
           "values": [
-            9,
+            10,
             2,
-            0,
+            1,
             7,
-            192,
-            264,
+            220,
+            292,
             "-72",
-            9
+            11
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://rugbypass.com/top-14/standings",
-        "https://www.ski-nordique.net/?id=6752689",
-        "https://www.staderochelais.com/les-equipes/equipe-premiere/classement-top-14",
-        "https://sports.orange.fr/rugby/top-14/classement-equipes.html",
-        "https://top14.lnr.fr/actualite/j9-de-top-14-le-rc-vannes-domine-face-a-l-union-bordeaux-begles-23-14",
-        "https://www.allrugby.com/saison-2026-2027/matchs/la-rochelle-bayonne-26065.html",
-        "https://vibrez-rugby.com/la-rochelle-bayonne-en-direct-3/"
+        "https://itsrugby.fr/competitions/top-14/",
+        "https://www.rugbyscope.fr/top-14/classement/"
       ]
     },
     {
@@ -616,62 +611,62 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 11e journée (avant les matchs de la 12e journée des 27-29/11)",
+      "as_of": "Après la 12e journée",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Paris",
           "values": [
-            11,
-            11,
+            12,
+            12,
             0,
             0,
-            391,
-            300,
-            "+91",
-            22
+            424,
+            320,
+            "+104",
+            24
           ]
         },
         {
           "rank": 2,
           "team": "Nantes",
           "values": [
+            12,
             11,
-            10,
             0,
             1,
-            401,
-            314,
-            "+87",
-            20
+            436,
+            344,
+            "+92",
+            22
           ]
         },
         {
           "rank": 3,
           "team": "Montpellier",
           "values": [
-            11,
-            7,
+            12,
+            8,
             2,
             2,
-            359,
-            325,
-            "+34",
-            16
+            391,
+            352,
+            "+39",
+            18
           ]
         },
         {
           "rank": 4,
           "team": "Nîmes",
           "values": [
-            11,
+            12,
             8,
             0,
-            3,
-            366,
-            356,
-            "+10",
+            4,
+            396,
+            391,
+            "+5",
             16
           ]
         },
@@ -679,153 +674,153 @@
           "rank": 5,
           "team": "Limoges",
           "values": [
-            11,
+            12,
             7,
-            0,
+            1,
             4,
-            369,
-            330,
+            399,
+            360,
             "+39",
-            14
+            15
           ]
         },
         {
           "rank": 6,
           "team": "Tremblay",
           "values": [
-            11,
-            6,
+            12,
+            7,
             1,
             4,
-            371,
-            355,
-            "+16",
-            13
+            401,
+            381,
+            "+20",
+            15
           ]
         },
         {
           "rank": 7,
-          "team": "Caen",
+          "team": "Aix",
           "values": [
-            11,
+            12,
             6,
             0,
-            5,
-            321,
-            357,
-            "-36",
+            6,
+            386,
+            375,
+            "+11",
             12
           ]
         },
         {
           "rank": 8,
-          "team": "Aix",
+          "team": "Caen",
           "values": [
-            11,
-            5,
+            12,
+            6,
             0,
             6,
             356,
-            348,
-            "+8",
-            10
+            394,
+            "-38",
+            12
           ]
         },
         {
           "rank": 9,
-          "team": "Toulouse",
+          "team": "Saran",
           "values": [
-            11,
+            12,
             5,
-            0,
+            1,
             6,
-            326,
-            329,
-            "-3",
-            10
+            366,
+            385,
+            "-19",
+            11
           ]
         },
         {
           "rank": 10,
-          "team": "Saran",
+          "team": "Toulouse",
           "values": [
-            11,
-            4,
-            1,
-            6,
-            329,
-            350,
-            "-21",
-            9
+            12,
+            5,
+            0,
+            7,
+            352,
+            359,
+            "-7",
+            10
           ]
         },
         {
           "rank": 11,
           "team": "Saint-Raphaël",
           "values": [
-            11,
+            12,
             4,
-            0,
+            1,
             7,
-            329,
-            368,
+            359,
+            398,
             "-39",
-            8
+            9
           ]
         },
         {
           "rank": 12,
           "team": "Sélestat",
           "values": [
-            11,
+            12,
             3,
-            1,
+            2,
             7,
-            315,
-            344,
+            345,
+            374,
             "-29",
-            7
+            8
           ]
         },
         {
           "rank": 13,
-          "team": "Chartres",
+          "team": "Chambéry",
           "values": [
-            11,
+            12,
+            2,
             3,
-            1,
             7,
-            320,
-            361,
-            "-41",
+            383,
+            412,
+            "-29",
             7
           ]
         },
         {
           "rank": 14,
-          "team": "Chambéry",
+          "team": "Chartres",
           "values": [
-            11,
-            2,
-            2,
-            7,
-            353,
-            382,
-            "-29",
-            6
+            12,
+            3,
+            1,
+            8,
+            347,
+            391,
+            "-44",
+            7
           ]
         },
         {
           "rank": 15,
           "team": "Cesson-Rennes",
           "values": [
-            11,
+            12,
             1,
             1,
-            9,
-            325,
-            365,
-            "-40",
+            10,
+            352,
+            397,
+            "-45",
             3
           ]
         },
@@ -833,24 +828,21 @@
           "rank": 16,
           "team": "Dunkerque",
           "values": [
-            11,
+            12,
             1,
             1,
-            9,
-            272,
-            319,
-            "-47",
+            10,
+            292,
+            352,
+            "-60",
             3
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://hbcnantes.com/equipe-professionnelle/classement/",
         "https://www.usdk.fr/lidl-starligue/classement/",
-        "https://www.srvhb.com/lequipe-pro-classement/",
-        "https://www.lnh.fr/daikin-starligue/accueil",
-        "https://www.montpellierhandball.com/equipe-pro-masculine/calendrier-resultats/"
+        "https://www.teamchambe.com/equipe-premiere/classement/"
       ]
     },
     {
@@ -938,7 +930,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 7e journée (avant les matchs de la 8e journée des 26 et 28/11)",
+      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 pas encore confirmée par deux sources)",
       "verified": true,
       "rows": [
         {
@@ -1139,86 +1131,101 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 21/11/2026 (8e journée complète, avant la 9e journée du 28/11)",
+      "as_of": "Au 28/11/2026 (9e journée complète)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
-          "team": "Clermont-Ferrand",
+          "team": "Montpellier",
           "values": [
+            9,
             7,
-            6,
+            0,
             1,
-            0,
-            0,
-            47,
-            19,
-            "+28",
-            20
+            1,
+            36,
+            22,
+            "+14",
+            22
           ]
         },
         {
           "rank": 2,
-          "team": "Montpellier",
+          "team": "Clermont-Ferrand",
           "values": [
             8,
             6,
+            1,
             0,
             1,
-            1,
-            31,
-            19,
-            "+12",
-            19
+            50,
+            24,
+            "+26",
+            20
           ]
         },
         {
           "rank": 3,
           "team": "Roanne",
           "values": [
-            7,
-            4,
+            8,
+            5,
             0,
             1,
             2,
-            23,
-            17,
-            "+6",
-            13
+            29,
+            20,
+            "+9",
+            16
           ]
         },
         {
           "rank": 4,
           "team": "Annecy",
           "values": [
-            7,
+            8,
             3,
-            1,
+            2,
             0,
             3,
-            30,
-            24,
-            "+6",
-            11
+            35,
+            28,
+            "+7",
+            13
           ]
         },
         {
           "rank": 5,
-          "team": "HCMP",
+          "team": "Toulon",
           "values": [
-            7,
-            3,
-            1,
+            8,
+            4,
             0,
+            1,
             3,
-            36,
-            31,
-            "+5",
-            11
+            43,
+            47,
+            "-4",
+            13
           ]
         },
         {
           "rank": 6,
+          "team": "HCMP",
+          "values": [
+            8,
+            3,
+            1,
+            0,
+            4,
+            39,
+            37,
+            "+2",
+            11
+          ]
+        },
+        {
+          "rank": 7,
           "team": "Vaujany-Grenoble",
           "values": [
             7,
@@ -1233,37 +1240,7 @@
           ]
         },
         {
-          "rank": 7,
-          "team": "Toulon",
-          "values": [
-            7,
-            3,
-            0,
-            1,
-            3,
-            36,
-            42,
-            "-6",
-            10
-          ]
-        },
-        {
           "rank": 8,
-          "team": "Mulhouse",
-          "values": [
-            8,
-            2,
-            0,
-            0,
-            6,
-            26,
-            42,
-            "-16",
-            6
-          ]
-        },
-        {
-          "rank": 9,
           "team": "Toulouse-Blagnac",
           "values": [
             8,
@@ -1278,18 +1255,33 @@
           ]
         },
         {
+          "rank": 9,
+          "team": "Mulhouse",
+          "values": [
+            9,
+            2,
+            0,
+            0,
+            7,
+            31,
+            49,
+            "-18",
+            6
+          ]
+        },
+        {
           "rank": 10,
           "team": "Dijon",
           "values": [
-            8,
+            9,
             1,
             1,
-            0,
+            1,
             6,
-            26,
-            51,
-            "-25",
-            5
+            30,
+            56,
+            "-26",
+            6
           ]
         }
       ],
@@ -1297,7 +1289,7 @@
       "sources": [
         "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements/",
         "https://hccalessangliers.fr/",
-        "https://www.hockeyfrance.com/competitions/2026/11/21/d2-resultats-les-buts-etaient-au-rendez-vous/"
+        "https://www.hockeyfrance.com/competitions/2026/11/28/d2-j9-resultats-deux-changements-de-leaders/"
       ]
     }
   ]
