@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-11-30 · Classements (passage du soir)
+
+Clé `verified` au 30/11.
+- Top 14 : 10e journée complète avec Clermont 40-14 Toulon du 29/11. Deux tableaux concordants (https://itsrugby.fr/competitions/top-14/ ; https://www.rugbypass.com/top-14/standings/, identique à https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/). Clermont passe 10e (20 pts) devant le Racing 92 ; Toulon reste 7e (26 pts, 10 matchs). Montpellier 5e (27 pts), sans changement.
+- Ligue A volley : deux tableaux complets après la 8e journée, d'accord sur les points de toutes les équipes et sur Montpellier 9e (7 pts, sets 12-20), mais pas sur l'ordre des quatre équipes à 19 pts : https://spikelive.fr/ligue/lam (Cannes, Tours, Toulouse, Nice) contre https://www.ascannesvolley.com/calendrier/classement/ (Cannes, Nice, Toulouse, Tours, sans date). Troisième source introuvable ou périmée (365Scores encore à 7 matchs pour 12 équipes ; BetExplorer et Sofascore sans tableau ; Eurosport bloqué ; lnv.fr inaccessible). Classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts), `as_of` précisé.
+- Ligue 2 (14e journée le 05/12), Champions Cup (décembre), Starligue (13e journée à venir), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12), Division 2 hockey : aucun match de championnat le 30/11, sans changement.
+
 ## 2026-11-29 · Classements (passage du soir)
 
 Clé `verified` au 29/11.

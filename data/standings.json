@@ -1,5 +1,5 @@
 {
-  "verified": "2026-11-29",
+  "verified": "2026-11-30",
   "competitions": [
     {
       "id": "ligue2",
@@ -295,7 +295,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 10e journée, avant Clermont – Toulon du 29/11 (40-14, pas encore intégré par deux sources)",
+      "as_of": "Après la 10e journée",
       "verified": true,
       "rows": [
         {
@@ -386,13 +386,13 @@
           "rank": 7,
           "team": "Toulon",
           "values": [
-            9,
+            10,
             5,
             0,
-            4,
-            239,
-            197,
-            "+42",
+            5,
+            253,
+            237,
+            "+16",
             26
           ]
         },
@@ -426,6 +426,20 @@
         },
         {
           "rank": 10,
+          "team": "Clermont",
+          "values": [
+            10,
+            4,
+            0,
+            6,
+            261,
+            268,
+            "-7",
+            20
+          ]
+        },
+        {
+          "rank": 11,
           "team": "Racing 92",
           "values": [
             10,
@@ -436,20 +450,6 @@
             308,
             "-59",
             19
-          ]
-        },
-        {
-          "rank": 11,
-          "team": "Clermont",
-          "values": [
-            9,
-            3,
-            0,
-            6,
-            221,
-            254,
-            "-33",
-            16
           ]
         },
         {
@@ -498,7 +498,8 @@
       "note": "",
       "sources": [
         "https://itsrugby.fr/competitions/top-14/",
-        "https://www.rugbyscope.fr/top-14/classement/"
+        "https://www.rugbypass.com/top-14/standings/",
+        "https://www.rugbypass.com/fr/live/clermont-vs-toulon/table/"
       ]
     },
     {
@@ -930,7 +931,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 pas encore confirmée par deux sources)",
+      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 : deux tableaux complets, ordre des quatre premiers en désaccord)",
       "verified": true,
       "rows": [
         {
