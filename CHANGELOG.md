@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 2026-12-01 · Classements (passage du soir)
+
+Clé `verified` au 01/12 ; aucune ligne modifiée.
+- Ligue A volley : trois tableaux complets après la 8e journée, d'accord sur les points de toutes les équipes, mais aucun couple d'accord sur tout l'ordre : https://spikelive.fr/ligue/lam (Cannes, Tours, Toulouse, Nice … Montpellier 9e, Paris 10e), https://www.365scores.com/fr/volleyball/team/nice-vb-15924/standings (même haut de tableau, mais Paris 9e, Montpellier 10e), https://www.ascannesvolley.com/calendrier/classement/ (Cannes, Nice, Toulouse, Tours … Montpellier 9e). Classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts), `as_of` précisé. Au départage victoires puis ratio de sets, Montpellier serait 9e (7 pts, sets 12-20).
+- Ligue 2 (14e journée le 05/12), Top 14 (11e journée le 05/12), Champions Cup (décembre), Starligue (13e journée du 03 au 06/12, d'après https://www.betexplorer.com/handball/france/starligue/fixtures/), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12), Division 2 hockey (journée du samedi) : aucun match le 01/12, sans changement.
+
 ## 2026-11-30 · Classements (passage du soir)
 
 Clé `verified` au 30/11.
