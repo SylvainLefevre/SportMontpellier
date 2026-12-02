@@ -1,5 +1,22 @@
 # Journal des mises à jour
 
+## 2026-12-02 · Mise à jour hebdo
+
+Calendrier (`data/matches.json`, `verified` au 02/12)
+- Score : Montpellier 32-27 Cesson-Rennes (Starligue, 27/11), résultat relevé au passage du 27/11 — https://handnews.fr/2026/stl-j12-un-grand-desbonnet-sauve-montpellier-limoges-et-saint-raphael-prennent-un-point-les-resultats-de-la-soiree/ ; https://www.montpellierhandball.com/daikinstarligue-le-mhb-assure-lessentiel-face-a-cesson-rennes/
+- Vipers – Mulhouse (D2 hockey, 10e journée) : samedi 05/12 confirmé, horaire vide → 19h00 (`date_ok`/`time_ok` false → true) — https://www.montpellier-vipers.com/ (prochain match à domicile le 05/12 à 19h00) et https://www.montpellier-vipers.com/prochains-matchs-vipers/ ; https://oazis.app/evenements/montpellier-vs-mulhouse-episode-10-saison-reguliere-hockey (05/12, 19h, Végapolis).
+- MHR – Bayonne (Top 14, 13e journée, Boxing Day) : 26/12 → dimanche 27/12, horaire vide → 16h00, Canal+ Live (`date_ok`/`time_ok` false → true) — https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html (30/11) ; https://www.rugbyscope.fr/top-14-un-dimanche-de-rugby-xxl-voici-la-programmation-de-la-13e-journee/ (01/12).
+- Volley – Perugia (05/01) : 21h00 reconfirmé par https://www.sirsafetyperugia.it/cev/ (Montpellier – Perugia le 05/01 à 21h00) ; toujours une seule origine, calendrier de la poule absent de Wikipédia et de la CEV : `time_ok` reste false.
+- Vipers – Clermont-Ferrand (12/12) : 19h00 toujours selon le seul site de Clermont ; Vipers – Annecy (19/12) : date toujours selon le seul site du club (aucun horaire, ni chez Oazis ni chez Scorenco). Sans changement.
+- MHSC – Nantes (05/12, 14h00) : maintenu. https://www.livesoccertv.com/sr/match/montpellier-vs-nantes/3vg0n donne le samedi 05/12 ; https://www.matchendirect.fr/live-score/montpellier-nantes_46qwye36elmlnis31fgviw36c.html affiche encore le vendredi 04/12 à 20h00 (date de journée par défaut, non retenue).
+- Autres matchs des 6 prochaines semaines : sans changement (confirmés au passage du 25/11).
+
+Grands Prix (`data/gp.json`, `verified` au 02/12)
+- Abu Dhabi (04-06/12) : horaires reconfirmés sur https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq (EL1 09h30 UTC, EL2 13h00, EL3 10h30, qualifications 14h00, course 13h00), sans changement.
+- Saison 2027 (MotoGP Thaïlande 05-07/03, F1 Bahreïn 12-14/03) : horaires des sessions pas encore publiés.
+
+Classements (`data/standings.json`, `verified` au 02/12) : aucun match depuis le passage du 01/12 au soir, aucune ligne modifiée. Division 2 hockey recoupée avec https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9 (Montpellier 1er, 22 pts en 9 matchs). Ligue A volley : désaccord sur l'ordre des égalités après la 8e journée toujours non résolu (classement après la 7e journée conservé).
+
 ## 2026-12-01 · Classements (passage du soir)
 
 Clé `verified` au 01/12 ; aucune ligne modifiée.

@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "verified": "2026-11-25",
+  "verified": "2026-12-02",
   "matches": [
     {
       "date": "2026-08-08",
@@ -462,12 +462,11 @@
       "venue": "FDI Stadium (René-Bougnol)",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "32-27",
       "note": "",
       "sources": [
-        "https://www.montpellierhandball.com/",
-        "https://www.lnh.fr/daikin-starligue/accueil",
-        "https://www.montpellier-tourisme.fr/agenda/tout-l-agenda/handball-mhb-vs-cesson-rennes-montpellier-fr-6841786/"
+        "https://handnews.fr/2026/stl-j12-un-grand-desbonnet-sauve-montpellier-limoges-et-saint-raphael-prennent-un-point-les-resultats-de-la-soiree/",
+        "https://www.montpellierhandball.com/daikinstarligue-le-mhb-assure-lessentiel-face-a-cesson-rennes/"
       ]
     },
     {
@@ -505,16 +504,18 @@
     {
       "date": "2026-12-05",
       "sport": "hockey",
-      "time": "",
+      "time": "19h00",
       "opponent": "Mulhouse",
       "competition": "Division 2 · poule B",
       "venue": "Patinoire Végapolis",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "Date selon le seul site du club ; horaire non publié",
+      "note": "10e journée",
       "sources": [
-        "https://www.montpellier-vipers.com/prochains-matchs-vipers/"
+        "https://www.montpellier-vipers.com/",
+        "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
+        "https://oazis.app/evenements/montpellier-vs-mulhouse-episode-10-saison-reguliere-hockey"
       ]
     },
     {
@@ -614,19 +615,19 @@
       ]
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "sport": "rugby",
-      "time": "",
+      "time": "16h00",
       "opponent": "Bayonne",
       "competition": "Top 14",
       "venue": "",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "13e journée, samedi 26/12 selon la LNR (non encore programmée, jour et horaire à confirmer)",
+      "note": "13e journée (Boxing Day), programmée par la LNR le dimanche 27/12 à 16h00 (Canal+ Live)",
       "sources": [
-        "https://top14.lnr.fr/club/montpellier/calendrier-resultats",
-        "https://www.allrugby.com/saison-2026-2027/matchs/montpellier-bayonne-26093.html"
+        "https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html",
+        "https://www.rugbyscope.fr/top-14-un-dimanche-de-rugby-xxl-voici-la-programmation-de-la-13e-journee/"
       ]
     },
     {
