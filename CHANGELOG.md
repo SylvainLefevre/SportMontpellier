@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-02 · Classements (passage du soir)
+
+Clé `verified` déjà au 02/12 (passage hebdo) ; aucune ligne modifiée, `data/standings.json` inchangé.
+- Ligue A volley : https://www.365scores.com/fr/volleyball/team/nice-vb-15924/standings toujours après la 8e journée avec le même ordre que la veille (Cannes, Tours, Toulouse, Nice à 19 pts ; Paris 9e, Montpellier 10e à 7 pts) ; https://www.365scores.com/volleyball/team/montpellier-15921/standings encore à 7 matchs pour 13 équipes ; spikelive et ascannesvolley.com non consultables ce soir. Toujours pas deux tableaux d'accord sur tout l'ordre : classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts).
+- Starligue : aucun match les 01-02/12 ; la 13e journée débute le 03/12 (Cesson-Rennes – Saran, Toulouse – Dunkerque), Aix – Montpellier le 06/12 (https://www.betexplorer.com/handball/france/starligue/fixtures/). Sans changement.
+- Ligue 2 (14e journée le 05/12), Top 14 (11e journée le 05/12), Champions Cup (décembre), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12), Division 2 hockey (10e journée le 05/12) : aucun match le 02/12, sans changement.
+
 ## 2026-12-02 · Mise à jour hebdo
 
 Calendrier (`data/matches.json`, `verified` au 02/12)
