@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-03 · Classements (passage du soir)
+
+Clé `verified` au 03/12 ; aucune ligne modifiée.
+- Starligue : début de la 13e journée le 03/12 — Cesson-Rennes 30-32 Saran (https://www.flashscore.com/match/handball/cesson-rennes-zqEVKrVC/saran-nXkUoIFb/ ; https://handnews.fr/2026/stl-j13-saran-en-grande-forme-dunkerque-peut-nourrir-des-regrets/), Toulouse 31-30 Dunkerque (https://www.usdk.fr/live/ ; même article handnews). Pas encore intégrés dans les tableaux (https://www.usdk.fr/lidl-starligue/classement/ encore à 12 matchs ; https://www.365scores.com/no/handball/team/dunkerque-hb-8075/standings périmé ; https://www.betexplorer.com/handball/france/starligue/ sans les scores) : classement vérifié après la 12e journée conservé, `as_of` précisé. Montpellier reste 3e quoi qu'il arrive (Saran passerait à 13 pts, Toulouse à 12) ; Aix – Montpellier le 06/12.
+- Ligue A volley : désaccord sur l'ordre des égalités après la 8e journée toujours non résolu, aucune nouvelle source trouvée ; classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts).
+- Ligue 2 (14e journée le 05/12), Top 14 (11e journée le 05/12), Champions Cup (décembre), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12), Division 2 hockey (10e journée le 05/12) : aucun match le 03/12, sans changement.
+
 ## 2026-12-02 · Classements (passage du soir)
 
 Clé `verified` déjà au 02/12 (passage hebdo) ; aucune ligne modifiée, `data/standings.json` inchangé.
