@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-03",
+  "verified": "2026-12-04",
   "competitions": [
     {
       "id": "ligue2",
@@ -16,7 +16,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 13e journée",
+      "as_of": "Au 04/12/2026 (14e journée en cours : avant Dunkerque – Red Star et Saint-Étienne – Nancy du 05/12, Rodez – Reims du 07/12)",
       "verified": true,
       "rows": [
         {
@@ -51,18 +51,32 @@
           "rank": 3,
           "team": "Montpellier",
           "values": [
-            13,
+            14,
             7,
+            4,
             3,
-            3,
-            18,
-            10,
+            19,
+            11,
             "+8",
-            24
+            25
           ]
         },
         {
           "rank": 4,
+          "team": "Metz",
+          "values": [
+            14,
+            6,
+            5,
+            3,
+            25,
+            20,
+            "+5",
+            23
+          ]
+        },
+        {
+          "rank": 5,
           "team": "Reims",
           "values": [
             13,
@@ -76,35 +90,35 @@
           ]
         },
         {
-          "rank": 5,
-          "team": "Metz",
-          "values": [
-            13,
-            5,
-            5,
-            3,
-            22,
-            20,
-            "+2",
-            20
-          ]
-        },
-        {
           "rank": 6,
           "team": "Pau",
           "values": [
-            13,
+            14,
             6,
             2,
-            5,
-            17,
-            15,
-            "+2",
+            6,
+            20,
+            19,
+            "+1",
             20
           ]
         },
         {
           "rank": 7,
+          "team": "Annecy",
+          "values": [
+            14,
+            6,
+            2,
+            6,
+            21,
+            23,
+            "-2",
+            20
+          ]
+        },
+        {
+          "rank": 8,
           "team": "Red Star",
           "values": [
             13,
@@ -118,31 +132,17 @@
           ]
         },
         {
-          "rank": 8,
-          "team": "Annecy",
-          "values": [
-            13,
-            6,
-            1,
-            6,
-            18,
-            20,
-            "-2",
-            19
-          ]
-        },
-        {
           "rank": 9,
           "team": "Dijon",
           "values": [
-            13,
+            14,
             5,
-            3,
+            4,
             5,
             21,
             20,
             "+1",
-            18
+            19
           ]
         },
         {
@@ -161,6 +161,48 @@
         },
         {
           "rank": 11,
+          "team": "Guingamp",
+          "values": [
+            14,
+            5,
+            2,
+            7,
+            19,
+            22,
+            "-3",
+            17
+          ]
+        },
+        {
+          "rank": 12,
+          "team": "Boulogne",
+          "values": [
+            14,
+            3,
+            7,
+            4,
+            15,
+            13,
+            "+2",
+            16
+          ]
+        },
+        {
+          "rank": 13,
+          "team": "Nantes",
+          "values": [
+            14,
+            4,
+            4,
+            6,
+            16,
+            19,
+            "-3",
+            16
+          ]
+        },
+        {
+          "rank": 14,
           "team": "Rodez",
           "values": [
             13,
@@ -174,86 +216,44 @@
           ]
         },
         {
-          "rank": 12,
-          "team": "Nantes",
+          "rank": 15,
+          "team": "Laval",
           "values": [
-            13,
-            4,
+            14,
             3,
-            6,
-            15,
+            4,
+            7,
             18,
-            "-3",
-            15
-          ]
-        },
-        {
-          "rank": 13,
-          "team": "Guingamp",
-          "values": [
-            13,
-            4,
-            2,
-            7,
-            17,
-            21,
-            "-4",
-            14
-          ]
-        },
-        {
-          "rank": 14,
-          "team": "Boulogne",
-          "values": [
-            13,
-            2,
-            7,
-            4,
-            11,
-            10,
-            "+1",
+            26,
+            "-8",
             13
           ]
         },
         {
-          "rank": 15,
-          "team": "Laval",
+          "rank": 16,
+          "team": "Sochaux",
           "values": [
-            13,
-            3,
-            3,
-            7,
-            15,
-            23,
+            14,
+            2,
+            6,
+            6,
+            10,
+            18,
             "-8",
             12
           ]
         },
         {
-          "rank": 16,
+          "rank": 17,
           "team": "Clermont",
           "values": [
-            13,
+            14,
             1,
             8,
-            4,
-            13,
-            19,
-            "-6",
-            11
-          ]
-        },
-        {
-          "rank": 17,
-          "team": "Sochaux",
-          "values": [
-            13,
-            2,
             5,
-            6,
-            10,
-            18,
-            "-8",
+            13,
+            22,
+            "-9",
             11
           ]
         },
@@ -261,23 +261,23 @@
           "rank": 18,
           "team": "Grenoble",
           "values": [
-            13,
+            14,
             3,
             2,
-            8,
-            13,
-            23,
-            "-10",
+            9,
+            14,
+            25,
+            "-11",
             11
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://www.footmercato.net/france/ligue-2/classement",
-        "https://sports.orange.fr/football/ligue-2/classement-equipes.html",
-        "https://www.goal.com/fr/ligue-2/classement/4w7x0s5gfs5abasphlha5de8k",
-        "https://www.ski-nordique.net/ligue-2-20262027-classement-j13-lasse-simpose-a-reims-montpellier-chute-a-laval.6750727-72348.html"
+        "https://peuple-vert.fr/asse-actualite/multiplex-ligue-2-14e-journee-resultats-classement/",
+        "https://news.footeo.com/2026/12/04/ligue-2-metz-se-rapproche-du-podium-triple-de-boyer-a-boulogne-montpellier-accroche-par-nantes-19418",
+        "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468920.htm",
+        "https://sports.orange.fr/football/ligue-2/article/ligue-2-j14-nantes-accroche-montpellier-metz-enchaine-exclu-CNT000002ucGUQ.html"
       ]
     },
     {
@@ -612,7 +612,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 12e journée (13e journée en cours : Cesson-Rennes 30-32 Saran et Toulouse 31-30 Dunkerque du 03/12 pas encore intégrés)",
+      "as_of": "Après la 12e journée (13e journée en cours, pas encore intégrée : Cesson-Rennes 30-32 Saran et Toulouse 31-30 Dunkerque du 03/12, Limoges 37-35 Tremblay, Chartres 28-35 Nantes et Caen 29-27 Chambéry du 04/12 ; avant Aix – Montpellier du 06/12)",
       "verified": true,
       "rows": [
         {
@@ -931,7 +931,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 : trois tableaux complets d'accord sur les points, pas sur l'ordre des égalités)",
+      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 : tableaux d'accord sur les points, pas sur l'ordre des égalités ; 9e journée en cours du 03 au 05/12, dont Montpellier – Narbonne du 04/12)",
       "verified": true,
       "rows": [
         {

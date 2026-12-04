@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 2026-12-04 · Classements (passage du soir)
+
+Clé `verified` au 04/12.
+- Ligue 2 : 14e journée partielle du vendredi 04/12 intégrée — Montpellier 1-1 Nantes, Clermont 0-3 Metz, Grenoble 1-2 Guingamp, Dijon 0-0 Sochaux, Annecy 3-3 Laval, Boulogne 4-3 Pau. Deux tableaux complets concordants (ordre et points des 18 équipes) : https://peuple-vert.fr/asse-actualite/multiplex-ligue-2-14e-journee-resultats-classement/ ; https://news.footeo.com/2026/12/04/ligue-2-metz-se-rapproche-du-podium-triple-de-boyer-a-boulogne-montpellier-accroche-par-nantes-19418 ; scores recoupés par https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468920.htm et https://sports.orange.fr/football/ligue-2/article/ligue-2-j14-nantes-accroche-montpellier-metz-enchaine-exclu-CNT000002ucGUQ.html (peuple-vert donnait Annecy – Laval 3-2 dans ses résultats, mais son classement correspond au 3-3). Montpellier reste 3e (25 pts, 14 matchs) ; Metz passe 4e, Reims 5e. `as_of` : « Au 04/12/2026 », avant Dunkerque – Red Star, Saint-Étienne – Nancy (05/12) et Rodez – Reims (07/12). À noter pour le calendrier : MHSC – Nantes s'est joué le vendredi 04/12 à 20h00, et non le 05/12 à 14h00 comme dans `data/matches.json` (non modifié ici).
+- Starligue : suite de la 13e journée le 04/12 — Limoges 37-35 Tremblay, Chartres 28-35 Nantes, Caen 29-27 Chambéry (https://handnews.fr/2026/stl-caen-a-le-coeur-immense-limoges-revient-de-loin-et-nantes-deroule/). Journée incomplète, classement vérifié après la 12e journée conservé, `as_of` précisé. Montpellier reste 3e quoi qu'il arrive avant Aix – Montpellier (06/12) : Limoges passerait à 17 pts.
+- Ligue A volley : 9e journée en cours (03-05/12, dont Montpellier – Narbonne le 04/12, d'après https://events4you.app/competitions/volleyball/marmara-spike-league/) ; désaccord sur l'ordre des égalités après la 8e journée non résolu. Classement vérifié après la 7e journée conservé (Montpellier 11e, 6 pts), `as_of` précisé.
+- Top 14 (11e journée le 05/12), Champions Cup (décembre), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12), Division 2 hockey (10e journée le 05/12) : aucun match le 04/12, sans changement.
+
 ## 2026-12-03 · Classements (passage du soir)
 
 Clé `verified` au 03/12 ; aucune ligne modifiée.
