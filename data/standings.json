@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-04",
+  "verified": "2026-12-05",
   "competitions": [
     {
       "id": "ligue2",
@@ -16,35 +16,35 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 04/12/2026 (14e journée en cours : avant Dunkerque – Red Star et Saint-Étienne – Nancy du 05/12, Rodez – Reims du 07/12)",
+      "as_of": "Au 05/12/2026 (14e journée presque complète : avant Rodez – Reims du 07/12)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Saint-Étienne",
           "values": [
-            13,
+            14,
             10,
-            1,
+            2,
             2,
             26,
             11,
             "+15",
-            31
+            32
           ]
         },
         {
           "rank": 2,
           "team": "Nancy",
           "values": [
-            13,
+            14,
             9,
-            1,
+            2,
             3,
             18,
             9,
             "+9",
-            28
+            29
           ]
         },
         {
@@ -91,6 +91,20 @@
         },
         {
           "rank": 6,
+          "team": "Dunkerque",
+          "values": [
+            14,
+            6,
+            3,
+            5,
+            23,
+            21,
+            "+2",
+            21
+          ]
+        },
+        {
+          "rank": 7,
           "team": "Pau",
           "values": [
             14,
@@ -104,7 +118,7 @@
           ]
         },
         {
-          "rank": 7,
+          "rank": 8,
           "team": "Annecy",
           "values": [
             14,
@@ -118,21 +132,21 @@
           ]
         },
         {
-          "rank": 8,
+          "rank": 9,
           "team": "Red Star",
           "values": [
-            13,
+            14,
             6,
             2,
-            5,
-            16,
+            6,
             18,
-            "-2",
+            21,
+            "-3",
             20
           ]
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Dijon",
           "values": [
             14,
@@ -143,20 +157,6 @@
             20,
             "+1",
             19
-          ]
-        },
-        {
-          "rank": 10,
-          "team": "Dunkerque",
-          "values": [
-            13,
-            5,
-            3,
-            5,
-            20,
-            19,
-            "+1",
-            18
           ]
         },
         {
@@ -274,10 +274,11 @@
       ],
       "note": "",
       "sources": [
-        "https://peuple-vert.fr/asse-actualite/multiplex-ligue-2-14e-journee-resultats-classement/",
-        "https://news.footeo.com/2026/12/04/ligue-2-metz-se-rapproche-du-podium-triple-de-boyer-a-boulogne-montpellier-accroche-par-nantes-19418",
-        "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-468920.htm",
-        "https://sports.orange.fr/football/ligue-2/article/ligue-2-j14-nantes-accroche-montpellier-metz-enchaine-exclu-CNT000002ucGUQ.html"
+        "https://sports.orange.fr/football/ligue-2/classement-equipes.html",
+        "https://news.maxifoot.fr/ligue-2/le-classement-provisoire-foot-468966.htm",
+        "https://www.foot01.com/ligue2/l2-programme-tv-et-resultats-de-la-14e-journee-332629",
+        "https://news.footeo.com/2026/12/05/asse-nancy-0-0-pas-de-vainqueur-dans-le-choc-au-sommet-ian-cathro-expulse-19490",
+        "https://www.footmercato.net/a5849639826207165776-ligue-2-mene-2-0-dunkerque-realise-une-remontada-spectaculaire-face-au-red-star"
       ]
     },
     {
@@ -295,7 +296,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 10e journée",
+      "as_of": "Après la 10e journée (11e journée en cours, pas encore intégrée : Montpellier 45-25 La Rochelle avec le bonus offensif et cinq autres matchs du 05/12 ; avant Toulon – Bordeaux-Bègles du 06/12)",
       "verified": true,
       "rows": [
         {
@@ -612,7 +613,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 12e journée (13e journée en cours, pas encore intégrée : Cesson-Rennes 30-32 Saran et Toulouse 31-30 Dunkerque du 03/12, Limoges 37-35 Tremblay, Chartres 28-35 Nantes et Caen 29-27 Chambéry du 04/12 ; avant Aix – Montpellier du 06/12)",
+      "as_of": "Après la 12e journée (13e journée en cours, pas encore intégrée : Cesson-Rennes 30-32 Saran et Toulouse 31-30 Dunkerque du 03/12, Limoges 37-35 Tremblay, Chartres 28-35 Nantes et Caen 29-27 Chambéry du 04/12, Saint-Raphaël 30-35 Nîmes du 05/12 ; avant Aix – Montpellier et Sélestat – Paris du 06/12)",
       "verified": true,
       "rows": [
         {
@@ -931,7 +932,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 7e journée (8e journée des 26 et 28/11 : tableaux d'accord sur les points, pas sur l'ordre des égalités ; 9e journée en cours du 03 au 05/12, dont Montpellier – Narbonne du 04/12)",
+      "as_of": "Après la 7e journée (8e et 9e journées jouées : tableaux d'accord sur les points, pas sur l'ordre des égalités ; Montpellier 3-1 Narbonne le 04/12)",
       "verified": true,
       "rows": [
         {
@@ -1132,7 +1133,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 28/11/2026 (9e journée complète)",
+      "as_of": "Au 28/11/2026 (9e journée complète ; 10e journée du 05/12, dont Montpellier – Mulhouse, pas encore intégrée)",
       "verified": true,
       "rows": [
         {
