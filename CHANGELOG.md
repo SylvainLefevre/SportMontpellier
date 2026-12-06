@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-12-06 · Classements (passage du soir)
+
+Clé `verified` au 06/12.
+- Top 14 : 11e journée intégrée sauf Toulon – Bordeaux-Bègles (20-6, bonus offensif pour Toulon, joué ce soir d'après https://www.rugbyscope.fr/top-14-toulon-domine-bordeaux-begles-et-integre-le-top-6/, absent des tableaux). https://itsrugby.fr/competitions/top-14/ et https://sports.orange.fr/rugby/top-14/classement-equipes.html concordent ligne à ligne (ordre, points, PP/PC) ; https://www.rugbypass.com/fr/live/bordeaux-vs-toulon/table/ donne les mêmes points mais inverse Perpignan et Vannes (16 pts), ordre d'itsrugby/Orange confirmé par https://www.sudradio.fr/sport-rugby/rugby/top-14-pau-repond-a-toulouse-castres-senfonce-et-vannes-respire (Perpignan 12e, Vannes 13e). Montpellier passe de 5e à 4e (32 pts, à égalité avec Bordeaux-Bègles et Lyon). `as_of` : « Au 06/12/2026 », avant intégration de Toulon – Bordeaux-Bègles (Toulon devrait passer à 31 pts, Bordeaux-Bègles rester à 32).
+- Starligue : 13e journée terminée — Aix 33-29 Montpellier et Sélestat 26-35 Paris le 06/12 (https://handnews.fr/2026/stl-j13-aix-fait-tomber-montpellier-malgre-un-grand-desbonnet/ ; https://sports.orange.fr/plus-de-sport/handball/article/daikin-starligue-j13-le-psg-facile-montpellier-en-echec-exclu-CNT000002ue7Zz.html ; https://www.montpellierhandball.com/daikin-starligue-le-mhb-en-panne-dinspiration-a-aix/). https://www.usdk.fr/lidl-starligue/classement/ et https://www.teamchambe.com/equipe-premiere/classement/ concordent ligne à ligne. Montpellier reste 3e (18 pts), à égalité avec Nîmes 4e ; Aix monte 7e. `as_of` : « Après la 13e journée ».
+- Ligue A volley : https://spikelive.fr/ligue/lam et https://events4you.app/competitions/volleyball/marmara-spike-league/ concordent désormais sur l'ordre et les points des 14 équipes après la 9e journée (Chaumont 6e, Poitiers 7e ; Sète 10e, Paris 11e). Sets repris de https://www.365scores.com/volleyball/team/montpellier-15921/standings, cohérents avec les ratios de spikelive (365scores inverse encore Chaumont/Poitiers et Sète/Paris). Montpellier passe de 11e (classement après la 7e journée) à 9e (10 pts, 15-21). Note ajoutée sur l'égalité parfaite Sète – Paris.
+- Division 2 hockey : 10e journée du 05/12 — Montpellier 7-2 Mulhouse, Toulon 2-8 HCMP, Toulouse-Blagnac 3-7 Annecy, Dijon 2-6 Clermont-Ferrand (https://www.hockeyfrance.com/competitions/2026/12/05/d2-j10-resultats-hogly-prend-la-tete/). https://hccalessangliers.fr/classement-2/ et https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9 concordent ligne à ligne. Montpellier reste 1er (25 pts), Clermont-Ferrand 2e (23 pts, un match de moins). `as_of` : « Au 06/12/2026 ».
+- Ligue 2 (Rodez – Reims le 07/12), Champions Cup (décembre), Ligue des champions EHF (terminée), Ligue des champions CEV (08/12) : aucun match le 06/12, sans changement.
+
 ## 2026-12-05 · Classements (passage du soir)
 
 Clé `verified` au 05/12.
