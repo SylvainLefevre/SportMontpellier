@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-07 · Classements (passage du soir)
+
+Clé `verified` au 07/12.
+- Ligue 2 : 14e journée terminée — Rodez 0-1 Reims le 07/12 (but de Daramy, 31e). Classement complet à jour : https://peuple-vert.fr/asse-actualite/rodez-reims-0-1-resume-ligue-2/ ; il concorde ligne à ligne avec le classement vérifié de la veille (https://sports.orange.fr/football/ligue-2/classement-equipes.html) une fois le 0-1 appliqué, avec le haut de tableau de https://www.foot01.com/ligue2/l2-programme-tv-et-resultats-de-la-14e-journee-332629 (Reims 4e, 24 pts ; Metz 5e, 23 pts) et avec https://news.footeo.com/2026/12/07/rodez-reims-0-1-dans-le-brouillard-de-paul-lignon-daramy-offre-la-victoire-aux-remois-avant-de-sortir-blesse-19623 (Reims 4e à 24 pts, Rodez 14e à 16 pts). Montpellier reste 3e (25 pts) ; Reims passe 4e, Metz 5e. `as_of` : « Après la 14e journée ».
+- Top 14 : Toulon 20-6 Bordeaux-Bègles intégré (bonus offensif pour Toulon). Classement complet après la 11e journée sur https://www.ski-nordique.net/top-14-20262027-classement-apres-j11-pau-et-toulouse-en-tete-a-37-points-toulon-fait-tomber-lubb.6752689-72348.html ; il concorde (ordre, points, différences) avec le classement vérifié de la veille (itsrugby, Orange) une fois le match appliqué, et avec https://www.planete-rugby.com/20027-top-14-toulon-bat-bordeaux-begles-20-6-avec-le-bonus-et-remonte-a-la-6e-place/ et https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html (Bordeaux-Bègles 3e à 32 pts, Toulon 6e à 31 pts). Montpellier reste 4e (32 pts) ; Toulon passe 6e, La Rochelle 7e. `as_of` : « Après la 11e journée ».
+- Champions Cup (décembre), Starligue, Ligue des champions EHF (terminée), Ligue A volley, Ligue des champions CEV (08/12), Division 2 hockey : aucun match le 07/12, sans changement.
+
 ## 2026-12-06 · Classements (passage du soir)
 
 Clé `verified` au 06/12.

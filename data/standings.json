@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-06",
+  "verified": "2026-12-07",
   "competitions": [
     {
       "id": "ligue2",
@@ -16,7 +16,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 05/12/2026 (14e journée presque complète : avant Rodez – Reims du 07/12)",
+      "as_of": "Après la 14e journée",
       "verified": true,
       "rows": [
         {
@@ -63,6 +63,20 @@
         },
         {
           "rank": 4,
+          "team": "Reims",
+          "values": [
+            14,
+            6,
+            6,
+            2,
+            25,
+            16,
+            "+9",
+            24
+          ]
+        },
+        {
+          "rank": 5,
           "team": "Metz",
           "values": [
             14,
@@ -73,20 +87,6 @@
             20,
             "+5",
             23
-          ]
-        },
-        {
-          "rank": 5,
-          "team": "Reims",
-          "values": [
-            13,
-            5,
-            6,
-            2,
-            24,
-            16,
-            "+8",
-            21
           ]
         },
         {
@@ -205,13 +205,13 @@
           "rank": 14,
           "team": "Rodez",
           "values": [
-            13,
+            14,
             5,
             1,
-            7,
+            8,
             20,
-            24,
-            "-4",
+            25,
+            "-5",
             16
           ]
         },
@@ -274,11 +274,10 @@
       ],
       "note": "",
       "sources": [
+        "https://peuple-vert.fr/asse-actualite/rodez-reims-0-1-resume-ligue-2/",
         "https://sports.orange.fr/football/ligue-2/classement-equipes.html",
-        "https://news.maxifoot.fr/ligue-2/le-classement-provisoire-foot-468966.htm",
         "https://www.foot01.com/ligue2/l2-programme-tv-et-resultats-de-la-14e-journee-332629",
-        "https://news.footeo.com/2026/12/05/asse-nancy-0-0-pas-de-vainqueur-dans-le-choc-au-sommet-ian-cathro-expulse-19490",
-        "https://www.footmercato.net/a5849639826207165776-ligue-2-mene-2-0-dunkerque-realise-une-remontada-spectaculaire-face-au-red-star"
+        "https://news.footeo.com/2026/12/07/rodez-reims-0-1-dans-le-brouillard-de-paul-lignon-daramy-offre-la-victoire-aux-remois-avant-de-sortir-blesse-19623"
       ]
     },
     {
@@ -296,7 +295,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 06/12/2026 (11e journée sauf Toulon – Bordeaux-Bègles du 06/12, gagné 20-6 par Toulon avec le bonus offensif, pas encore intégré)",
+      "as_of": "Après la 11e journée",
       "verified": true,
       "rows": [
         {
@@ -331,13 +330,13 @@
           "rank": 3,
           "team": "Bordeaux-Bègles",
           "values": [
-            10,
+            11,
             7,
             0,
-            3,
-            313,
-            217,
-            "+96",
+            4,
+            319,
+            237,
+            "+82",
             32
           ]
         },
@@ -371,6 +370,20 @@
         },
         {
           "rank": 6,
+          "team": "Toulon",
+          "values": [
+            11,
+            6,
+            0,
+            5,
+            273,
+            243,
+            "+30",
+            31
+          ]
+        },
+        {
+          "rank": 7,
           "team": "Stade Rochelais",
           "values": [
             11,
@@ -380,20 +393,6 @@
             268,
             289,
             "-21",
-            26
-          ]
-        },
-        {
-          "rank": 7,
-          "team": "Toulon",
-          "values": [
-            10,
-            5,
-            0,
-            5,
-            253,
-            237,
-            "+16",
             26
           ]
         },
@@ -498,10 +497,11 @@
       ],
       "note": "",
       "sources": [
+        "https://www.ski-nordique.net/top-14-20262027-classement-apres-j11-pau-et-toulouse-en-tete-a-37-points-toulon-fait-tomber-lubb.6752689-72348.html",
         "https://itsrugby.fr/competitions/top-14/",
         "https://sports.orange.fr/rugby/top-14/classement-equipes.html",
-        "https://www.rugbypass.com/fr/live/bordeaux-vs-toulon/table/",
-        "https://www.rugbyscope.fr/top-14-toulon-domine-bordeaux-begles-et-integre-le-top-6/"
+        "https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html",
+        "https://www.planete-rugby.com/20027-top-14-toulon-bat-bordeaux-begles-20-6-avec-le-bonus-et-remonte-a-la-6e-place/"
       ]
     },
     {
