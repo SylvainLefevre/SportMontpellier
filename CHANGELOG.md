@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 2026-12-08 · Classements (passage du soir)
+
+Clé `verified` au 08/12. Aucun match des compétitions suivies le mardi 08/12 : classements inchangés.
+- Ligue A volley : 10e journée du 10 au 12/12 (Poitiers – Montpellier le 12/12) ; tableau de https://spikelive.fr/ligue/lam identique à celui du 07/12 (après la 9e journée).
+- Starligue : 14e journée à partir du 11/12 (https://www.usdk.fr/lidl-starligue/calendrier-resultats/), aucun match les 08 et 09/12.
+- Ligue des champions CEV : premiers matchs de poule le 09/12 (https://en.wikipedia.org/wiki/2026%E2%80%9327_CEV_Champions_League ; Montpellier en poule B avec Perugia, Ankara et Dinamo Bucarest), pas encore commencée.
+- Ligue 2, Top 14, Champions Cup, Ligue des champions EHF (terminée), Division 2 hockey : aucun match le 08/12, sans changement.
+
 ## 2026-12-07 · Classements (passage du soir)
 
 Clé `verified` au 07/12.
