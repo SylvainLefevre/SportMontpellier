@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "verified": "2026-12-02",
+  "verified": "2026-12-09",
   "matches": [
     {
       "date": "2026-08-08",
@@ -478,7 +478,7 @@
       "venue": "",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "3-1",
       "note": "",
       "sources": [
         "https://agenda.montpellier.fr/es/event/141268/mhsc-volley-ball-vs-narbonne",
@@ -486,19 +486,19 @@
       ]
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-04",
       "sport": "foot",
-      "time": "14h00",
+      "time": "20h00",
       "opponent": "Nantes",
       "competition": "Ligue 2",
       "venue": "Stade de la Mosson",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
-      "note": "14e journée, programmée par la LFP (beIN SPORTS 1)",
+      "score": "1-1",
+      "note": "14e journée, avancée par la LFP au vendredi 04/12 à 20h00 à la demande de la préfecture (beIN SPORTS 1)",
       "sources": [
-        "https://tribunenantaise.fr/actus-fcnantes/fc-nantes-la-programmation-du-choc-contre-montpellier-est-tombee/",
-        "https://sports.orange.fr/football/ligue-2/calendrier-resultats-14eme-journee.html"
+        "https://ligue1.com/fr/articles/l1_article_6148-",
+        "https://www.matchendirect.fr/live-score/montpellier-nantes_46qwye36elmlnis31fgviw36c.html"
       ]
     },
     {
@@ -510,7 +510,7 @@
       "venue": "Patinoire Végapolis",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "7-2",
       "note": "10e journée",
       "sources": [
         "https://www.montpellier-vipers.com/",
@@ -527,7 +527,7 @@
       "venue": "Septeo Stadium",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "45-25",
       "note": "11e journée, programmée par la LNR (Canal+ Sport)",
       "sources": [
         "https://top14.lnr.fr/club/montpellier/calendrier-resultats",
@@ -541,14 +541,14 @@
       "time": "20h00",
       "opponent": "Caen",
       "competition": "Starligue",
-      "venue": "",
+      "venue": "FDI Stadium (René-Bougnol)",
       "date_ok": true,
       "time_ok": true,
       "score": "",
-      "note": "14e journée, confirmée par le club (mention « provisoire » retirée)",
+      "note": "14e journée",
       "sources": [
-        "https://www.montpellierhandball.com/",
-        "https://www.betexplorer.com/handball/france/starligue/fixtures/"
+        "https://www.lnh.fr/daikin-starligue/calendriers/20262027/dsl/j14/montpellier/caen",
+        "https://www.montpellierhandball.com/equipe-pro-masculine/calendrier-resultats/"
       ]
     },
     {
@@ -559,11 +559,11 @@
       "competition": "Division 2 · poule B",
       "venue": "Patinoire Végapolis",
       "date_ok": true,
-      "time_ok": false,
+      "time_ok": true,
       "score": "",
-      "note": "11e journée. 19h00 selon le seul site de Clermont (horaire à recouper)",
+      "note": "11e journée",
       "sources": [
-        "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
+        "https://www.montpellier-vipers.com/",
         "https://hccalessangliers.fr/prochains-matchs/"
       ]
     },
@@ -581,6 +581,22 @@
       "sources": [
         "https://www.epcrugby.com/champions-cup/clubs/montpellier-herault-rugby/fixtures-results",
         "https://www.planetrugby.com/news/investec-champions-cup-2026-27-pool-fixtures"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "sport": "volley",
+      "time": "20h00",
+      "opponent": "Nice",
+      "competition": "Coupe de France",
+      "venue": "Palais des sports Chaban-Delmas",
+      "date_ok": true,
+      "time_ok": true,
+      "score": "",
+      "note": "Quart de finale",
+      "sources": [
+        "https://www.mhscvolley.com/",
+        "https://www.nicevolleyball.fr/"
       ]
     },
     {
@@ -609,9 +625,10 @@
       "date_ok": false,
       "time_ok": false,
       "score": "",
-      "note": "Date selon le seul site du club ; horaire non publié",
+      "note": "Date selon le site du club et Oazis (billetterie du club, même origine) ; horaire non publié (19h00 probable)",
       "sources": [
-        "https://www.montpellier-vipers.com/prochains-matchs-vipers/"
+        "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
+        "https://oazis.app/en/event/hockey-sur-glace-vipers-de-montpellier-chevaliers-du-lac-d"
       ]
     },
     {
@@ -633,17 +650,17 @@
     {
       "date": "2026-12-30",
       "sport": "volley",
-      "time": "20h00",
+      "time": "18h00",
       "opponent": "Sète",
       "competition": "Ligue A",
       "venue": "",
       "date_ok": true,
       "time_ok": true,
       "score": "",
-      "note": "",
+      "note": "Boxing Day",
       "sources": [
         "https://spikelive.fr/ligue/lam/journee/13",
-        "https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-sete-15919-15921-5712"
+        "https://www.mhscvolley.com/"
       ]
     },
     {
@@ -670,11 +687,11 @@
       "competition": "Ligue des champions",
       "venue": "",
       "date_ok": true,
-      "time_ok": false,
+      "time_ok": true,
       "score": "",
-      "note": "Horaire probable 21h00 (Perugia et DAZN Italie, sans doute même origine) ; 17h00 chez les agrégateurs (valeur par défaut probable) ; calendrier CEV pas encore publié",
+      "note": "Poule B",
       "sources": [
-        "https://www.sirsafetyperugia.it/cev/",
+        "https://www.mhscvolley.com/",
         "https://www.dazn.com/it-IT/news/volley/perugia-volley-20262027-calendario-rosa-e-dove-vedere-le-partite/1lrbw7imk82511dkvvavo3pn7n"
       ]
     },
@@ -776,17 +793,17 @@
     {
       "date": "2027-01-29",
       "sport": "foot",
-      "time": "",
+      "time": "20h00",
       "opponent": "Rodez",
       "competition": "Ligue 2",
       "venue": "Stade de la Mosson",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "Derby occitan. Date de la journée",
+      "note": "Derby occitan. 19e journée, programmée par la LFP le vendredi 29/01 à 20h00 (multiplex beIN SPORTS)",
       "sources": [
-        "https://www.liguesdefoot.fr/en/championnats/2026-2027/national/ligue-2.md",
-        "https://www.jds.fr/artistes/montpellier-hsc-12956_N"
+        "https://ligue1.com/fr/articles/l1_article_6163-programmation-tv-j19-l2-2627",
+        "https://antichambre.eu/ligue-2-la-programmation-de-la-19eme-journee-devoilee-asse-dunkerque-en-prime/"
       ]
     },
     {
@@ -840,16 +857,18 @@
     {
       "date": "2027-02-09",
       "sport": "volley",
-      "time": "",
+      "time": "19h30",
       "opponent": "Ziraat Bankası",
       "competition": "Ligue des champions",
       "venue": "",
-      "date_ok": false,
+      "date_ok": true,
       "time_ok": false,
       "score": "",
-      "note": "09/02 selon TheSportsDB et Fixtured (agrégateurs) ; calendrier CEV pas encore publié",
+      "note": "Poule B. 19h30 selon le club et JDS (agenda qui reprend sans doute le club) : horaire à recouper",
       "sources": [
-        "https://www.betexplorer.com/volleyball/team/montpellier/fq1HkrTS/fixtures/"
+        "https://www.mhscvolley.com/",
+        "https://www.thesportsdb.com/season/5616-cev-champions-league/2026-2027",
+        "https://www.jds.fr/montpellier/sports/matchs/montpellier-ziraat-bankasi-volley-ball-champions-league-1875345_A"
       ]
     },
     {
@@ -887,17 +906,17 @@
     {
       "date": "2027-02-17",
       "sport": "volley",
-      "time": "",
+      "time": "19h30",
       "opponent": "Dinamo Bucarest",
       "competition": "Ligue des champions",
       "venue": "",
-      "date_ok": false,
+      "date_ok": true,
       "time_ok": false,
       "score": "",
-      "note": "17/02 selon BetExplorer et TheSportsDB, 16/02 selon Volleybox ; calendrier CEV pas encore publié",
+      "note": "Poule B. 19h30 selon le seul site du club ; Volleybox indiquait le 16/02",
       "sources": [
-        "https://www.betexplorer.com/volleyball/team/montpellier/fq1HkrTS/fixtures/",
-        "https://volleybox.net/montpellier-volley-t1664/matches"
+        "https://www.mhscvolley.com/",
+        "https://www.thesportsdb.com/season/5616-cev-champions-league/2026-2027"
       ]
     },
     {

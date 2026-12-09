@@ -1,5 +1,30 @@
 # Journal des mises à jour
 
+## 2026-12-09 · Mise à jour hebdo
+
+Calendrier (`data/matches.json`, `verified` au 09/12)
+- MHSC – Nantes (Ligue 2, 14e journée) : samedi 05/12 14h00 → vendredi 04/12 20h00 (match avancé par la LFP à la demande de la préfecture), score 1-1 — https://ligue1.com/fr/articles/l1_article_6148- ; https://www.matchendirect.fr/live-score/montpellier-nantes_46qwye36elmlnis31fgviw36c.html (score aussi sur https://www.maxifoot.fr/calendrier-ligue-2-france-2026-2027.htm).
+- Scores : Montpellier 3-1 Narbonne (volley, 04/12) — https://www.beloud.com/news/150891111 (Midi Libre) ; https://spikelive.fr/ligue/lam. Montpellier 7-2 Mulhouse (hockey, 05/12) — https://www.hockeyfrance.com/competitions/2026/12/05/d2-j10-resultats-hogly-prend-la-tete/ ; https://www.montpellier-vipers.com/. MHR 45-25 La Rochelle (Top 14, 05/12) — https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-11-resultats-stats/ ; https://vibrez-rugby.com/top-14-montpellier-asphyxie-la-rochelle-devant-et-soffre-un-succes-de-patron/
+- Ajout : volley Montpellier – Nice, Coupe de France (quart de finale), mardi 15/12 20h00, Chaban-Delmas (`date_ok`/`time_ok` true) — https://www.mhscvolley.com/ ; https://www.nicevolleyball.fr/
+- Volley – Sète (Ligue A, 30/12) : 20h00 → 18h00 — https://spikelive.fr/ligue/lam/journee/13 ; https://www.mhscvolley.com/
+- Volley – Perugia (Ligue des champions, 05/01) : 21h00 confirmé (`time_ok` false → true) — https://www.mhscvolley.com/ ; https://www.dazn.com/it-IT/news/volley/perugia-volley-20262027-calendario-rosa-e-dove-vedere-le-partite/1lrbw7imk82511dkvvavo3pn7n
+- Volley – Ziraat Bankası (09/02) : date confirmée (`date_ok` false → true), horaire vide → 19h30 non confirmé (club et JDS, qui reprend sans doute le club) — https://www.mhscvolley.com/ ; https://www.thesportsdb.com/season/5616-cev-champions-league/2026-2027 ; https://www.jds.fr/montpellier/sports/matchs/montpellier-ziraat-bankasi-volley-ball-champions-league-1875345_A
+- Volley – Dinamo Bucarest (17/02) : date confirmée (`date_ok` false → true ; Volleybox indiquait le 16/02), horaire vide → 19h30 selon le seul club — https://www.mhscvolley.com/ ; https://www.thesportsdb.com/season/5616-cev-champions-league/2026-2027
+- MHSC – Rodez : c'est la 19e journée ; programmée vendredi 29/01 à 20h00 (`date_ok`/`time_ok` false → true) — https://ligue1.com/fr/articles/l1_article_6163-programmation-tv-j19-l2-2627 ; https://antichambre.eu/ligue-2-la-programmation-de-la-19eme-journee-devoilee-asse-dunkerque-en-prime/
+- Vipers – Clermont-Ferrand (12/12) : 19h00 confirmé (`time_ok` false → true) — https://www.montpellier-vipers.com/ ; https://hccalessangliers.fr/prochains-matchs/
+- MHB – Caen (11/12, 20h00) : reconfirmé, lieu renseigné FDI Stadium (René-Bougnol) — https://www.lnh.fr/daikin-starligue/calendriers/20262027/dsl/j14/montpellier/caen ; https://www.montpellierhandball.com/equipe-pro-masculine/calendrier-resultats/
+- Reconfirmés sans changement : MHR – Bulls 12/12 16h15 (https://www.francetvpro.fr/contenu-de-presse/79426081 ; https://www.rugbypass.com/live/bulls-vs-montpellier/?g=952107), volley – Tourcoing 18/12 20h00 (https://spikelive.fr/ligue/lam/calendrier ; https://www.jds.fr/artistes/tourcoing-lille-metropole-volley-ball-33773_N), MHR – Bayonne 27/12 16h00 (allrugby, rugbyscope), MHSC – Guingamp 02/01 19h00 (https://ligue1.com/fr/articles/l1_article_6053- ; antichambre.eu), volley – Saint-Nazaire 08/01 20h00 (spikelive, club), MHR – Northampton 09/01 18h30 (https://www.skysports.com/rugby-union/montpellier-vs-northampton/113445 ; rugbypass), MHSC – Clermont 15/01 20h00 (https://ligue1.com/fr/articles/l1_article_6085- ; footmercato).
+- Non ajouté : Coupe de France foot, La Tamponnaise (R1) – Montpellier, samedi 19/12 15h30 (antichambre.eu, footeo). Le match se jouera en métropole, probablement à la Mosson, mais le lieu n'est pas officialisé (https://www.allezpaillade.com/cdf/216658/ « à officialiser » ; https://imazpress.com/sports/coupe-de-france-adversaires-tamponnaises : région parisienne ou Mosson).
+- Non ajouté : MHB – Limoges, Ligue européenne EHF (8e aller), 09/02, selon le seul BetExplorer.
+- Toujours non confirmés : Vipers – Annecy 19/12 (date du club et d'Oazis, billetterie du club : même origine ; aucun horaire officiel), Vipers – Dijon 16/01 (site du club seul), MHR – Stade Français (15e journée, pas encore programmée ; RugbyPass affiche le samedi 23/01 16h35 par défaut), MHB – Tremblay 05/02 (date encore « provisoire » chez le club).
+- Désaccord : RugbyPass affiche encore MHR – Bayonne le samedi 26/12 (valeur par défaut d'avant programmation), non retenu.
+
+Grands Prix (`data/gp.json`, `verified` au 09/12)
+- Abu Dhabi 2026 couru comme prévu (https://www.formula1.com/en/results/2026/races/1302/abudhabil/race-result). Saison 2027 : aucun horaire de session publié (F1 ni MotoGP), calendriers sans changement officiel (https://www.motorsport.com/f1/news/f1-announces-2027-calendar-with-monaco-among-10-sprint-races/10856260/ ; https://racingnews365.com/f1-unveil-2027-season-calendar-with-record-number-of-sprints ; https://www.crash.net/motogp/news/1111431/1/when-does-2027-motogp-season-start). Incertitude sur Bahreïn et l'Arabie saoudite (décision attendue d'ici mi-janvier, https://sports.yahoo.com/f1/articles/does-2027-f1-season-start-164426275.html), dates conservées.
+- MotoGP Brésil (02-04/04) : désaccord sur le circuit, Goiânia (motogp.com) contre Interlagos (crash.net) ; note ajoutée.
+
+Classements (`data/standings.json`, `verified` au 09/12) : aucun match depuis le passage du 08/12 au soir, aucune ligne modifiée. D2 hockey recoupée avec https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/ (identique). Ligue des champions CEV : premier match de Montpellier ce soir à Ankara (Ziraat Bankkart – Montpellier, 17h00), toujours `not_started`.
+
 ## 2026-12-08 · Classements (passage du soir)
 
 Clé `verified` au 08/12. Aucun match des compétitions suivies le mardi 08/12 : classements inchangés.
