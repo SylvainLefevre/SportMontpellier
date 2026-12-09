@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 2026-12-09 · Classements (passage du soir)
+
+Clé `verified` au 09/12.
+- Ligue des champions CEV (poule B : Perugia, Ziraat Bankkart Ankara, Montpellier, Dinamo Bucarest) : compétition commencée (`not_started` → false). 1re journée le 09/12 : Ziraat Bankkart 3-0 Montpellier (25-20, 26-24, 26-24) — https://www.haberler.com/spor/ziraat-bankkart-cev-sampiyonlar-ligi-b-grubu-nda-20509564-haberi/ ; https://www.dirilispostasi.com/ziraat-bankkart-montpellier-maci-sonucu-efeler-set-vermedi. Perugia 3-0 Dinamo Bucarest (25-14, 25-18, 25-23) — https://www.pianetavolley.net/2026/12/perugia-non-sbaglia-con-bucarest/ ; https://www.sportperugia.it/la-prima-di-champions-league-e-tutta-della-sir-sicoma-monini-perugia/ ; https://www.flashscore.com/match/volleyball/dinamo-bucuresti-O6ac1n9H/perugia-EJS1lfOD/. Aucun tableau de poule à jour publié (Wikipedia, VolleyballTV, Flashscore encore à 0) : classement calculé d'après les résultats (Perugia et Ziraat 3 pts, Montpellier et Dinamo 0 ; égalités départagées au ratio de points), laissé `verified: false` en attente de deux tableaux concordants.
+- Ligue 2, Top 14, Champions Cup, Starligue, Ligue des champions EHF (terminée), Ligue A volley, Division 2 hockey : aucun match le 09/12, sans changement.
+
 ## 2026-12-09 · Mise à jour hebdo
 
 Calendrier (`data/matches.json`, `verified` au 09/12)

@@ -1103,7 +1103,7 @@
     {
       "id": "cev-cl",
       "sport": "volley",
-      "name": "Ligue des champions CEV · poule",
+      "name": "Ligue des champions CEV · poule B",
       "club": "Montpellier",
       "columns": [
         "J",
@@ -1112,12 +1112,63 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "",
+      "as_of": "Après la 1re journée (09/12/2026)",
       "verified": false,
-      "not_started": true,
-      "rows": [],
-      "note": "Phase de poules à partir du 08/12/2026.",
-      "sources": []
+      "not_started": false,
+      "rows": [
+        {
+          "rank": 1,
+          "team": "Perugia",
+          "values": [
+            1,
+            1,
+            0,
+            "3-0",
+            3
+          ]
+        },
+        {
+          "rank": 2,
+          "team": "Ziraat Bankkart Ankara",
+          "values": [
+            1,
+            1,
+            0,
+            "3-0",
+            3
+          ]
+        },
+        {
+          "rank": 3,
+          "team": "Montpellier",
+          "values": [
+            1,
+            0,
+            1,
+            "0-3",
+            0
+          ]
+        },
+        {
+          "rank": 4,
+          "team": "Dinamo Bucarest",
+          "values": [
+            1,
+            0,
+            1,
+            "0-3",
+            0
+          ]
+        }
+      ],
+      "note": "Classement calculé d'après les deux résultats du 09/12 ; ordre des égalités (ratio de points) à confirmer par un tableau publié.",
+      "sources": [
+        "https://www.haberler.com/spor/ziraat-bankkart-cev-sampiyonlar-ligi-b-grubu-nda-20509564-haberi/",
+        "https://www.dirilispostasi.com/ziraat-bankkart-montpellier-maci-sonucu-efeler-set-vermedi",
+        "https://www.pianetavolley.net/2026/12/perugia-non-sbaglia-con-bucarest/",
+        "https://www.sportperugia.it/la-prima-di-champions-league-e-tutta-della-sir-sicoma-monini-perugia/",
+        "https://www.flashscore.com/match/volleyball/dinamo-bucuresti-O6ac1n9H/perugia-EJS1lfOD/"
+      ]
     },
     {
       "id": "d2-hockey",
