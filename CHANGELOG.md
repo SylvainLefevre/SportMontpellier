@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-10 · Classements (passage du soir)
+
+Clé `verified` au 10/12.
+- Ligue A volley : 1er match de la 10e journée joué le jeudi 10/12, Nice 3-1 Saint-Nazaire (25-19, 25-16, 21-25, 25-20) — https://spikelive.fr/ligue/lam/calendrier. Les deux tableaux à jour (https://spikelive.fr/ligue/lam ; https://www.365scores.com/volleyball/team/montpellier-15921/standings) concordent sur les points de toutes les équipes (Nice 22 pts, 3e ; Saint-Nazaire 11 pts, 8e ; Montpellier 9e avec 10 pts) mais pas sur l'ordre des égalités parfaites (Chaumont/Poitiers et Sète/Paris inversés chez 365scores) ; pas de troisième tableau complet trouvé. Dernier classement vérifié (après la 9e journée) conservé, `as_of` précisé « avant Nice – Saint-Nazaire du 10/12 ».
+- Ligue des champions CEV (poule B) : le site officiel publie le tableau (https://championsleague.cev.eu/men) : Perugia 3 pts (ratio de points 1,364), Ziraat Bankkart 3 (1,132), Montpellier 0 (0,883), Dinamo Bucarest 0 (0,733), identique au classement calculé la veille. 365scores (https://www.365scores.com/en-us/volleyball/team/montpellier-15921) donne les mêmes points mais l'ordre Ziraat, Perugia, Dinamo, Montpellier. Désaccord sur l'ordre : reste `verified: false`, source CEV ajoutée, note mise à jour.
+- Ligue 2, Top 14, Champions Cup, Starligue, Ligue des champions EHF (terminée), Division 2 hockey : aucun match le 10/12, sans changement.
+
 ## 2026-12-09 · Classements (passage du soir)
 
 Clé `verified` au 09/12.

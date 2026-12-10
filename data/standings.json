@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-09",
+  "verified": "2026-12-10",
   "competitions": [
     {
       "id": "ligue2",
@@ -935,7 +935,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 9e journée",
+      "as_of": "Après la 9e journée (avant Nice – Saint-Nazaire du 10/12)",
       "verified": true,
       "rows": [
         {
@@ -1161,13 +1161,14 @@
           ]
         }
       ],
-      "note": "Classement calculé d'après les deux résultats du 09/12 ; ordre des égalités (ratio de points) à confirmer par un tableau publié.",
+      "note": "Tableau identique à celui de la CEV (égalités départagées au ratio de points) ; une seconde source le classe autrement à égalité, en attente d'un deuxième tableau concordant.",
       "sources": [
         "https://www.haberler.com/spor/ziraat-bankkart-cev-sampiyonlar-ligi-b-grubu-nda-20509564-haberi/",
         "https://www.dirilispostasi.com/ziraat-bankkart-montpellier-maci-sonucu-efeler-set-vermedi",
         "https://www.pianetavolley.net/2026/12/perugia-non-sbaglia-con-bucarest/",
         "https://www.sportperugia.it/la-prima-di-champions-league-e-tutta-della-sir-sicoma-monini-perugia/",
-        "https://www.flashscore.com/match/volleyball/dinamo-bucuresti-O6ac1n9H/perugia-EJS1lfOD/"
+        "https://www.flashscore.com/match/volleyball/dinamo-bucuresti-O6ac1n9H/perugia-EJS1lfOD/",
+        "https://championsleague.cev.eu/men"
       ]
     },
     {
