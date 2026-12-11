@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-10",
+  "verified": "2026-12-11",
   "competitions": [
     {
       "id": "ligue2",
@@ -16,7 +16,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 14e journée",
+      "as_of": "Au 11/12/2026 (15e journée en cours : avant Red Star – Grenoble, Pau – Saint-Étienne, Metz – Reims du 12/12 et Sochaux – Montpellier du 14/12)",
       "verified": true,
       "rows": [
         {
@@ -37,14 +37,14 @@
           "rank": 2,
           "team": "Nancy",
           "values": [
-            14,
+            15,
             9,
-            2,
             3,
-            18,
-            9,
+            3,
+            19,
+            10,
             "+9",
-            29
+            30
           ]
         },
         {
@@ -77,6 +77,20 @@
         },
         {
           "rank": 5,
+          "team": "Dunkerque",
+          "values": [
+            15,
+            7,
+            3,
+            5,
+            27,
+            23,
+            "+4",
+            24
+          ]
+        },
+        {
+          "rank": 6,
           "team": "Metz",
           "values": [
             14,
@@ -90,21 +104,35 @@
           ]
         },
         {
-          "rank": 6,
-          "team": "Dunkerque",
+          "rank": 7,
+          "team": "Dijon",
           "values": [
-            14,
+            15,
+            6,
+            4,
+            5,
+            22,
+            20,
+            "+2",
+            22
+          ]
+        },
+        {
+          "rank": 8,
+          "team": "Annecy",
+          "values": [
+            15,
             6,
             3,
-            5,
+            6,
             23,
-            21,
-            "+2",
+            25,
+            "-2",
             21
           ]
         },
         {
-          "rank": 7,
+          "rank": 9,
           "team": "Pau",
           "values": [
             14,
@@ -118,21 +146,7 @@
           ]
         },
         {
-          "rank": 8,
-          "team": "Annecy",
-          "values": [
-            14,
-            6,
-            2,
-            6,
-            21,
-            23,
-            "-2",
-            20
-          ]
-        },
-        {
-          "rank": 9,
+          "rank": 10,
           "team": "Red Star",
           "values": [
             14,
@@ -146,72 +160,58 @@
           ]
         },
         {
-          "rank": 10,
-          "team": "Dijon",
+          "rank": 11,
+          "team": "Boulogne",
           "values": [
-            14,
-            5,
+            15,
             4,
-            5,
-            21,
-            20,
-            "+1",
+            7,
+            4,
+            18,
+            15,
+            "+3",
             19
           ]
         },
         {
-          "rank": 11,
-          "team": "Guingamp",
+          "rank": 12,
+          "team": "Nantes",
           "values": [
-            14,
+            15,
+            4,
             5,
-            2,
-            7,
-            19,
-            22,
+            6,
+            18,
+            21,
             "-3",
             17
           ]
         },
         {
-          "rank": 12,
-          "team": "Boulogne",
-          "values": [
-            14,
-            3,
-            7,
-            4,
-            15,
-            13,
-            "+2",
-            16
-          ]
-        },
-        {
           "rank": 13,
-          "team": "Nantes",
+          "team": "Guingamp",
           "values": [
-            14,
-            4,
-            4,
-            6,
-            16,
+            15,
+            5,
+            2,
+            8,
             19,
-            "-3",
-            16
+            23,
+            "-4",
+            17
           ]
         },
         {
           "rank": 14,
           "team": "Rodez",
           "values": [
-            14,
+            15,
             5,
             1,
-            8,
-            20,
-            25,
-            "-5",
+            9,
+            22,
+            28,
+            "-6",
             16
           ]
         },
@@ -219,13 +219,13 @@
           "rank": 15,
           "team": "Laval",
           "values": [
-            14,
+            15,
             3,
             4,
-            7,
-            18,
-            26,
-            "-8",
+            8,
+            20,
+            30,
+            "-10",
             13
           ]
         },
@@ -247,14 +247,14 @@
           "rank": 17,
           "team": "Clermont",
           "values": [
-            14,
+            15,
             1,
-            8,
+            9,
             5,
-            13,
-            22,
+            14,
+            23,
             "-9",
-            11
+            12
           ]
         },
         {
@@ -274,10 +274,10 @@
       ],
       "note": "",
       "sources": [
-        "https://peuple-vert.fr/asse-actualite/rodez-reims-0-1-resume-ligue-2/",
-        "https://sports.orange.fr/football/ligue-2/classement-equipes.html",
-        "https://www.foot01.com/ligue2/l2-programme-tv-et-resultats-de-la-14e-journee-332629",
-        "https://news.footeo.com/2026/12/07/rodez-reims-0-1-dans-le-brouillard-de-paul-lignon-daramy-offre-la-victoire-aux-remois-avant-de-sortir-blesse-19623"
+        "https://news.maxifoot.fr/ligue-2/le-classement-provisoire-foot-469425.htm",
+        "https://news.footeo.com/2026/12/11/ligue-2-les-resultats-et-le-classement-nancy-accroche-par-clermont-dunkerque-grimpe-au-5e-rang-19965",
+        "https://www.envertetcontretous.fr/articles/ligue-2-nancy-accroche-pluie-de-buts-lors-du-multiplex-76469-1.html",
+        "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-469424.htm"
       ]
     },
     {
@@ -517,11 +517,23 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 1re journée",
+      "as_of": "Au 11/12/2026 (2e journée en cours : avant Montpellier – Bulls et Cardiff – Bath du 12/12)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
+          "team": "Northampton",
+          "values": [
+            2,
+            2,
+            0,
+            0,
+            "+23",
+            8
+          ]
+        },
+        {
+          "rank": 2,
           "team": "Bulls",
           "values": [
             1,
@@ -533,7 +545,7 @@
           ]
         },
         {
-          "rank": 2,
+          "rank": 3,
           "team": "Montpellier",
           "values": [
             1,
@@ -545,19 +557,19 @@
           ]
         },
         {
-          "rank": 3,
-          "team": "Northampton",
+          "rank": 4,
+          "team": "Stade Français",
           "values": [
-            1,
-            1,
+            2,
             0,
             0,
-            "+16",
-            4
+            2,
+            "-43",
+            1
           ]
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "Cardiff",
           "values": [
             1,
@@ -569,7 +581,7 @@
           ]
         },
         {
-          "rank": 5,
+          "rank": 6,
           "team": "Bath",
           "values": [
             1,
@@ -579,24 +591,14 @@
             "-18",
             0
           ]
-        },
-        {
-          "rank": 6,
-          "team": "Stade Français",
-          "values": [
-            1,
-            0,
-            0,
-            1,
-            "-36",
-            0
-          ]
         }
       ],
       "note": "",
       "sources": [
-        "https://www.skysports.com/rugby-union/champions-cup/table",
-        "https://itsrugby.com/champions-cup-round-1-2026-results-tables/"
+        "https://www.skysports.com/rugby-union/competitions/investec-champions-cup/table",
+        "https://www.epcrugby.com/champions-cup/clubs/stade-francais-paris/pool-tables",
+        "https://www.rugbyscope.fr/champions-cup-le-stade-francais-sincline-face-a-northampton-mais-arrache-le-bonus-defensif/",
+        "https://www.flashscore.co.uk/match/rugby-union/northampton-saints-K8qoX6zl/stade-francais-AJq8kYOM/"
       ]
     },
     {
@@ -614,7 +616,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 13e journée",
+      "as_of": "Après la 13e journée (14e journée en cours, pas encore intégrée)",
       "verified": true,
       "rows": [
         {
@@ -935,7 +937,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 9e journée (avant Nice – Saint-Nazaire du 10/12)",
+      "as_of": "Au 11/12/2026 (10e journée en cours : avant Poitiers – Montpellier et les 4 autres matchs du 12/12)",
       "verified": true,
       "rows": [
         {
@@ -962,6 +964,17 @@
         },
         {
           "rank": 3,
+          "team": "Nice",
+          "values": [
+            10,
+            7,
+            3,
+            "25-14",
+            22
+          ]
+        },
+        {
+          "rank": 4,
           "team": "Tourcoing",
           "values": [
             9,
@@ -972,24 +985,13 @@
           ]
         },
         {
-          "rank": 4,
+          "rank": 5,
           "team": "Cannes",
           "values": [
             9,
             7,
             2,
             "23-13",
-            19
-          ]
-        },
-        {
-          "rank": 5,
-          "team": "Nice",
-          "values": [
-            9,
-            6,
-            3,
-            "22-13",
             19
           ]
         },
@@ -1019,10 +1021,10 @@
           "rank": 8,
           "team": "Saint-Nazaire",
           "values": [
-            9,
+            10,
             4,
-            5,
-            "14-18",
+            6,
+            "15-21",
             11
           ]
         },
@@ -1041,21 +1043,21 @@
           "rank": 10,
           "team": "Sète",
           "values": [
-            9,
-            2,
+            10,
+            3,
             7,
-            "11-21",
-            7
+            "14-22",
+            10
           ]
         },
         {
           "rank": 11,
           "team": "Paris",
           "values": [
-            9,
+            10,
             2,
-            7,
-            "11-21",
+            8,
+            "12-24",
             7
           ]
         },
@@ -1093,11 +1095,11 @@
           ]
         }
       ],
-      "note": "Sète et Paris sont à égalité parfaite (7 pts, sets 11-21) : ordre de SpikeLive et events4you.",
+      "note": "",
       "sources": [
         "https://spikelive.fr/ligue/lam",
-        "https://events4you.app/competitions/volleyball/marmara-spike-league/",
-        "https://www.365scores.com/volleyball/team/montpellier-15921/standings"
+        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
+        "https://spikelive.fr/ligue/lam/calendrier"
       ]
     },
     {

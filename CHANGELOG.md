@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-12-11 · Classements (passage du soir)
+
+Clé `verified` au 11/12.
+- Ligue 2 (15e journée, multiplex du vendredi 11/12) : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy (https://www.envertetcontretous.fr/articles/ligue-2-nancy-accroche-pluie-de-buts-lors-du-multiplex-76469-1.html ; https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-469424.htm). Classements concordants (https://news.maxifoot.fr/ligue-2/le-classement-provisoire-foot-469425.htm ; https://news.footeo.com/2026/12/11/ligue-2-les-resultats-et-le-classement-nancy-accroche-par-clermont-dunkerque-grimpe-au-5e-rang-19965). Montpellier reste 3e (25 pts) ; Nancy 30 pts, Dunkerque 5e, Dijon 7e. `as_of` : avant les matchs du 12/12 et Sochaux – Montpellier du 14/12.
+- Champions Cup (poule 4, 2e journée) : Stade Français 31-38 Northampton le 11/12 (bonus défensif pour Paris) — https://www.rugbyscope.fr/champions-cup-le-stade-francais-sincline-face-a-northampton-mais-arrache-le-bonus-defensif/ ; https://www.flashscore.co.uk/match/rugby-union/northampton-saints-K8qoX6zl/stade-francais-AJq8kYOM/. Tableaux concordants (https://www.skysports.com/rugby-union/competitions/investec-champions-cup/table ; https://www.epcrugby.com/champions-cup/clubs/stade-francais-paris/pool-tables) : Northampton 8 pts passe en tête, Montpellier recule de la 2e à la 3e place (4 pts, un match de moins), avant Montpellier – Bulls du 12/12.
+- Ligue A volley (10e journée) : Sète 3-1 Paris le 11/12 (25-20, 22-25, 26-24, 25-19) — https://spikelive.fr/ligue/lam/calendrier. Tableaux concordants sur l'ordre et les points de toutes les équipes (https://spikelive.fr/ligue/lam ; https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle), y compris Nice – Saint-Nazaire du 10/12 : Nice remonte 3e, Sète 10e. Montpellier reste 9e (10 pts, devant Sète au ratio de sets). Note sur l'égalité Sète/Paris retirée.
+- Starligue (14e journée, 11/12) : Montpellier 35-31 Caen (https://handnews.fr/2026/lms-j14-chartres-climatise-le-comet-montpellier-domine-caen-les-resultats-de-la-soiree/). Un seul tableau à jour trouvé (https://www.lesportanantes.fr/competitions/handball/starligue/classement-2026-2027 : Montpellier 3e, 20 pts), qui diffère aussi d'un but du dernier tableau vérifié pour Paris et Toulouse ; events4you et 365scores pas à jour, LNH et FFHB non lisibles. Dernier classement vérifié (après la 13e journée) conservé, `as_of` précisé.
+- Top 14, Ligue des champions EHF (terminée), Division 2 hockey (11e journée le 12/12) : aucun match le 11/12, sans changement. Ligue des champions CEV : aucun match, toujours `verified: false` (désaccord d'ordre CEV / 365scores).
+
 ## 2026-12-10 · Classements (passage du soir)
 
 Clé `verified` au 10/12.
