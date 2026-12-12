@@ -1,5 +1,15 @@
 # Journal des mises à jour
 
+## 2026-12-12 · Classements (passage du soir)
+
+Clé `verified` au 12/12.
+- Ligue 2 (15e journée, 12/12) : Pau 3-3 Saint-Étienne, Red Star 1-0 Grenoble, Metz 1-2 Reims (https://www.shango.media/peuple-vert-ligue-2-reims-arrache-la-victoire-a-metz-et-sinstalle-sur-le-podium-12141851). Classements concordants sur l'ordre et les points de toutes les équipes (https://m.maxifoot.fr/classement-ligue-2-france.htm, mis à jour le 12/12 à 21h56 ; shango.media). Reims passe 3e (27 pts) : Montpellier recule de la 3e à la 4e place (25 pts, un match de moins). `as_of` : avant Sochaux – Montpellier du 14/12.
+- Champions Cup (poule 4, 2e journée) : Montpellier 26-29 Bulls le 12/12 (bonus défensif) — https://www.rugbypass.com/fr/live/bulls-vs-montpellier/. Tableaux concordants pour toutes les équipes avant Cardiff – Bath (https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables, mis à jour à 21h54 ; https://www.rugbypass.com/fr/live/bulls-vs-montpellier/table/) : Bulls 9 pts en tête, Northampton 8, Montpellier reste 3e (5 pts). Cardiff 35-40 Bath (https://rugbypass.com/live/bath-vs-cardiff-blues/table) non intégré : une seule source, qui donne Bath 4 pts et Cardiff 1, à confirmer (bonus offensifs possibles). `as_of` précisé.
+- Ligue A volley (10e journée complète, 12/12) : Poitiers 0-3 Montpellier (24-26, 22-25, 21-25 — https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-poitiers-15921-16214-5712), Tours 3-0 Chaumont, Royan 0-3 Toulouse (https://scores24.live/fr/volleyball/m-12-12-2026-tours-volley-ball-chaumont-52--prediction ; https://scores24.live/fr/volleyball/m-12-12-2026-royan-atlantique-volleyball-spacers-toulouse-volley-prediction), Narbonne 3-0 Cannes (https://www.ceroacero.es/partido/2026-12-12-narbonne-volley-as-cannes/12768809), Tourcoing 3-0 Plessis-Robinson. Tableau complet 365scores (https://www.365scores.com/volleyball/team/sete-15919/standings) ; scores24 affiche les rangs 1-3, 5-7 et 12-14, identiques (points, sets, ordre), et les rangs 4 et 8 à 11 se déduisent sans ambiguïté des points (Nice, Saint-Nazaire et Sète n'ont pas joué ; Montpellier et Narbonne confirmés par les sets de Poitiers et Cannes chez scores24). Montpellier passe de la 9e à la 8e place (13 pts). spikelive pas encore à jour.
+- Division 2 hockey (11e journée le 12/12, dont Montpellier – Clermont-Ferrand) : aucun résultat lisible dans deux sources (site du club et hockeyfrance pas à jour, hockeyhebdo en erreur). Dernier classement vérifié conservé, `as_of` précisé.
+- Starligue : aucun tableau à jour lisible (LNH et FFHB chargés dynamiquement, 365scores en retard). Dernier classement vérifié (après la 13e journée) conservé.
+- Top 14 (pause européenne), Ligue des champions EHF (terminée) : sans changement. Ligue des champions CEV : aucun match, toujours `verified: false`.
+
 ## 2026-12-11 · Classements (passage du soir)
 
 Clé `verified` au 11/12.

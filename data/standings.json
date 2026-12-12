@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-11",
+  "verified": "2026-12-12",
   "competitions": [
     {
       "id": "ligue2",
@@ -16,21 +16,21 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 11/12/2026 (15e journée en cours : avant Red Star – Grenoble, Pau – Saint-Étienne, Metz – Reims du 12/12 et Sochaux – Montpellier du 14/12)",
+      "as_of": "Au 12/12/2026 (15e journée jouée sauf Sochaux – Montpellier du 14/12)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Saint-Étienne",
           "values": [
-            14,
+            15,
             10,
+            3,
             2,
-            2,
-            26,
-            11,
+            29,
+            14,
             "+15",
-            32
+            33
           ]
         },
         {
@@ -49,6 +49,20 @@
         },
         {
           "rank": 3,
+          "team": "Reims",
+          "values": [
+            15,
+            7,
+            6,
+            2,
+            27,
+            17,
+            "+10",
+            27
+          ]
+        },
+        {
+          "rank": 4,
           "team": "Montpellier",
           "values": [
             14,
@@ -59,20 +73,6 @@
             11,
             "+8",
             25
-          ]
-        },
-        {
-          "rank": 4,
-          "team": "Reims",
-          "values": [
-            14,
-            6,
-            6,
-            2,
-            25,
-            16,
-            "+9",
-            24
           ]
         },
         {
@@ -93,18 +93,32 @@
           "rank": 6,
           "team": "Metz",
           "values": [
-            14,
+            15,
             6,
             5,
-            3,
-            25,
-            20,
-            "+5",
+            4,
+            26,
+            22,
+            "+4",
             23
           ]
         },
         {
           "rank": 7,
+          "team": "Red Star",
+          "values": [
+            15,
+            7,
+            2,
+            6,
+            19,
+            21,
+            "-2",
+            23
+          ]
+        },
+        {
+          "rank": 8,
           "team": "Dijon",
           "values": [
             15,
@@ -118,7 +132,21 @@
           ]
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "team": "Pau",
+          "values": [
+            15,
+            6,
+            3,
+            6,
+            23,
+            22,
+            "+1",
+            21
+          ]
+        },
+        {
+          "rank": 10,
           "team": "Annecy",
           "values": [
             15,
@@ -129,34 +157,6 @@
             25,
             "-2",
             21
-          ]
-        },
-        {
-          "rank": 9,
-          "team": "Pau",
-          "values": [
-            14,
-            6,
-            2,
-            6,
-            20,
-            19,
-            "+1",
-            20
-          ]
-        },
-        {
-          "rank": 10,
-          "team": "Red Star",
-          "values": [
-            14,
-            6,
-            2,
-            6,
-            18,
-            21,
-            "-3",
-            20
           ]
         },
         {
@@ -261,23 +261,21 @@
           "rank": 18,
           "team": "Grenoble",
           "values": [
-            14,
+            15,
             3,
             2,
-            9,
+            10,
             14,
-            25,
-            "-11",
+            26,
+            "-12",
             11
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://news.maxifoot.fr/ligue-2/le-classement-provisoire-foot-469425.htm",
-        "https://news.footeo.com/2026/12/11/ligue-2-les-resultats-et-le-classement-nancy-accroche-par-clermont-dunkerque-grimpe-au-5e-rang-19965",
-        "https://www.envertetcontretous.fr/articles/ligue-2-nancy-accroche-pluie-de-buts-lors-du-multiplex-76469-1.html",
-        "https://news.maxifoot.fr/ligue-2/les-resultats-de-la-soiree-foot-469424.htm"
+        "https://m.maxifoot.fr/classement-ligue-2-france.htm",
+        "https://www.shango.media/peuple-vert-ligue-2-reims-arrache-la-victoire-a-metz-et-sinstalle-sur-le-podium-12141851"
       ]
     },
     {
@@ -517,11 +515,23 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 11/12/2026 (2e journée en cours : avant Montpellier – Bulls et Cardiff – Bath du 12/12)",
+      "as_of": "Au 12/12/2026 (2e journée : avant Cardiff – Bath du 12/12, pas encore intégré par les deux sources)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
+          "team": "Bulls",
+          "values": [
+            2,
+            2,
+            0,
+            0,
+            "+39",
+            9
+          ]
+        },
+        {
+          "rank": 2,
           "team": "Northampton",
           "values": [
             2,
@@ -533,27 +543,15 @@
           ]
         },
         {
-          "rank": 2,
-          "team": "Bulls",
-          "values": [
-            1,
-            1,
-            0,
-            0,
-            "+36",
-            5
-          ]
-        },
-        {
           "rank": 3,
           "team": "Montpellier",
           "values": [
-            1,
+            2,
             1,
             0,
-            0,
-            "+18",
-            4
+            1,
+            "+15",
+            5
           ]
         },
         {
@@ -595,10 +593,9 @@
       ],
       "note": "",
       "sources": [
-        "https://www.skysports.com/rugby-union/competitions/investec-champions-cup/table",
-        "https://www.epcrugby.com/champions-cup/clubs/stade-francais-paris/pool-tables",
-        "https://www.rugbyscope.fr/champions-cup-le-stade-francais-sincline-face-a-northampton-mais-arrache-le-bonus-defensif/",
-        "https://www.flashscore.co.uk/match/rugby-union/northampton-saints-K8qoX6zl/stade-francais-AJq8kYOM/"
+        "https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables",
+        "https://www.rugbypass.com/fr/live/bulls-vs-montpellier/table/",
+        "https://www.rugbypass.com/fr/live/bulls-vs-montpellier/"
       ]
     },
     {
@@ -937,33 +934,44 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Au 11/12/2026 (10e journée en cours : avant Poitiers – Montpellier et les 4 autres matchs du 12/12)",
+      "as_of": "Après la 10e journée",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Tours",
           "values": [
+            10,
             9,
-            8,
             1,
-            "26-13",
-            22
+            "29-13",
+            25
           ]
         },
         {
           "rank": 2,
           "team": "Toulouse",
           "values": [
-            9,
-            7,
+            10,
+            8,
             2,
-            "23-10",
-            22
+            "26-10",
+            25
           ]
         },
         {
           "rank": 3,
+          "team": "Tourcoing",
+          "values": [
+            10,
+            8,
+            2,
+            "28-12",
+            24
+          ]
+        },
+        {
+          "rank": 4,
           "team": "Nice",
           "values": [
             10,
@@ -974,24 +982,13 @@
           ]
         },
         {
-          "rank": 4,
-          "team": "Tourcoing",
-          "values": [
-            9,
-            7,
-            2,
-            "25-12",
-            21
-          ]
-        },
-        {
           "rank": 5,
           "team": "Cannes",
           "values": [
-            9,
+            10,
             7,
-            2,
-            "23-13",
+            3,
+            "23-16",
             19
           ]
         },
@@ -999,10 +996,10 @@
           "rank": 6,
           "team": "Chaumont",
           "values": [
-            9,
+            10,
             6,
-            3,
-            "21-13",
+            4,
+            "21-16",
             18
           ]
         },
@@ -1010,15 +1007,26 @@
           "rank": 7,
           "team": "Poitiers",
           "values": [
-            9,
+            10,
             6,
-            3,
-            "23-15",
+            4,
+            "23-18",
             18
           ]
         },
         {
           "rank": 8,
+          "team": "Montpellier",
+          "values": [
+            10,
+            4,
+            6,
+            "18-21",
+            13
+          ]
+        },
+        {
+          "rank": 9,
           "team": "Saint-Nazaire",
           "values": [
             10,
@@ -1026,17 +1034,6 @@
             6,
             "15-21",
             11
-          ]
-        },
-        {
-          "rank": 9,
-          "team": "Montpellier",
-          "values": [
-            9,
-            3,
-            6,
-            "15-21",
-            10
           ]
         },
         {
@@ -1052,6 +1049,17 @@
         },
         {
           "rank": 11,
+          "team": "Narbonne",
+          "values": [
+            10,
+            3,
+            7,
+            "13-25",
+            7
+          ]
+        },
+        {
+          "rank": 12,
           "team": "Paris",
           "values": [
             10,
@@ -1062,44 +1070,36 @@
           ]
         },
         {
-          "rank": 12,
+          "rank": 13,
           "team": "Royan",
           "values": [
-            9,
+            10,
             2,
-            7,
-            "13-25",
+            8,
+            "13-28",
             6
           ]
         },
         {
-          "rank": 13,
+          "rank": 14,
           "team": "Plessis-Robinson",
           "values": [
-            9,
+            10,
             1,
-            8,
-            "8-25",
-            5
-          ]
-        },
-        {
-          "rank": 14,
-          "team": "Narbonne",
-          "values": [
             9,
-            2,
-            7,
-            "10-25",
-            4
+            "8-28",
+            5
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://spikelive.fr/ligue/lam",
-        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
-        "https://spikelive.fr/ligue/lam/calendrier"
+        "https://www.365scores.com/volleyball/team/sete-15919/standings",
+        "https://scores24.live/fr/volleyball/m-12-12-2026-tours-volley-ball-chaumont-52--prediction",
+        "https://scores24.live/fr/volleyball/m-12-12-2026-royan-atlantique-volleyball-spacers-toulouse-volley-prediction",
+        "https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-poitiers-15921-16214-5712",
+        "https://www.ceroacero.es/partido/2026-12-12-narbonne-volley-as-cannes/12768809",
+        "https://spikelive.fr/ligue/lam"
       ]
     },
     {
@@ -1189,7 +1189,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 06/12/2026 (10e journée complète)",
+      "as_of": "Au 06/12/2026 (10e journée complète ; 11e journée du 12/12, dont Montpellier – Clermont-Ferrand, pas encore intégrée)",
       "verified": true,
       "rows": [
         {
