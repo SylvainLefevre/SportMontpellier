@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-12",
+  "verified": "2026-12-13",
   "competitions": [
     {
       "id": "ligue2",
@@ -515,7 +515,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 12/12/2026 (2e journée : avant Cardiff – Bath du 12/12, pas encore intégré par les deux sources)",
+      "as_of": "Après la 2e journée",
       "verified": true,
       "rows": [
         {
@@ -556,6 +556,30 @@
         },
         {
           "rank": 4,
+          "team": "Bath",
+          "values": [
+            2,
+            1,
+            0,
+            1,
+            "-13",
+            4
+          ]
+        },
+        {
+          "rank": 5,
+          "team": "Cardiff",
+          "values": [
+            2,
+            0,
+            0,
+            2,
+            "-21",
+            1
+          ]
+        },
+        {
+          "rank": 6,
           "team": "Stade Français",
           "values": [
             2,
@@ -565,37 +589,13 @@
             "-43",
             1
           ]
-        },
-        {
-          "rank": 5,
-          "team": "Cardiff",
-          "values": [
-            1,
-            0,
-            0,
-            1,
-            "-16",
-            0
-          ]
-        },
-        {
-          "rank": 6,
-          "team": "Bath",
-          "values": [
-            1,
-            0,
-            0,
-            1,
-            "-18",
-            0
-          ]
         }
       ],
       "note": "",
       "sources": [
-        "https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables",
-        "https://www.rugbypass.com/fr/live/bulls-vs-montpellier/table/",
-        "https://www.rugbypass.com/fr/live/bulls-vs-montpellier/"
+        "https://skysports.com/rugbyunion/competitions/investec-champions-cup/tables",
+        "https://www.rugbypass.com/fr/live/bath-vs-cardiff-blues/table/",
+        "https://rugby365.com/live/bath-vs-cardiff-blues/table/"
       ]
     },
     {
@@ -613,118 +613,118 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 13e journée (14e journée en cours, pas encore intégrée)",
+      "as_of": "Après la 14e journée",
       "verified": true,
       "rows": [
         {
           "rank": 1,
-          "team": "Paris",
+          "team": "Nantes",
           "values": [
-            13,
+            14,
             13,
             0,
-            0,
-            459,
-            346,
-            "+113",
+            1,
+            503,
+            398,
+            "+105",
             26
           ]
         },
         {
           "rank": 2,
-          "team": "Nantes",
+          "team": "Paris",
           "values": [
+            14,
             13,
-            12,
             0,
             1,
-            471,
-            372,
-            "+99",
-            24
+            485,
+            378,
+            "+107",
+            26
           ]
         },
         {
           "rank": 3,
           "team": "Montpellier",
           "values": [
-            13,
-            8,
+            14,
+            9,
             2,
             3,
-            420,
-            385,
-            "+35",
-            18
+            455,
+            416,
+            "+39",
+            20
           ]
         },
         {
           "rank": 4,
-          "team": "Nîmes",
+          "team": "Limoges",
           "values": [
-            13,
+            14,
             9,
-            0,
+            1,
             4,
-            431,
-            421,
-            "+10",
-            18
+            469,
+            426,
+            "+43",
+            19
           ]
         },
         {
           "rank": 5,
-          "team": "Limoges",
+          "team": "Nîmes",
           "values": [
-            13,
-            8,
+            14,
+            9,
             1,
             4,
-            436,
-            395,
-            "+41",
-            17
+            460,
+            450,
+            "+10",
+            19
           ]
         },
         {
           "rank": 6,
           "team": "Tremblay",
           "values": [
-            13,
-            7,
+            14,
+            8,
             1,
             5,
-            436,
-            418,
-            "+18",
-            15
+            473,
+            444,
+            "+29",
+            17
           ]
         },
         {
           "rank": 7,
           "team": "Aix",
           "values": [
-            13,
-            7,
+            14,
+            8,
             0,
             6,
-            419,
-            404,
-            "+15",
-            14
+            456,
+            429,
+            "+27",
+            16
           ]
         },
         {
           "rank": 8,
           "team": "Caen",
           "values": [
-            13,
+            14,
             7,
             0,
-            6,
-            385,
-            421,
-            "-36",
+            7,
+            416,
+            456,
+            "-40",
             14
           ]
         },
@@ -732,13 +732,13 @@
           "rank": 9,
           "team": "Saran",
           "values": [
-            13,
+            14,
             6,
             1,
-            6,
-            398,
-            415,
-            "-17",
+            7,
+            424,
+            443,
+            "-19",
             13
           ]
         },
@@ -746,69 +746,69 @@
           "rank": 10,
           "team": "Toulouse",
           "values": [
-            13,
+            14,
             6,
-            0,
+            1,
             7,
-            383,
-            389,
+            412,
+            418,
             "-6",
-            12
+            13
           ]
         },
         {
           "rank": 11,
           "team": "Saint-Raphaël",
           "values": [
-            13,
+            14,
             4,
             1,
-            8,
-            389,
-            433,
-            "-44",
+            9,
+            414,
+            470,
+            "-56",
             9
           ]
         },
         {
           "rank": 12,
-          "team": "Sélestat",
+          "team": "Chartres",
           "values": [
-            13,
-            3,
-            2,
-            8,
-            371,
-            409,
-            "-38",
-            8
+            14,
+            4,
+            1,
+            9,
+            403,
+            452,
+            "-49",
+            9
           ]
         },
         {
           "rank": 13,
-          "team": "Chambéry",
+          "team": "Sélestat",
           "values": [
-            13,
-            2,
+            14,
             3,
-            8,
-            410,
-            441,
-            "-31",
-            7
+            2,
+            9,
+            402,
+            442,
+            "-40",
+            8
           ]
         },
         {
           "rank": 14,
-          "team": "Chartres",
+          "team": "Chambéry",
           "values": [
-            13,
+            14,
+            2,
             3,
-            1,
             9,
-            375,
-            426,
-            "-51",
+            445,
+            477,
+            "-32",
             7
           ]
         },
@@ -816,37 +816,38 @@
           "rank": 15,
           "team": "Cesson-Rennes",
           "values": [
-            13,
-            1,
+            14,
+            2,
             1,
             11,
-            382,
-            429,
-            "-47",
-            3
+            418,
+            464,
+            "-46",
+            5
           ]
         },
         {
           "rank": 16,
           "team": "Dunkerque",
           "values": [
-            13,
+            14,
             1,
             1,
-            11,
-            322,
-            383,
-            "-61",
+            12,
+            348,
+            420,
+            "-72",
             3
           ]
         }
       ],
-      "note": "",
+      "note": "Nantes devance Paris à la confrontation directe (32-26 le 11/12).",
       "sources": [
-        "https://www.usdk.fr/lidl-starligue/classement/",
         "https://www.teamchambe.com/equipe-premiere/classement/",
-        "https://handnews.fr/2026/stl-j13-aix-fait-tomber-montpellier-malgre-un-grand-desbonnet/",
-        "https://sports.orange.fr/plus-de-sport/handball/article/daikin-starligue-j13-le-psg-facile-montpellier-en-echec-exclu-CNT000002ue7Zz.html"
+        "https://hbcnantes.com/equipe-professionnelle/classement/",
+        "https://handnews.fr/championnat/lidl-starligue/",
+        "https://handnews.fr/2026/stl-j14-nantes-terrasse-paris-avec-un-ian-tarrafeta-xxl/",
+        "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/nantes/les-handballeurs-du-hbc-nantes-s-imposent-face-au-psg-et-prennent-la-tete-de-la-starligue-dans-un-hall-xxl-en-ebullition-8087788?at_locale=32"
       ]
     },
     {
@@ -1189,7 +1190,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Au 06/12/2026 (10e journée complète ; 11e journée du 12/12, dont Montpellier – Clermont-Ferrand, pas encore intégrée)",
+      "as_of": "Au 06/12/2026 (10e journée complète ; 11e journée du 12/12 jouée, dont Montpellier 6-5 Clermont-Ferrand, pas encore intégrée faute de second classement concordant)",
       "verified": true,
       "rows": [
         {
