@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-14 · Classements (passage du soir)
+
+Clé `verified` au 14/12.
+- Ligue 2 (15e journée complète) : Sochaux 0-0 Montpellier le 14/12 (https://news.footeo.com/2026/12/14/sochaux-montpellier-0-0-mehdi-jeannin-tient-bon-le-mhsc-laisse-filer-le-podium-20217 ; https://www.beinsports.com/fr-fr/football/ligue-2/articles-video/ligue-2-en-panne-d-inspiration-montpellier-cale-%C3%A0-sochaux-et-termine-l-ann%C3%A9e-au-pied-du-podium-2026-12-14). Le classement complet de footamax (https://www.footamax.com/football/ligue-2/2/resultats-classement-2026-2027/J15.html) est identique au dernier classement vérifié, avec ce seul match en plus. beIN confirme les deux places qui changent : Montpellier 4e, Sochaux 15e devant Laval à la différence de buts. livefoot (https://www.livefoot.fr/equipe/montpellier/classement) donne les mêmes points et les mêmes buts pour toutes les équipes, mais départage autrement les égalités (Red Star devant Metz, Guingamp devant Nantes, Laval devant Sochaux). Footeo place aussi Sochaux 16e. Nous gardons l'ordre à la différence de buts, celui des classements vérifiés précédents. Montpellier reste 4e avec 26 pts, à 1 pt de Reims. `as_of` : après la 15e journée.
+- Division 2 hockey (11e journée complète) : le classement de la fédération (https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/) et celui de scorenco (https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9) concordent sur l'ordre, les points et les buts de toutes les équipes. Ils correspondent aussi aux résultats du 12/12 (https://www.hockeyfrance.com/competitions/2026/12/12/d2-j11-resultats-un-hcmp-roanne-exceptionnel/) ajoutés au dernier classement vérifié. Les deux sources placent Dijon devant Mulhouse (6 pts chacun). Toulon passe 5e et HCMP 6e. Montpellier reste 1er avec 28 pts, 5 pts devant Clermont-Ferrand.
+- Top 14 (pause européenne), Champions Cup, Starligue, Ligue A volley, Ligue des champions EHF (terminée) : aucun match le 14/12, rien ne change. Ligue des champions CEV : aucun match, toujours `verified: false`.
+
 ## 2026-12-13 · Classements (passage du soir)
 
 Clé `verified` au 13/12.
