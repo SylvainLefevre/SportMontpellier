@@ -1,5 +1,15 @@
 # Journal des mises à jour
 
+## 2026-12-15 · Classements (passage du soir)
+
+Clé `verified` au 15/12. Aucun match de championnat ou de poule trouvé pour le 15/12 ; aucune ligne de classement ne change.
+- Ligue des champions CEV (poule B) : `verified` false → true. Le tableau du site de Perugia (https://www.sirsafetyperugia.it/cev/) concorde avec celui de la CEV (https://championsleague.cev.eu/en/men/) sur l'ordre, les points et les sets des quatre équipes ; Montpellier 3e (0 pt). Réserve : le club peut reprendre le tableau de la CEV. L'ordre correspond aussi au ratio de points calculé d'après les résultats le 09/12. 365scores (https://www.365scores.com/de/volleyball/league/cev-champions-league-5706/standings) donne les mêmes points mais inverse les deux égalités (Ziraat devant Perugia, Dinamo devant Montpellier). Note simplifiée, sources remplacées. Prochain match de Montpellier : Perugia le 05/01.
+- Ligue A volley (après la 10e journée) : confirmé par deux tableaux complets, https://spikelive.fr/ligue/lam (désormais à jour) et https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle ; sources remplacées. Montpellier 8e (13 pts). Le match du 15/12 contre Nice était en Coupe de France, sans effet sur ce classement.
+- Ligue 2 (après la 15e journée) : https://www.footmercato.net/france/ligue-2/classement donne exactement le tableau publié, y compris l'ordre des égalités ; source ajoutée. Montpellier 4e (26 pts).
+- Division 2 hockey : tableau scorenco inchangé (https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9) ; page de la fédération non accessible pendant ce passage.
+- Champions Cup : ligne de Montpellier inchangée chez Sky Sports (https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables).
+- Starligue : prochains matchs les 22 et 23/12 (https://www.flashscore.fr/handball/france/starligue/). Top 14 et Starligue : aucun tableau complet lisible pendant ce passage, derniers classements vérifiés conservés. Ligue des champions EHF : phase de groupes terminée.
+
 ## 2026-12-14 · Classements (passage du soir)
 
 Clé `verified` au 14/12.

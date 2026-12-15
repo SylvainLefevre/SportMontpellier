@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-14",
+  "verified": "2026-12-15",
   "competitions": [
     {
       "id": "ligue2",
@@ -274,6 +274,7 @@
       ],
       "note": "",
       "sources": [
+        "https://www.footmercato.net/france/ligue-2/classement",
         "https://www.footamax.com/football/ligue-2/2/resultats-classement-2026-2027/J15.html",
         "https://www.beinsports.com/fr-fr/football/ligue-2/articles-video/ligue-2-en-panne-d-inspiration-montpellier-cale-%C3%A0-sochaux-et-termine-l-ann%C3%A9e-au-pied-du-podium-2026-12-14",
         "https://www.livefoot.fr/equipe/montpellier/classement"
@@ -1096,12 +1097,8 @@
       ],
       "note": "",
       "sources": [
-        "https://www.365scores.com/volleyball/team/sete-15919/standings",
-        "https://scores24.live/fr/volleyball/m-12-12-2026-tours-volley-ball-chaumont-52--prediction",
-        "https://scores24.live/fr/volleyball/m-12-12-2026-royan-atlantique-volleyball-spacers-toulouse-volley-prediction",
-        "https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-poitiers-15921-16214-5712",
-        "https://www.ceroacero.es/partido/2026-12-12-narbonne-volley-as-cannes/12768809",
-        "https://spikelive.fr/ligue/lam"
+        "https://spikelive.fr/ligue/lam",
+        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle"
       ]
     },
     {
@@ -1117,7 +1114,7 @@
         "Pts"
       ],
       "as_of": "Après la 1re journée (09/12/2026)",
-      "verified": false,
+      "verified": true,
       "not_started": false,
       "rows": [
         {
@@ -1165,14 +1162,10 @@
           ]
         }
       ],
-      "note": "Tableau identique à celui de la CEV (égalités départagées au ratio de points) ; une seconde source le classe autrement à égalité, en attente d'un deuxième tableau concordant.",
+      "note": "Égalités départagées au ratio de points.",
       "sources": [
-        "https://www.haberler.com/spor/ziraat-bankkart-cev-sampiyonlar-ligi-b-grubu-nda-20509564-haberi/",
-        "https://www.dirilispostasi.com/ziraat-bankkart-montpellier-maci-sonucu-efeler-set-vermedi",
-        "https://www.pianetavolley.net/2026/12/perugia-non-sbaglia-con-bucarest/",
-        "https://www.sportperugia.it/la-prima-di-champions-league-e-tutta-della-sir-sicoma-monini-perugia/",
-        "https://www.flashscore.com/match/volleyball/dinamo-bucuresti-O6ac1n9H/perugia-EJS1lfOD/",
-        "https://championsleague.cev.eu/men"
+        "https://championsleague.cev.eu/en/men/",
+        "https://www.sirsafetyperugia.it/cev/"
       ]
     },
     {
