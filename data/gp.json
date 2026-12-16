@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-09",
+  "verified": "2026-12-16",
   "events": [
     {
       "id": "f1-2026-2026-11-06",
@@ -386,11 +386,24 @@
       "end": "2027-03-07",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-03-06T09:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-03-07T08:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -406,11 +419,40 @@
       "end": "2027-03-14",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-03-12T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-03-12T15:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-03-13T12:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-03-13T16:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-03-14T15:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "Dates au Moyen-Orient susceptibles de changer.",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -426,11 +468,24 @@
       "end": "2027-03-14",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-03-13T17:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-03-14T17:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -446,11 +501,40 @@
       "end": "2027-03-21",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-03-19T13:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-03-19T17:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-03-20T13:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-03-20T17:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-03-21T18:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "Dates au Moyen-Orient susceptibles de changer.",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -466,11 +550,40 @@
       "end": "2027-04-04",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-04-02T01:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-04-02T05:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-04-03T01:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-04-03T05:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-04T05:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -486,11 +599,24 @@
       "end": "2027-04-04",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "Circuit de Goiânia selon le MotoGP ; crash.net indique Interlagos.",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-04-03T19:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-04T18:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Circuit de Goiânia selon le MotoGP ; crash.net indique Interlagos. Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -506,11 +632,40 @@
       "end": "2027-04-11",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-04-09T02:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-04-09T06:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-04-10T02:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-04-10T06:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-11T06:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -526,11 +681,24 @@
       "end": "2027-04-11",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "Sous réserve d'homologation du circuit.",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-04-10T19:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-11T18:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Sous réserve d'homologation du circuit. Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -546,11 +714,40 @@
       "end": "2027-04-18",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-04-16T05:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-04-16T09:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-04-17T04:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-04-17T08:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-18T07:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -566,11 +763,24 @@
       "end": "2027-04-25",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "Sous réserve de contrat.",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-04-24T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-04-25T19:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Sous réserve de contrat. Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -586,11 +796,40 @@
       "end": "2027-05-02",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-04-30T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-04-30T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-05-01T16:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-05-01T20:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-05-02T20:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -606,11 +845,24 @@
       "end": "2027-05-09",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-05-08T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-05-09T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -626,11 +878,24 @@
       "end": "2027-05-16",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-05-15T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-05-16T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -646,11 +911,40 @@
       "end": "2027-05-23",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-05-21T16:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-05-21T20:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-05-22T16:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-05-22T20:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-05-23T19:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -666,11 +960,24 @@
       "end": "2027-05-30",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-05-29T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-05-30T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -686,11 +993,40 @@
       "end": "2027-06-06",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-06-04T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-06-04T14:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-06-05T10:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-06-05T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-06-06T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -706,11 +1042,24 @@
       "end": "2027-06-13",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-06-12T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-06-13T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -726,11 +1075,40 @@
       "end": "2027-06-20",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-06-18T12:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-06-18T16:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-06-19T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-06-19T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-06-20T14:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -746,11 +1124,24 @@
       "end": "2027-06-27",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-06-26T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-06-27T14:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -766,11 +1157,40 @@
       "end": "2027-07-04",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-07-02T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-07-02T15:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-07-03T11:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-07-03T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-07-04T14:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -786,11 +1206,40 @@
       "end": "2027-07-11",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-07-09T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-07-09T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-07-10T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-07-10T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-07-11T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -806,11 +1255,24 @@
       "end": "2027-07-11",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-07-10T13:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-07-11T12:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -826,11 +1288,24 @@
       "end": "2027-07-18",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-07-17T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-07-18T14:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -846,11 +1321,40 @@
       "end": "2027-07-25",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-07-23T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-07-23T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-07-24T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-07-24T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-07-25T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -866,11 +1370,40 @@
       "end": "2027-08-01",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-07-30T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-07-30T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-07-31T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-07-31T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-08-01T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -886,11 +1419,24 @@
       "end": "2027-08-15",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-08-14T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-08-15T14:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -906,11 +1452,24 @@
       "end": "2027-08-29",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-08-28T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-08-29T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -926,11 +1485,40 @@
       "end": "2027-09-05",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-09-03T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-09-03T14:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-09-04T10:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-09-04T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-09-05T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -946,11 +1534,40 @@
       "end": "2027-09-12",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-09-10T11:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-09-10T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-09-11T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-09-11T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-09-12T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -966,11 +1583,24 @@
       "end": "2027-09-12",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-09-11T13:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-09-12T12:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -986,11 +1616,24 @@
       "end": "2027-09-19",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-09-18T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-09-19T13:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1006,11 +1649,40 @@
       "end": "2027-09-26",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-09-24T08:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-09-24T12:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-09-25T08:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-09-25T12:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-09-26T11:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1026,11 +1698,40 @@
       "end": "2027-10-03",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-10-01T10:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-10-01T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-10-02T09:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-10-02T13:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-03T12:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1046,11 +1747,24 @@
       "end": "2027-10-03",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-10-02T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-03T14:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1066,11 +1780,40 @@
       "end": "2027-10-10",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-10-08T09:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-10-08T13:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-10-09T09:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-10-09T13:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-10T12:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1086,11 +1829,24 @@
       "end": "2027-10-17",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-10-16T06:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-17T05:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1106,11 +1862,40 @@
       "end": "2027-10-24",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-10-22T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-10-22T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-10-23T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-10-23T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-24T20:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1126,11 +1911,24 @@
       "end": "2027-10-24",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-10-23T08:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-24T07:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1146,11 +1944,40 @@
       "end": "2027-10-31",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-10-29T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-10-29T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-10-30T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-10-30T21:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-31T20:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1166,11 +1993,24 @@
       "end": "2027-10-31",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-10-30T08:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-10-31T07:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1186,11 +2026,40 @@
       "end": "2027-11-07",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-11-05T14:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-11-05T18:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-11-06T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-11-06T18:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-11-07T17:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1206,11 +2075,24 @@
       "end": "2027-11-14",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "Sous réserve d'homologation du circuit.",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-11-13T07:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-11-14T06:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Sous réserve d'homologation du circuit. Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1226,11 +2108,40 @@
       "end": "2027-11-20",
       "sprint": false,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-11-19T00:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp2",
+          "utc": "2027-11-19T04:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "fp3",
+          "utc": "2027-11-20T00:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-11-20T04:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-11-21T04:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1246,11 +2157,24 @@
       "end": "2027-11-28",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
-      "note": "",
+      "sessions": [
+        {
+          "type": "sprint",
+          "utc": "2027-11-27T15:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-11-28T14:00:00Z",
+          "time_ok": true
+        }
+      ],
+      "note": "Horaires des essais et qualifications pas encore publiés pour ce GP.",
       "sources": [
         "https://www.motogp.com/en/news/2026/09/25/2027-motogp-calendar-revealed/1092589",
-        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+        "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates",
+        "https://www.gp-inside.com/motogp-2027-le-grand-prix-passe-a-15h-la-sprint-a-16h/",
+        "https://autoaction.com.au/2026/12/12/2027-motogp-race-start-times-australia-f1-adelaide"
       ]
     },
     {
@@ -1266,11 +2190,40 @@
       "end": "2027-12-05",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-12-03T13:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-12-03T17:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-12-04T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-12-04T18:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-12-05T16:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     },
     {
@@ -1286,11 +2239,40 @@
       "end": "2027-12-12",
       "sprint": true,
       "date_ok": true,
-      "sessions": [],
+      "sessions": [
+        {
+          "type": "fp1",
+          "utc": "2027-12-10T09:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sq",
+          "utc": "2027-12-10T13:30:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "sprint",
+          "utc": "2027-12-11T10:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "quali",
+          "utc": "2027-12-11T14:00:00Z",
+          "time_ok": true
+        },
+        {
+          "type": "race",
+          "utc": "2027-12-12T13:00:00Z",
+          "time_ok": true
+        }
+      ],
       "note": "",
       "sources": [
         "https://www.racefans.net/2027-f1-season/2027-f1-calendar/",
-        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set"
+        "https://www.gpblog.com/en/breaking-news/f1-announces-2027-calendar-as-bahrain-testing-dates-and-british-gp-weekend-are-set",
+        "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+        "https://horizonf1.fr/horaires-f1-2027/",
+        "https://f1ingenerale.com/en/formula-1-news/f1-2027-calendar-uk-singapore-start-times/"
       ]
     }
   ]

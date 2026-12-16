@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "verified": "2026-12-09",
+  "verified": "2026-12-16",
   "matches": [
     {
       "date": "2026-08-08",
@@ -544,7 +544,7 @@
       "venue": "FDI Stadium (René-Bougnol)",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "35-31",
       "note": "14e journée",
       "sources": [
         "https://www.lnh.fr/daikin-starligue/calendriers/20262027/dsl/j14/montpellier/caen",
@@ -560,7 +560,7 @@
       "venue": "Patinoire Végapolis",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "6-5",
       "note": "11e journée",
       "sources": [
         "https://www.montpellier-vipers.com/",
@@ -576,7 +576,7 @@
       "venue": "Septeo Stadium",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "26-29",
       "note": "",
       "sources": [
         "https://www.epcrugby.com/champions-cup/clubs/montpellier-herault-rugby/fixtures-results",
@@ -618,17 +618,33 @@
     {
       "date": "2026-12-19",
       "sport": "hockey",
-      "time": "",
+      "time": "19h00",
       "opponent": "Annecy",
       "competition": "Division 2 · poule B",
       "venue": "Patinoire Végapolis",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "Date selon le site du club et Oazis (billetterie du club, même origine) ; horaire non publié (19h00 probable)",
+      "note": "12e journée",
       "sources": [
-        "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
-        "https://oazis.app/en/event/hockey-sur-glace-vipers-de-montpellier-chevaliers-du-lac-d"
+        "https://www.montpellier-vipers.com/",
+        "https://www.autourduterrain.fr/hockey/clubs/annecy-hockey-club"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "sport": "foot",
+      "time": "15h30",
+      "opponent": "La Tamponnaise",
+      "competition": "Coupe de France",
+      "venue": "Stade de la Mosson",
+      "date_ok": true,
+      "time_ok": true,
+      "score": "",
+      "note": "32e de finale (beIN SPORTS)",
+      "sources": [
+        "https://mhscfoot.com/depeches/calendrier-mhsc-vs-la-tamponnaise-se-jouera-a-la-mosson/",
+        "https://www.ouest-france.fr/sport/football/resultats-matchs/match-la-tamponnaise-montpellier-2349-1631/"
       ]
     },
     {
@@ -751,12 +767,13 @@
       "opponent": "Dijon",
       "competition": "Division 2 · poule B",
       "venue": "Patinoire Végapolis",
-      "date_ok": false,
+      "date_ok": true,
       "time_ok": false,
       "score": "",
-      "note": "",
+      "note": "Horaire non publié par le club ; l'agenda Graden indique 18h00, à recouper",
       "sources": [
-        "https://www.montpellier-vipers.com/prochains-matchs-vipers/"
+        "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
+        "https://www.graden.fr/event/montpellier-dijon-m-2027"
       ]
     },
     {
@@ -824,22 +841,6 @@
       ]
     },
     {
-      "date": "2027-02-05",
-      "sport": "hand",
-      "time": "",
-      "opponent": "Tremblay",
-      "competition": "Starligue",
-      "venue": "",
-      "date_ok": true,
-      "time_ok": false,
-      "score": "",
-      "note": "",
-      "sources": [
-        "https://www.betexplorer.com/handball/team/montpellier/Qopo6dYu/fixtures/",
-        "https://www.365scores.com/handball/team/montpellier-8120/matches"
-      ]
-    },
-    {
       "date": "2027-02-06",
       "sport": "hockey",
       "time": "",
@@ -852,6 +853,22 @@
       "note": "Dernier match à domicile de saison régulière",
       "sources": [
         "https://www.montpellier-vipers.com/prochains-matchs-vipers/"
+      ]
+    },
+    {
+      "date": "2027-02-07",
+      "sport": "hand",
+      "time": "17h00",
+      "opponent": "Tremblay",
+      "competition": "Starligue",
+      "venue": "FDI Stadium (René-Bougnol)",
+      "date_ok": true,
+      "time_ok": true,
+      "score": "",
+      "note": "16e journée, dimanche (beIN SPORTS)",
+      "sources": [
+        "https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier",
+        "https://www.tremblayhandball.com/calendrier"
       ]
     },
     {
@@ -904,6 +921,22 @@
       ]
     },
     {
+      "date": "2027-02-16",
+      "sport": "hand",
+      "time": "20h45",
+      "opponent": "Limoges",
+      "competition": "Ligue européenne EHF",
+      "venue": "",
+      "date_ok": true,
+      "time_ok": false,
+      "score": "",
+      "note": "Barrage aller. 20h45 selon le seul site du club",
+      "sources": [
+        "https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier",
+        "https://www.lnh.fr/lnh/news/bilan-solide-domicile-et-affiche-100-francaise-en-playoffs-europeens"
+      ]
+    },
+    {
       "date": "2027-02-17",
       "sport": "volley",
       "time": "19h30",
@@ -920,22 +953,6 @@
       ]
     },
     {
-      "date": "2027-02-19",
-      "sport": "hand",
-      "time": "",
-      "opponent": "PSG",
-      "competition": "Starligue",
-      "venue": "Sud de France Arena",
-      "date_ok": false,
-      "time_ok": false,
-      "score": "",
-      "note": "Sud de France Arena selon le club et le PSG ; le PSG affiche le 19/02 dans le titre mais « jeudi 18 février (à confirmer) » dans la date ; horaire non publié",
-      "sources": [
-        "https://www.montpellierhandball.com/equipe-pro-masculine/calendrier-resultats/",
-        "https://www.psg.fr/handball/calendrier?period=Feb"
-      ]
-    },
-    {
       "date": "2027-02-20",
       "sport": "rugby",
       "time": "",
@@ -948,6 +965,22 @@
       "note": "Week-end des 20-21/02",
       "sources": [
         "https://www.tv-direct.fr/sport-direct/rugby/"
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "sport": "hand",
+      "time": "17h00",
+      "opponent": "PSG",
+      "competition": "Starligue",
+      "venue": "Sud de France Arena",
+      "date_ok": false,
+      "time_ok": false,
+      "score": "",
+      "note": "18e journée. Dimanche 21/02 à 17h00 selon le club ; le PSG affiche encore le vendredi 19/02 « à confirmer »",
+      "sources": [
+        "https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier",
+        "https://www.psg.fr/en/handball/fixtures/season/2026-27"
       ]
     },
     {
