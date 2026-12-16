@@ -277,7 +277,8 @@
         "https://www.footmercato.net/france/ligue-2/classement",
         "https://www.footamax.com/football/ligue-2/2/resultats-classement-2026-2027/J15.html",
         "https://www.beinsports.com/fr-fr/football/ligue-2/articles-video/ligue-2-en-panne-d-inspiration-montpellier-cale-%C3%A0-sochaux-et-termine-l-ann%C3%A9e-au-pied-du-podium-2026-12-14",
-        "https://www.livefoot.fr/equipe/montpellier/classement"
+        "https://www.livefoot.fr/equipe/montpellier/classement",
+        "https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm"
       ]
     },
     {
@@ -501,7 +502,8 @@
         "https://itsrugby.fr/competitions/top-14/",
         "https://sports.orange.fr/rugby/top-14/classement-equipes.html",
         "https://sports.orange.fr/rugby/top-14/article/top-14-j11-toulon-prend-le-meilleur-sur-bordeaux-begles-exclu-CNT000002ueaxS.html",
-        "https://www.planete-rugby.com/20027-top-14-toulon-bat-bordeaux-begles-20-6-avec-le-bonus-et-remonte-a-la-6e-place/"
+        "https://www.planete-rugby.com/20027-top-14-toulon-bat-bordeaux-begles-20-6-avec-le-bonus-et-remonte-a-la-6e-place/",
+        "https://www.rugbypass.com/fr/live/pau-vs-toulouse/table/"
       ]
     },
     {
@@ -597,7 +599,8 @@
       "sources": [
         "https://skysports.com/rugbyunion/competitions/investec-champions-cup/tables",
         "https://www.rugbypass.com/fr/live/bath-vs-cardiff-blues/table/",
-        "https://rugby365.com/live/bath-vs-cardiff-blues/table/"
+        "https://rugby365.com/live/bath-vs-cardiff-blues/table/",
+        "https://www.rugbypass.com/live/bulls-vs-montpellier/table/"
       ]
     },
     {
@@ -849,7 +852,8 @@
         "https://hbcnantes.com/equipe-professionnelle/classement/",
         "https://handnews.fr/championnat/lidl-starligue/",
         "https://handnews.fr/2026/stl-j14-nantes-terrasse-paris-avec-un-ian-tarrafeta-xxl/",
-        "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/nantes/les-handballeurs-du-hbc-nantes-s-imposent-face-au-psg-et-prennent-la-tete-de-la-starligue-dans-un-hall-xxl-en-ebullition-8087788?at_locale=32"
+        "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/nantes/les-handballeurs-du-hbc-nantes-s-imposent-face-au-psg-et-prennent-la-tete-de-la-starligue-dans-un-hall-xxl-en-ebullition-8087788?at_locale=32",
+        "https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp"
       ]
     },
     {
@@ -1098,7 +1102,8 @@
       "note": "",
       "sources": [
         "https://spikelive.fr/ligue/lam",
-        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle"
+        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
+        "https://www.365scores.com/jp/volleyball/team/montpellier-15921/standings"
       ]
     },
     {
@@ -1342,7 +1347,9 @@
       "sources": [
         "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
         "https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9",
-        "https://www.hockeyfrance.com/competitions/2026/12/12/d2-j11-resultats-un-hcmp-roanne-exceptionnel/"
+        "https://www.hockeyfrance.com/competitions/2026/12/12/d2-j11-resultats-un-hcmp-roanne-exceptionnel/",
+        "https://scorenco.com/hockey-sur-glace/clubs/ducs-de-dijon-3ere/1-5xq6",
+        "https://arenas-app.com/classement/hockey-division-2-poule-b"
       ]
     }
   ]

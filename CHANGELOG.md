@@ -1,5 +1,17 @@
 # Journal des mises à jour
 
+## 2026-12-16 · Classements (passage du soir)
+
+Clé `verified` au 16/12. Aucun match de championnat ou de poule trouvé pour le 16/12 ; aucune ligne de classement ne change. Sources consultées ajoutées.
+- Ligue 2 (après la 15e journée) : tableau identique chez https://www.footmercato.net/france/ligue-2/classement et https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm. Montpellier 4e (26 pts).
+- Top 14 (après la 11e journée) : tableau publié retrouvé à l'identique chez https://www.rugbypass.com/fr/live/pau-vs-toulouse/table/ (seule source lisible ce soir, en plus de celles des passages précédents). Montpellier 4e (32 pts). 12e journée les 19 et 20/12 (https://www.allrugby.com/competitions/top-14/calendrier.html).
+- Champions Cup (poule 4) : tableau identique chez https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables et https://www.rugbypass.com/live/bulls-vs-montpellier/table/. Montpellier 3e (5 pts).
+- Starligue (après la 14e journée) : tableau publié retrouvé à l'identique chez https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp (seule source à jour lisible ce soir ; 365scores en retard). Montpellier 3e (20 pts). Prochain match le 22/12.
+- Ligue A volley (après la 10e journée) : même ordre et mêmes points chez https://spikelive.fr/ligue/lam et https://www.365scores.com/jp/volleyball/team/montpellier-15921/standings. Montpellier 8e (13 pts). 11e journée du 17 au 19/12 (https://spikelive.fr/ligue/lam/calendrier).
+- Ligue des champions CEV (poule B) : tableau inchangé chez la CEV (https://championsleague.cev.eu/men) ; site de Perugia non accessible ce soir. Montpellier 3e (0 pt).
+- Division 2 hockey (après la 11e journée) : même ordre et mêmes points chez https://scorenco.com/hockey-sur-glace/clubs/ducs-de-dijon-3ere/1-5xq6 et https://arenas-app.com/classement/hockey-division-2-poule-b (ce dernier mêle d'anciennes lignes en double, écartées). Page de la fédération non accessible. Montpellier 1er (28 pts).
+- Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-16 · Mise à jour hebdo
 
 Calendrier (`data/matches.json`, `verified` au 16/12)
