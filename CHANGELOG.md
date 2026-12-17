@@ -1,5 +1,17 @@
 # Journal des mises à jour
 
+## 2026-12-17 · Classements (passage du soir)
+
+Clé `verified` au 17/12. Un seul classement change : la Ligue A volley.
+- Ligue A volley (11e journée en cours, du 17 au 19/12) : Toulouse 3-1 Poitiers le 17/12 (https://spikelive.fr/ligue/lam/journee/11). Toulouse passe 1er (25 → 28 pts) devant Tours (25 pts) ; Poitiers reste 7e (18 pts, 11 matchs joués). Même ordre et mêmes points pour toutes les équipes chez https://www.sofascore.com/volleyball/tournament/france/ligue-a/833 et https://www.365scores.com/fi/volleyball/team/montpellier-15921/standings (sets donnés par ce dernier, conformes au résultat). Écartés car pas encore à jour : tableau de spikelive (copie du matin) et version anglaise de 365scores (match compté, points non ajoutés). Montpellier reste 8e (13 pts), avant Montpellier – Tourcoing le 18/12 à 20h00. `as_of` et `sources` mis à jour.
+- Ligue 2 (après la 15e journée) : tableau identique chez https://www.footmercato.net/france/ligue-2/classement et https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm. Montpellier 4e (26 pts).
+- Top 14 (après la 11e journée) : tableau publié retrouvé à l'identique chez https://www.rugbypass.com/fr/live/pau-vs-toulouse/table/?g=943220 (seule source lisible ce soir, en plus de celles des passages précédents). Montpellier 4e (32 pts).
+- Champions Cup (poule 4) : tableau identique chez https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables et https://www.rugbypass.com/live/bulls-vs-montpellier/table/. Montpellier 3e (5 pts).
+- Starligue (après la 14e journée) : tableau publié retrouvé à l'identique chez https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp (seule source lisible ce soir). Montpellier 3e (20 pts).
+- Ligue des champions CEV (poule B) : tableau inchangé chez https://championsleague.cev.eu/men (copie du 16/12 au soir, seule source lisible ce soir). Montpellier 3e (0 pt).
+- Division 2 hockey (après la 11e journée) : points, ordre et buts inchangés chez https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9 (seule source lisible ce soir ; page de la fédération non accessible). Montpellier 1er (28 pts).
+- Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-16 · Classements (passage du soir)
 
 Clé `verified` au 16/12. Aucun match de championnat ou de poule trouvé pour le 16/12 ; aucune ligne de classement ne change. Sources consultées ajoutées.

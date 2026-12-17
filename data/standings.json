@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "competitions": [
     {
       "id": "ligue2",
@@ -941,28 +941,28 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 10e journée",
+      "as_of": "Au 17/12/2026, 11e journée en cours (avant Montpellier – Tourcoing du 18/12)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
+          "team": "Toulouse",
+          "values": [
+            11,
+            9,
+            2,
+            "29-11",
+            28
+          ]
+        },
+        {
+          "rank": 2,
           "team": "Tours",
           "values": [
             10,
             9,
             1,
             "29-13",
-            25
-          ]
-        },
-        {
-          "rank": 2,
-          "team": "Toulouse",
-          "values": [
-            10,
-            8,
-            2,
-            "26-10",
             25
           ]
         },
@@ -1014,10 +1014,10 @@
           "rank": 7,
           "team": "Poitiers",
           "values": [
-            10,
+            11,
             6,
-            4,
-            "23-18",
+            5,
+            "24-21",
             18
           ]
         },
@@ -1101,9 +1101,9 @@
       ],
       "note": "",
       "sources": [
-        "https://spikelive.fr/ligue/lam",
-        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
-        "https://www.365scores.com/jp/volleyball/team/montpellier-15921/standings"
+        "https://www.sofascore.com/volleyball/tournament/france/ligue-a/833",
+        "https://www.365scores.com/fi/volleyball/team/montpellier-15921/standings",
+        "https://spikelive.fr/ligue/lam/journee/11"
       ]
     },
     {
