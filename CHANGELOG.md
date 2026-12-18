@@ -1,5 +1,20 @@
 # Journal des mises à jour
 
+## 2026-12-18 · Classements (passage du soir)
+
+Clé `verified` au 18/12. Un seul classement change : la Ligue A volley.
+- Ligue A volley (11e journée en cours, du 17 au 19/12). Résultats du 18/12 : Montpellier 1-3 Tourcoing (https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-tourcoing-15921-15927-5712), Cannes 3-0 Tours (https://spikelive.fr/ligue/lam/journee/11), Saint-Nazaire 3-2 Sète (https://spikelive.fr/equipe/saintnazaire ; https://scores24.live/fr/volleyball/m-18-12-2026-st-nazaire-vb-arago-de-sete-prediction).
+  - Montpellier passe de la 8e à la 9e place (13 pts), derrière Saint-Nazaire (11 → 13 pts, 5 victoires contre 4). Tourcoing 3e → 2e (24 → 27 pts), Tours 2e → 3e (25 pts), Cannes 5e → 4e (19 → 22 pts), Nice 4e → 5e (22 pts), Sète reste 10e (10 → 11 pts).
+  - Tableau complet, sets compris : https://www.365scores.com/de/volleyball/team/montpellier-15921/standings. Recoupement : spikelive n'a pas encore rafraîchi son tableau général, mais ses pages club donnent le même ordre et les mêmes points pour les rangs 3 à 7 (https://spikelive.fr/equipe/nice), 8 à 12 (https://spikelive.fr/equipe/sete) et 12 à 14 (https://spikelive.fr/equipe/plessisrobinson, copie du 15/12, équipes n'ayant pas rejoué). Rangs 1 et 2 : Toulouse 28 pts et Tourcoing 27 pts chez https://www.sofascore.com/en-us/volleyball/tournament/france/ligue-a/833, qui n'a pas encore intégré Cannes – Tours.
+  - Restent à jouer le 19/12 : Plessis-Robinson – Nice, Paris – Royan, Chaumont – Narbonne.
+- Ligue 2 (après la 15e journée) : tableau identique chez https://www.footmercato.net/france/ligue-2/classement et https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm. Montpellier 4e (26 pts).
+- Top 14 (après la 11e journée) : tableau publié retrouvé à l'identique chez https://www.rugbypass.com/fr/live/pau-vs-toulouse/table/?g=943220 (seule source lisible ce soir, en plus de celles des passages précédents). Montpellier 4e (32 pts). 12e journée les 19 et 20/12 (https://www.rugbypass.com/fr/live/lyon-vs-toulon/).
+- Champions Cup (poule 4) : tableau identique chez https://www.skysports.com/rugbyunion/competitions/investec-champions-cup/tables et https://www.rugbypass.com/live/bulls-vs-montpellier/table/. Montpellier 3e (5 pts).
+- Starligue (après la 14e journée) : tableau publié retrouvé à l'identique chez https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp (seule source lisible ce soir). Montpellier 3e (20 pts).
+- Ligue des champions CEV (poule B) : tableau inchangé chez https://championsleague.cev.eu/men (seule source lisible ce soir). Montpellier 3e (0 pt).
+- Division 2 hockey (après la 11e journée) : points, ordre et buts inchangés chez https://scorenco.com/hockey-sur-glace/clubs/ducs-de-dijon-3ere/1-5xq6 (seule source à jour lisible ce soir). Montpellier 1er (28 pts). 12e journée le 19/12 (https://www.hockeyfrance.com/competitions/2026/12/18/d2-j12-conclure-lannee-2026-en-beaute/).
+- Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-17 · Classements (passage du soir)
 
 Clé `verified` au 17/12. Un seul classement change : la Ligue A volley.
