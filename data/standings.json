@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-18",
+  "verified": "2026-12-19",
   "competitions": [
     {
       "id": "ligue2",
@@ -278,7 +278,8 @@
         "https://www.footamax.com/football/ligue-2/2/resultats-classement-2026-2027/J15.html",
         "https://www.beinsports.com/fr-fr/football/ligue-2/articles-video/ligue-2-en-panne-d-inspiration-montpellier-cale-%C3%A0-sochaux-et-termine-l-ann%C3%A9e-au-pied-du-podium-2026-12-14",
         "https://www.livefoot.fr/equipe/montpellier/classement",
-        "https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm"
+        "https://m.maxifoot.fr/ligue-2/montpellier-n-avance-plus-foot-469648.htm",
+        "https://dominosligue2.fr/classement"
       ]
     },
     {
@@ -296,7 +297,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 11e journée",
+      "as_of": "Après la 11e journée (avant Clermont – Montpellier du 19/12, 12e journée en cours)",
       "verified": true,
       "rows": [
         {
@@ -600,7 +601,9 @@
         "https://skysports.com/rugbyunion/competitions/investec-champions-cup/tables",
         "https://www.rugbypass.com/fr/live/bath-vs-cardiff-blues/table/",
         "https://rugby365.com/live/bath-vs-cardiff-blues/table/",
-        "https://www.rugbypass.com/live/bulls-vs-montpellier/table/"
+        "https://www.rugbypass.com/live/bulls-vs-montpellier/table/",
+        "https://bullsrugby.co.za/investec-champions-cup-2026-2027-table/",
+        "https://www.epcrugby.com/champions-cup/clubs/northampton-saints/pool-tables"
       ]
     },
     {
@@ -941,7 +944,7 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Au 18/12/2026, 11e journée en cours (après Montpellier – Tourcoing, 1-3 ; trois matchs à jouer le 19/12)",
+      "as_of": "Après la 11e journée",
       "verified": true,
       "rows": [
         {
@@ -979,6 +982,17 @@
         },
         {
           "rank": 4,
+          "team": "Nice",
+          "values": [
+            11,
+            8,
+            3,
+            "28-16",
+            24
+          ]
+        },
+        {
+          "rank": 5,
           "team": "Cannes",
           "values": [
             11,
@@ -989,25 +1003,14 @@
           ]
         },
         {
-          "rank": 5,
-          "team": "Nice",
-          "values": [
-            10,
-            7,
-            3,
-            "25-14",
-            22
-          ]
-        },
-        {
           "rank": 6,
           "team": "Chaumont",
           "values": [
-            10,
-            6,
+            11,
+            7,
             4,
-            "21-16",
-            18
+            "24-16",
+            21
           ]
         },
         {
@@ -1056,23 +1059,23 @@
         },
         {
           "rank": 11,
-          "team": "Narbonne",
+          "team": "Paris",
           "values": [
-            10,
+            11,
             3,
-            7,
-            "13-25",
-            7
+            8,
+            "15-24",
+            10
           ]
         },
         {
           "rank": 12,
-          "team": "Paris",
+          "team": "Narbonne",
           "values": [
-            10,
-            2,
+            11,
+            3,
             8,
-            "12-24",
+            "13-28",
             7
           ]
         },
@@ -1080,10 +1083,10 @@
           "rank": 13,
           "team": "Royan",
           "values": [
-            10,
+            11,
             2,
-            8,
-            "13-28",
+            9,
+            "13-31",
             6
           ]
         },
@@ -1091,21 +1094,23 @@
           "rank": 14,
           "team": "Plessis-Robinson",
           "values": [
-            10,
+            11,
             1,
-            9,
-            "8-28",
-            5
+            10,
+            "10-31",
+            6
           ]
         }
       ],
       "note": "",
       "sources": [
-        "https://www.365scores.com/de/volleyball/team/montpellier-15921/standings",
-        "https://spikelive.fr/equipe/sete",
-        "https://spikelive.fr/equipe/nice",
-        "https://spikelive.fr/equipe/plessisrobinson",
-        "https://www.sofascore.com/en-us/volleyball/tournament/france/ligue-a/833"
+        "https://spikelive.fr/equipe/tours",
+        "https://spikelive.fr/equipe/montpellier",
+        "https://spikelive.fr/equipe/narbonne",
+        "https://spikelive.fr/ligue/lam/calendrier",
+        "https://scores24.live/fr/volleyball/m-19-12-2026-plessis-robinson-nice-volley-ball-prediction",
+        "https://scores24.live/fr/volleyball/m-19-12-2026-chaumont-52-narbonne-volley-prediction",
+        "https://www.365scores.com/fr/volleyball/league/lnv-ligue-a-5712/standings"
       ]
     },
     {
@@ -1191,7 +1196,7 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 11e journée (12/12/2026)",
+      "as_of": "Après la 11e journée (avant Montpellier – Annecy du 19/12)",
       "verified": true,
       "rows": [
         {

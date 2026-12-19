@@ -1,5 +1,20 @@
 # Journal des mises à jour
 
+## 2026-12-19 · Classements (passage du soir)
+
+Clé `verified` au 19/12. Un seul tableau change : la Ligue A volley. Top 14 et Division 2 hockey ont joué (ou jouent) leur 12e journée, pas encore vérifiable : tableaux de la 11e journée conservés, `as_of` précisé.
+- Ligue A volley (11e journée terminée) : résultats du 19/12 Plessis-Robinson 2-3 Nice, Paris 3-0 Royan, Chaumont 3-0 Narbonne (https://spikelive.fr/ligue/lam/calendrier). Nice 5e → 4e (22 → 24 pts) devant Cannes (22 pts), Chaumont reste 6e (18 → 21 pts), Paris 12e → 11e (7 → 10 pts) devant Narbonne (7 pts), Plessis-Robinson reste 14e (5 → 6 pts). Montpellier reste 9e (13 pts).
+  - Source 1, données du 19/12 à 22h59 : https://spikelive.fr/equipe/tours (rangs 1 à 5), https://spikelive.fr/equipe/montpellier (7 à 11), https://spikelive.fr/equipe/narbonne (10 à 14) ; le 6e, Chaumont, s'en déduit avec son résultat.
+  - Source 2 : https://scores24.live/fr/volleyball/m-19-12-2026-plessis-robinson-nice-volley-ball-prediction et https://scores24.live/fr/volleyball/m-19-12-2026-chaumont-52-narbonne-volley-prediction (rangs 3 à 7 et 11 à 14) ; https://www.365scores.com/fr/volleyball/league/lnv-ligue-a-5712/standings (arrêté au 18/12) pour les équipes n'ayant pas rejoué. Sets des six équipes du 19/12 : total de la veille plus le résultat, conformes aux ratios de spikelive.
+- Top 14 (12e journée en cours, Bordeaux-Bègles – Pau le 20/12 à 21h05) : résultats du 19/12 Lyon 28-15 Toulon, Bayonne 68-27 Perpignan, Clermont 20-16 Montpellier, La Rochelle 12-25 Castres, Racing 92 44-34 Vannes, Stade Français 32-28 Toulouse (https://all.rugby/tournament/top-14/table).
+  - Un seul tableau à jour, et encore sans Stade Français – Toulouse : https://www.rugbypass.com/fr/top-14/standings/ (Montpellier 4e, 33 pts). https://itsrugby.fr/competitions/top-14/ est resté à la 11e journée (identique au tableau publié) et allrugby à la 10e. Tableau de la 11e journée conservé : Montpellier 4e (32 pts).
+- Division 2 hockey (12e journée le 19/12, Montpellier – Annecy à 19h00) : aucun résultat trouvé ce soir. Tableau de la 11e journée conservé, points et buts identiques chez https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/-5xo9. Montpellier 1er (28 pts).
+- Ligue 2 (après la 15e journée) : tableau identique chez https://dominosligue2.fr/classement et https://www.footamax.com/football/ligue-2/2/resultats-classement-2026-2027/J15.html. Montpellier 4e (26 pts).
+- Champions Cup (poule 4) : ordre et points identiques chez https://www.epcrugby.com/champions-cup/clubs/northampton-saints/pool-tables et https://bullsrugby.co.za/investec-champions-cup-2026-2027-table/. Montpellier 3e (5 pts).
+- Starligue (après la 14e journée) : tableau publié retrouvé à l'identique chez https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp (seule source à jour lisible ce soir ; https://www.pronol1.fr/handball/championnat/classement est en retard d'une journée). Montpellier 3e (20 pts).
+- Ligue des champions CEV (poule B) : tableau inchangé chez https://championsleague.cev.eu/men. Désaccord : https://www.365scores.com/en-us/volleyball/team/montpellier-15921 donne les mêmes points mais inverse les équipes à égalité (Montpellier 4e) ; dernier classement vérifié conservé. Montpellier 3e (0 pt).
+- Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-18 · Classements (passage du soir)
 
 Clé `verified` au 18/12. Un seul classement change : la Ligue A volley.
