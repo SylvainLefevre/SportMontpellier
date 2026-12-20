@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-12-20 · Classements (passage du soir)
+
+Clé `verified` au 20/12. Deux tableaux changent : Top 14 et Division 2 hockey, tous deux après leur 12e journée.
+- Top 14 (12e journée terminée avec Bordeaux-Bègles 7-30 Pau le 20/12) : Montpellier reste 4e (32 → 33 pts, bonus défensif à Clermont 20-16). Pau reste 1er (37 → 42 pts, bonus offensif, 4 essais à 1), Toulouse 2e (38 pts), Lyon 5e → 3e (36 pts), Bordeaux-Bègles 3e → 5e (32 pts), Bayonne 8e → 7e (30 pts, bonus offensif), Clermont 9e → 8e (28 pts), La Rochelle 7e → 9e (26 pts), Castres 14e → 12e (19 pts), Perpignan 12e → 13e et Vannes 13e → 14e (16 pts chacun).
+  - Tableau complet après la 12e journée : https://rugbypass.com/top-14/standings
+  - Recoupement : https://itsrugby.fr/competitions/top-14/ (copie du 19/12 au soir, avant Bordeaux-Bègles – Pau) donne les mêmes points, scores et ordre pour les douze autres équipes, sauf Bayonne à 29 pts ; le bonus offensif de Bayonne (9 essais) est confirmé par la ligue : https://top14.lnr.fr/actualite/j12-de-top-14-l-aviron-bayonnais-s-offre-un-large-succes-sur-l-usa-perpignan-68-27 (30 pts). Pau et Bordeaux-Bègles : tableau de la 11e journée vérifié plus le résultat et le bonus offensif de Pau chez https://vibrez-rugby.com/bordeaux-begles-pau-en-direct-3/ (résultats de la journée : https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-12-resultats-stats/).
+- Division 2 hockey (12e journée du 19/12) : Montpellier 4-2 Annecy, Roanne 6-1 Mulhouse, Dijon 4-3 Toulouse-Blagnac en prolongation, HCMP 7-2 Vaujany-Grenoble, Clermont-Ferrand 12-5 Toulon (https://www.hockeyfrance.com/competitions/2026/12/19/d2-j12-les-resultats-de-la-derniere-journee/). Montpellier reste 1er (28 → 31 pts), Roanne 4e → 3e (21 pts), Annecy 3e → 4e (19 pts), HCMP 6e → 5e (18 pts), Toulon 5e → 6e (16 pts), Toulouse-Blagnac 8e → 7e et Vaujany-Grenoble 7e → 8e (10 pts chacun), Dijon 9e (8 pts) devant Mulhouse (6 pts). Points, matchs joués, buts et ordre identiques chez https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/-5xo9 (tableau recalculé à partir des résultats officiels).
+- Ligue 2 (après la 15e journée, trêve), Champions Cup (poule 4), Starligue (après la 14e journée), Ligue A volley (après la 11e journée), Ligue des champions CEV (poule B) : aucun match depuis le dernier passage, tableaux inchangés. Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-19 · Classements (passage du soir)
 
 Clé `verified` au 19/12. Un seul tableau change : la Ligue A volley. Top 14 et Division 2 hockey ont joué (ou jouent) leur 12e journée, pas encore vérifiable : tableaux de la 11e journée conservés, `as_of` précisé.
