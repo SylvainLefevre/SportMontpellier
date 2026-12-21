@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-21 · Classements (passage du soir)
+
+Clé `verified` au 21/12. Aucun tableau ne change : aucun match des compétitions suivies depuis le dernier passage.
+- Ligue 2 (après la 15e journée, trêve), Top 14 (après la 12e journée, 13e journée le 27/12), Champions Cup (poule 4, reprise en janvier), Starligue (après la 14e journée), Ligue A volley (après la 11e journée), Division 2 hockey (après la 12e journée) : tableaux inchangés.
+- Ligue des champions CEV (poule B) : 2e journée pas encore jouée (Perugia disputait le Championnat du monde des clubs jusqu'au 20/12 ; Montpellier – Perugia le 05/01). Points identiques chez https://www.365scores.com/volleyball/team/volley-perugia-16114, qui place toujours Montpellier 4e à égalité avec Dinamo Bucarest ; dernier classement vérifié conservé (Montpellier 3e, 0 pt).
+- Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-20 · Classements (passage du soir)
 
 Clé `verified` au 20/12. Deux tableaux changent : Top 14 et Division 2 hockey, tous deux après leur 12e journée.
