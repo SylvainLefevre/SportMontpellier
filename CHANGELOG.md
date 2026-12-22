@@ -1,5 +1,15 @@
 # Journal des mises à jour
 
+## 2026-12-22 · Classements (passage du soir)
+
+Clé `verified` au 22/12. Un seul tableau change : la Ligue A volley, après sa 12e journée.
+- Ligue A volley (12e journée terminée) : Sète 1-3 Tours (21/12) ; le 22/12 Narbonne 3-0 Paris, Poitiers 1-3 Chaumont, Nice 0-3 Montpellier, Royan 0-3 Plessis-Robinson, Saint-Nazaire 1-3 Cannes, Tourcoing 3-2 Toulouse (https://spikelive.fr/ligue/lam/calendrier ; Nice – Montpellier et Saint-Nazaire – Cannes aussi chez https://www.nicepremium.fr/sports/resultats-sportifs-cote-azur-22-decembre-2026/).
+  - Montpellier passe de la 9e à la 8e place (13 → 16 pts), devant Saint-Nazaire (13 pts). Tourcoing 2e → 1er et Toulouse 1er → 2e (29 pts chacun, 10 victoires contre 9), Tours reste 3e (28 pts), Cannes 5e → 4e (25 pts), Chaumont 6e → 5e et Nice 4e → 6e (24 pts, Chaumont au ratio de sets), Narbonne 12e → 11e (10 pts), Plessis-Robinson 14e → 12e (9 pts), Royan 13e (6 pts).
+  - Paris 11e → 14e (4 pts) : 6 points retirés par la DNACG le 20/12, rétrogradation à titre conservatoire et exclusion des phases finales (https://www.ouest-france.fr/sport/volley/volley-retrogradation-a-titre-conservatoire-retrait-de-six-points-paris-18-fois-champion-de-france-lourdement-sanctionne-par-la-dnacg-4a704502-fcbd-11f1-ac39-07ca3283b1bc ; Midi Libre via https://www.titrespresse.com/33664302603/paris-volley-lnv). Le passage du 21/12 ne l'avait pas intégré.
+  - Tableau complet, sanction comprise : https://volstar.live/club/plessis-robinson. Recoupement : https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle et https://www.365scores.com/fr/volleyball/team/nice-vb-15924/standings donnent les mêmes matchs, sets, points et ordre pour les 13 autres équipes (Paris à 10 pts, sanction non appliquée).
+- Starligue (15e journée en cours) : résultats du 22/12 Saint-Raphaël 27-33 Montpellier (https://www.montpellierhandball.com/daikin-starligue-le-mhb-finit-lannee-avec-le-sourire/), Chambéry 31-26 Toulouse (https://handnews.fr/2026/stl-j15-chambery-vainqueur-a-toulouse-montpellier-prend-sa-revanche-1-2/), Nantes 38-28 Limoges (https://www.beinsports.com/fr-fr/handball/lnh-star-ligue/articles-video/daikin-starligue-le-hbc-nantes-champion-d-automne-en-%C3%A9crasant-limoges-2026-12-22), Dunkerque 22-29 Saran ; Tremblay – Aix non trouvé, et Chartres – Sélestat, Paris – Nîmes, Caen – Cesson-Rennes se jouent le 23/12. Aucun tableau complet à jour : tableau de la 14e journée conservé (Montpellier 3e, 20 pts).
+- Ligue 2 (après la 15e journée, trêve), Top 14 (13e journée le 27/12), Champions Cup (poule 4, reprise en janvier), Division 2 hockey (après la 12e journée), Ligue des champions CEV (poule B, Montpellier – Perugia le 05/01) : aucun match depuis le dernier passage, tableaux inchangés. Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-21 · Classements (passage du soir)
 
 Clé `verified` au 21/12. Aucun tableau ne change : aucun match des compétitions suivies depuis le dernier passage.

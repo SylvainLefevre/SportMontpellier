@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-21",
+  "verified": "2026-12-22",
   "competitions": [
     {
       "id": "ligue2",
@@ -943,105 +943,105 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 11e journée",
+      "as_of": "Après la 12e journée",
       "verified": true,
       "rows": [
         {
           "rank": 1,
-          "team": "Toulouse",
+          "team": "Tourcoing",
           "values": [
-            11,
-            9,
+            12,
+            10,
             2,
-            "29-11",
-            28
+            "34-15",
+            29
           ]
         },
         {
           "rank": 2,
-          "team": "Tourcoing",
+          "team": "Toulouse",
           "values": [
-            11,
+            12,
             9,
-            2,
-            "31-13",
-            27
+            3,
+            "31-14",
+            29
           ]
         },
         {
           "rank": 3,
           "team": "Tours",
           "values": [
-            11,
-            9,
+            12,
+            10,
             2,
-            "29-16",
-            25
+            "32-17",
+            28
           ]
         },
         {
           "rank": 4,
-          "team": "Nice",
+          "team": "Cannes",
           "values": [
-            11,
-            8,
+            12,
+            9,
             3,
-            "28-16",
-            24
+            "29-17",
+            25
           ]
         },
         {
           "rank": 5,
-          "team": "Cannes",
+          "team": "Chaumont",
           "values": [
-            11,
+            12,
             8,
-            3,
-            "26-16",
-            22
+            4,
+            "27-17",
+            24
           ]
         },
         {
           "rank": 6,
-          "team": "Chaumont",
+          "team": "Nice",
           "values": [
-            11,
-            7,
+            12,
+            8,
             4,
-            "24-16",
-            21
+            "28-19",
+            24
           ]
         },
         {
           "rank": 7,
           "team": "Poitiers",
           "values": [
-            11,
+            12,
             6,
-            5,
-            "24-21",
+            6,
+            "25-24",
             18
           ]
         },
         {
           "rank": 8,
-          "team": "Saint-Nazaire",
+          "team": "Montpellier",
           "values": [
-            11,
+            12,
             5,
-            6,
-            "18-23",
-            13
+            7,
+            "22-24",
+            16
           ]
         },
         {
           "rank": 9,
-          "team": "Montpellier",
+          "team": "Saint-Nazaire",
           "values": [
-            11,
-            4,
+            12,
+            5,
             7,
-            "19-24",
+            "19-26",
             13
           ]
         },
@@ -1049,67 +1049,67 @@
           "rank": 10,
           "team": "Sète",
           "values": [
-            11,
+            12,
             3,
-            8,
-            "16-25",
+            9,
+            "17-28",
             11
           ]
         },
         {
           "rank": 11,
-          "team": "Paris",
+          "team": "Narbonne",
           "values": [
-            11,
-            3,
+            12,
+            4,
             8,
-            "15-24",
+            "16-28",
             10
           ]
         },
         {
           "rank": 12,
-          "team": "Narbonne",
+          "team": "Plessis-Robinson",
           "values": [
-            11,
-            3,
-            8,
-            "13-28",
-            7
+            12,
+            2,
+            10,
+            "13-31",
+            9
           ]
         },
         {
           "rank": 13,
           "team": "Royan",
           "values": [
-            11,
+            12,
             2,
-            9,
-            "13-31",
+            10,
+            "13-34",
             6
           ]
         },
         {
           "rank": 14,
-          "team": "Plessis-Robinson",
+          "team": "Paris",
           "values": [
-            11,
-            1,
-            10,
-            "10-31",
-            6
+            12,
+            3,
+            9,
+            "15-27",
+            4
           ]
         }
       ],
-      "note": "",
+      "note": "Paris : 6 points retirés par la DNACG (décision du 20/12), rétrogradé à titre conservatoire et exclu des phases finales.",
       "sources": [
-        "https://spikelive.fr/equipe/tours",
-        "https://spikelive.fr/equipe/montpellier",
-        "https://spikelive.fr/equipe/narbonne",
         "https://spikelive.fr/ligue/lam/calendrier",
-        "https://scores24.live/fr/volleyball/m-19-12-2026-plessis-robinson-nice-volley-ball-prediction",
-        "https://scores24.live/fr/volleyball/m-19-12-2026-chaumont-52-narbonne-volley-prediction",
-        "https://www.365scores.com/fr/volleyball/league/lnv-ligue-a-5712/standings"
+        "https://spikelive.fr/ligue/lam",
+        "https://volstar.live/club/plessis-robinson",
+        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
+        "https://www.365scores.com/fr/volleyball/team/nice-vb-15924/standings",
+        "https://www.nicepremium.fr/sports/resultats-sportifs-cote-azur-22-decembre-2026/",
+        "https://www.ouest-france.fr/sport/volley/volley-retrogradation-a-titre-conservatoire-retrait-de-six-points-paris-18-fois-champion-de-france-lourdement-sanctionne-par-la-dnacg-4a704502-fcbd-11f1-ac39-07ca3283b1bc"
       ]
     },
     {
