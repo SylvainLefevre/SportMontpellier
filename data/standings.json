@@ -620,62 +620,62 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 14e journée",
+      "as_of": "Après la 15e journée (fin de la phase aller)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Nantes",
           "values": [
+            15,
             14,
-            13,
             0,
             1,
-            503,
-            398,
-            "+105",
-            26
+            541,
+            426,
+            "+115",
+            28
           ]
         },
         {
           "rank": 2,
           "team": "Paris",
           "values": [
+            15,
             14,
-            13,
             0,
             1,
-            485,
-            378,
-            "+107",
-            26
+            522,
+            411,
+            "+111",
+            28
           ]
         },
         {
           "rank": 3,
           "team": "Montpellier",
           "values": [
-            14,
-            9,
+            15,
+            10,
             2,
             3,
-            455,
-            416,
-            "+39",
-            20
+            488,
+            443,
+            "+45",
+            22
           ]
         },
         {
           "rank": 4,
           "team": "Limoges",
           "values": [
-            14,
+            15,
             9,
             1,
-            4,
-            469,
-            426,
-            "+43",
+            5,
+            497,
+            464,
+            "+33",
             19
           ]
         },
@@ -683,13 +683,13 @@
           "rank": 5,
           "team": "Nîmes",
           "values": [
-            14,
+            15,
             9,
             1,
-            4,
-            460,
-            450,
-            "+10",
+            5,
+            493,
+            487,
+            "+6",
             19
           ]
         },
@@ -697,165 +697,166 @@
           "rank": 6,
           "team": "Tremblay",
           "values": [
-            14,
-            8,
+            15,
+            9,
             1,
             5,
-            473,
-            444,
-            "+29",
-            17
+            510,
+            467,
+            "+43",
+            19
           ]
         },
         {
           "rank": 7,
           "team": "Aix",
           "values": [
-            14,
+            15,
             8,
             0,
-            6,
-            456,
-            429,
-            "+27",
+            7,
+            479,
+            466,
+            "+13",
             16
           ]
         },
         {
           "rank": 8,
-          "team": "Caen",
+          "team": "Saran",
           "values": [
-            14,
+            15,
             7,
-            0,
+            1,
             7,
-            416,
-            456,
-            "-40",
-            14
+            453,
+            465,
+            "-12",
+            15
           ]
         },
         {
           "rank": 9,
-          "team": "Saran",
+          "team": "Caen",
           "values": [
-            14,
-            6,
-            1,
+            15,
             7,
-            424,
-            443,
-            "-19",
-            13
+            0,
+            8,
+            448,
+            492,
+            "-44",
+            14
           ]
         },
         {
           "rank": 10,
           "team": "Toulouse",
           "values": [
-            14,
+            15,
             6,
             1,
-            7,
-            412,
-            418,
-            "-6",
+            8,
+            438,
+            449,
+            "-11",
             13
           ]
         },
         {
           "rank": 11,
-          "team": "Saint-Raphaël",
+          "team": "Chartres",
           "values": [
-            14,
-            4,
+            15,
+            5,
             1,
             9,
-            414,
-            470,
-            "-56",
-            9
+            436,
+            484,
+            "-48",
+            11
           ]
         },
         {
           "rank": 12,
-          "team": "Chartres",
+          "team": "Saint-Raphaël",
           "values": [
-            14,
+            15,
             4,
             1,
-            9,
-            403,
-            452,
-            "-49",
+            10,
+            441,
+            503,
+            "-62",
             9
           ]
         },
         {
           "rank": 13,
-          "team": "Sélestat",
+          "team": "Chambéry",
           "values": [
-            14,
+            15,
             3,
-            2,
+            3,
             9,
-            402,
-            442,
-            "-40",
-            8
+            476,
+            503,
+            "-27",
+            9
           ]
         },
         {
           "rank": 14,
-          "team": "Chambéry",
+          "team": "Sélestat",
           "values": [
-            14,
-            2,
+            15,
             3,
-            9,
-            445,
-            477,
-            "-32",
-            7
+            2,
+            10,
+            434,
+            475,
+            "-41",
+            8
           ]
         },
         {
           "rank": 15,
           "team": "Cesson-Rennes",
           "values": [
-            14,
-            2,
+            15,
+            3,
             1,
             11,
-            418,
-            464,
-            "-46",
-            5
+            454,
+            496,
+            "-42",
+            7
           ]
         },
         {
           "rank": 16,
           "team": "Dunkerque",
           "values": [
-            14,
+            15,
             1,
             1,
-            12,
-            348,
-            420,
-            "-72",
+            13,
+            370,
+            449,
+            "-79",
             3
           ]
         }
       ],
-      "note": "Nantes devance Paris à la confrontation directe (32-26 le 11/12).",
+      "note": "Nantes devance Paris à la confrontation directe (32-26 le 11/12). Reprise début février, après le Mondial.",
       "sources": [
-        "https://www.teamchambe.com/equipe-premiere/classement/",
-        "https://hbcnantes.com/equipe-professionnelle/classement/",
-        "https://handnews.fr/championnat/lidl-starligue/",
-        "https://handnews.fr/2026/stl-j14-nantes-terrasse-paris-avec-un-ian-tarrafeta-xxl/",
-        "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/nantes/les-handballeurs-du-hbc-nantes-s-imposent-face-au-psg-et-prennent-la-tete-de-la-starligue-dans-un-hall-xxl-en-ebullition-8087788?at_locale=32",
-        "https://scorenco.com/hand/clubs/hbc-nantes-2jb0/1-10jp"
+        "https://pro.ccmhb.fr/pages/classement-12.html",
+        "https://scores24.live/en/handball/m-22-12-2026-tremblay-en-france-aix-prediction",
+        "https://www.ouest-france.fr/sport/handball/starligue/handball-starligue-vainqueur-de-nimes-avec-maitrise-le-psg-recolle-au-hbc-nantes-au-terme-de-la-phase-aller-4dc0b676-ff13-11f1-83ca-55352d6cd7ec",
+        "https://www.sofascore.com/fr/chartres-metropole-selestat-alsace-handball/kHcsJeK/",
+        "https://www.sofascore.com/handball/team/cesson-rennes-mhb/36937",
+        "https://www.montpellierhandball.com/daikin-starligue-le-mhb-finit-lannee-avec-le-sourire/",
+        "https://handnews.fr/2026/stl-j15-chambery-vainqueur-a-toulouse-montpellier-prend-sa-revanche-1-2/"
       ]
     },
     {

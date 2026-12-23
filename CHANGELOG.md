@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-12-23 · Classements (passage du soir)
+
+Clé `verified` au 23/12. Un seul tableau change : la Starligue, après sa 15e journée (fin de la phase aller, reprise début février).
+- Starligue (15e journée terminée) : le 22/12 Saint-Raphaël 27-33 Montpellier, Chambéry 31-26 Toulouse, Nantes 38-28 Limoges, Dunkerque 22-29 Saran, Tremblay 37-23 Aix ; le 23/12 Paris 37-33 Nîmes, Chartres 33-32 Sélestat, Caen 32-36 Cesson-Rennes.
+  - Montpellier reste 3e (20 → 22 pts). Nantes et Paris 28 pts (Nantes devant à la confrontation directe). Limoges 4e, Nîmes 5e et Tremblay 6e à 19 pts, Aix 7e (16), Saran 9e → 8e (15), Caen 8e → 9e (14), Toulouse 10e (13), Chartres 12e → 11e (11), Saint-Raphaël 11e → 12e et Chambéry 14e → 13e (9), Sélestat 13e → 14e (8), Cesson-Rennes 15e (7), Dunkerque 16e (3).
+  - Source 1, tableau complet : https://pro.ccmhb.fr/pages/classement-12.html
+  - Source 2 : https://scores24.live/en/handball/m-22-12-2026-tremblay-en-france-aix-prediction (rangs 4 à 9, matchs, buts et points identiques) ; pour les autres équipes, tableau vérifié de la 14e journée plus les résultats de la 15e, qui redonnent exactement les points et les buts de la source 1 : https://www.ouest-france.fr/sport/handball/starligue/handball-starligue-vainqueur-de-nimes-avec-maitrise-le-psg-recolle-au-hbc-nantes-au-terme-de-la-phase-aller-4dc0b676-ff13-11f1-83ca-55352d6cd7ec (Paris – Nîmes, Nantes et Paris à 28 pts, Limoges 4e et Nîmes 5e), https://www.sofascore.com/fr/chartres-metropole-selestat-alsace-handball/kHcsJeK/ (Chartres – Sélestat), https://www.sofascore.com/handball/team/cesson-rennes-mhb/36937 (Caen – Cesson-Rennes), https://www.montpellierhandball.com/daikin-starligue-le-mhb-finit-lannee-avec-le-sourire/ et https://handnews.fr/2026/stl-j15-chambery-vainqueur-a-toulouse-montpellier-prend-sa-revanche-1-2/ (résultats du 22/12).
+- Ligue 2 (trêve), Top 14 (13e journée le 27/12), Champions Cup (poule 4), Ligue A volley (après la 12e journée), Ligue des champions CEV (poule B), Division 2 hockey (après la 12e journée) : aucun match depuis le dernier passage, tableaux inchangés. Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-23 · Mise à jour hebdo
 
 Calendrier (`data/matches.json`, `verified` au 23/12)
