@@ -1,5 +1,32 @@
 # Journal des mises à jour
 
+## 2026-12-23 · Mise à jour hebdo
+
+Calendrier (`data/matches.json`, `verified` au 23/12)
+- Scores :
+  - Montpellier 0-3 Nice (volley, Coupe de France, quart de finale, 15/12 ; 22-25, 21-25, 18-25 ; Montpellier éliminé). Sources : Midi Libre (cité au passage du 16/12) et https://www.nicepremium.fr/sports/coupe-france-volley-nice-demi-finale-cannes-elimine-15-decembre-2026/
+  - Montpellier 1-3 Tourcoing (volley, Ligue A, 18/12). Sources : https://spikelive.fr/ligue/lam/calendrier et https://volleybox.net/montpellier-volley-t1664/matches (aussi https://www.365scores.com/en-uk/volleyball/match/pro-a-5712/montpellier-tourcoing-15921-15927-5712)
+  - Vipers 4-2 Annecy (hockey, D2, 19/12). Sources : https://www.hockeyfrance.com/competitions/2026/12/19/d2-j12-les-resultats-de-la-derniere-journee/ et https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/-5xo9 (consultés au passage du 20/12)
+  - MHSC 4-2 La Tamponnaise (Coupe de France, 32e de finale, 19/12). Sources : https://www.mediaterranee.com/2072026-montpellier-bat-la-tamponnaise-4-2-apres-avoir-tremble-la-mosson.html et https://imazpress.com/toute-l-actu/coupe-de-france-defaite-tamponnaise
+- Coupe de France foot, 16e de finale : Nîmes Olympique – Montpellier, week-end des 9-10/01, chez Nîmes (https://morning-foot.com/coupe-de-france/coupe-de-france-tirage-16es-finale-2027/). Match à l'extérieur, non ajouté.
+- Coupe de France hand : MHB éliminé en quart à Saint-Raphaël (34-31) le 18/12 (https://www.psg.fr/content/coupe-de-france-caisse-depargne-handball-les-resultats-des-quarts-de-finale-paris-saint-germain-2026-2027/). Rien à ajouter.
+- Volley – Ziraat Bankası (09/02) : 19h30 confirmé (`time_ok` false → true). Sources : https://www.mhscvolley.com/ et https://www.volleyball.it/2026/12/08/notizie/argomenti/risultati/articolo/champions-league-maschile-202627-il-calendario-completo-delle-cinque-pool.html
+- Volley – Dinamo Bucarest (17/02) : 19h30 confirmé (`time_ok` false → true), mêmes deux sources. Volleybox indique encore le 16/02 (horaire aberrant à 03:00), seul contre deux.
+- MHB – Limoges (Ligue européenne, barrage aller, 16/02) : 20h45 confirmé (`time_ok` false → true), lieu FDI Stadium renseigné. Sources : https://www.eurohandball.com/media/d34n1fsa/elm-schedule-po_26_27_091226.pdf (EHF) et https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier. Sportschau (https://www.sportschau.de/live-und-ergebnisse/handball/ehf-european-league/ma12708238/montpellier-hb_limoges-hand-87/info) et JDS donnent encore le 09/02, contredits par l'EHF : date conservée.
+- Reconfirmés sans changement (sources mises à jour) :
+  - MHR – Bayonne 27/12 16h00 : https://www.montpellier-rugby.com/equipes/equipe-pro/calendrier/match/mhr-vs-bayonne-2 ; https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html ; https://www.rugbypass.com/fr/live/bayonne-vs-montpellier/?g=948016 (15h00 UTC)
+  - Volley – Sète 30/12 18h00 : https://spikelive.fr/ligue/lam/calendrier ; https://www.herault-tourisme.com/fr/fiche/fetes-et-manifestations/volley-mhsc-vb-vs-sete-castelnau-le-lez_TFOFMALAR034V52VWS0/. Volleybox indique 19:00, seul contre deux, non retenu.
+  - MHSC – Guingamp 02/01 19h00 : https://ligue1.com/fr/articles/l1_article_6053-programmation-tv-j16-l2-2627 (LFP) ; https://sports.orange.fr/football/ligue-2/calendrier-resultats-16eme-journee.html
+  - Volley – Perugia 05/01 21h00 : https://www.mhscvolley.com/ ; https://www.volleyball.it/2026/12/08/notizie/argomenti/risultati/articolo/champions-league-maschile-202627-il-calendario-completo-delle-cinque-pool.html ; https://www.sirsafetyperugia.it/cev/. Volleybox donne 19:00 UTC (20h00), seul contre trois et horaires manifestement par défaut, non retenu.
+  - Volley – Saint-Nazaire 08/01 20h00, – Royan 24/01 17h00, – Poitiers 02/02 20h00 : https://spikelive.fr/ligue/lam/calendrier ; https://volleybox.net/montpellier-volley-t1664/matches (19:00 UTC pour Saint-Nazaire et Poitiers). Volleybox indique encore le 22/01 pour Royan (calendrier initial), comme déjà noté.
+  - MHR – Northampton 09/01 18h30 : https://www.rugbypass.com/fr/live/montpellier-vs-northampton/?g=952118 (11h30 CST) ; https://www.skysports.com/rugby-union/montpellier-vs-northampton/113445 (17h30 GMT)
+  - MHSC – Clermont 15/01 20h00 et – Rodez 29/01 20h00 : programmation LFP déjà citée, sans contradiction trouvée.
+- Toujours non confirmés : MHR – Stade Français (15e journée, pas encore programmée par la LNR : seule la J14 est publiée, https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j14), Vipers – Dijon 16/01 (horaire : Graden seul, 18h00), Vipers – Roanne 06/02 (club seul), MHSC – Reims (J20 non programmée ; https://www.sport-flash.com/sports/football/fr/calendar/2027-02-12/ligue-2-2026-2027 indique le 13/02 sans horaire, seul).
+
+Grands Prix (`data/gp.json`, `verified` au 23/12) : aucun changement. Les trois prochains week-ends (MotoGP Thaïlande 05-07/03, F1 Bahreïn et MotoGP Qatar 12-14/03, F1 Arabie saoudite 19-21/03) : aucune modification officielle trouvée ; horaires des essais et qualifications MotoGP toujours non publiés.
+
+Classements (`data/standings.json`, `verified` au 23/12) : aucun match des compétitions suivies terminé depuis le passage du 22/12 au soir (Starligue : fin de la 15e journée ce 23/12). Tableaux inchangés.
+
 ## 2026-12-22 · Classements (passage du soir)
 
 Clé `verified` au 22/12. Un seul tableau change : la Ligue A volley, après sa 12e journée.
