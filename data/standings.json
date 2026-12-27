@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-26",
+  "verified": "2026-12-27",
   "competitions": [
     {
       "id": "ligue2",
@@ -297,90 +297,90 @@
         "Diff",
         "Pts"
       ],
-      "as_of": "Après la 12e journée",
+      "as_of": "Après la 13e journée (fin de la phase aller)",
       "verified": true,
       "rows": [
         {
           "rank": 1,
           "team": "Section Paloise",
           "values": [
-            12,
-            9,
+            13,
+            10,
             0,
             3,
-            458,
-            307,
-            "+151",
-            42
+            488,
+            333,
+            "+155",
+            46
           ]
         },
         {
           "rank": 2,
           "team": "Stade Toulousain",
           "values": [
-            12,
-            8,
+            13,
+            9,
             0,
             4,
-            356,
-            288,
-            "+68",
-            38
+            387,
+            294,
+            "+93",
+            43
           ]
         },
         {
           "rank": 3,
-          "team": "Lyon (LOU)",
+          "team": "Montpellier",
           "values": [
-            12,
+            13,
             8,
             0,
-            4,
-            374,
-            330,
-            "+44",
-            36
+            5,
+            371,
+            266,
+            "+105",
+            38
           ]
         },
         {
           "rank": 4,
-          "team": "Montpellier",
+          "team": "Bordeaux-Bègles",
           "values": [
-            12,
-            7,
+            13,
+            8,
             0,
             5,
-            344,
-            253,
-            "+91",
-            33
+            371,
+            284,
+            "+87",
+            37
           ]
         },
         {
           "rank": 5,
-          "team": "Bordeaux-Bègles",
+          "team": "Lyon (LOU)",
           "values": [
-            12,
-            7,
+            13,
+            8,
             0,
             5,
-            326,
-            267,
-            "+59",
-            32
+            389,
+            347,
+            "+42",
+            37
           ]
         },
         {
           "rank": 6,
           "team": "Toulon",
           "values": [
-            12,
+            13,
             6,
             0,
-            6,
-            288,
-            271,
-            "+17",
+            7,
+            294,
+            302,
+            "-8",
             31
           ]
         },
@@ -388,13 +388,13 @@
           "rank": 7,
           "team": "Bayonne",
           "values": [
-            12,
+            13,
             6,
             0,
-            6,
-            380,
-            363,
-            "+17",
+            7,
+            393,
+            390,
+            "+3",
             30
           ]
         },
@@ -402,108 +402,108 @@
           "rank": 8,
           "team": "Clermont",
           "values": [
-            12,
+            13,
             6,
             0,
-            6,
-            298,
-            300,
-            "-2",
-            28
+            7,
+            324,
+            330,
+            "-6",
+            29
           ]
         },
         {
           "rank": 9,
-          "team": "Stade Rochelais",
+          "team": "Stade Français",
           "values": [
-            12,
+            13,
             6,
-            0,
+            1,
             6,
-            280,
-            314,
-            "-34",
-            26
+            329,
+            379,
+            "-50",
+            29
           ]
         },
         {
           "rank": 10,
-          "team": "Stade Français",
+          "team": "Stade Rochelais",
           "values": [
-            12,
-            5,
-            1,
+            13,
             6,
-            290,
-            342,
-            "-52",
-            25
+            0,
+            7,
+            310,
+            346,
+            "-36",
+            27
           ]
         },
         {
           "rank": 11,
           "team": "Racing 92",
           "values": [
-            12,
+            13,
             5,
             0,
-            7,
-            305,
-            371,
-            "-66",
-            23
+            8,
+            342,
+            410,
+            "-68",
+            24
           ]
         },
         {
           "rank": 12,
-          "team": "Castres",
+          "team": "Perpignan",
           "values": [
-            12,
+            13,
             4,
             0,
-            8,
-            235,
-            333,
-            "-98",
-            19
+            9,
+            332,
+            459,
+            "-127",
+            20
           ]
         },
         {
           "rank": 13,
-          "team": "Perpignan",
+          "team": "Vannes",
           "values": [
-            12,
-            3,
-            0,
-            9,
-            315,
-            444,
-            "-129",
-            16
+            13,
+            4,
+            1,
+            8,
+            324,
+            388,
+            "-64",
+            20
           ]
         },
         {
           "rank": 14,
-          "team": "Vannes",
+          "team": "Castres",
           "values": [
-            12,
-            3,
-            1,
-            8,
-            292,
-            358,
-            "-66",
-            16
+            13,
+            4,
+            0,
+            9,
+            252,
+            378,
+            "-126",
+            19
           ]
         }
       ],
       "note": "",
       "sources": [
         "https://rugbypass.com/top-14/standings",
-        "https://itsrugby.fr/competitions/top-14/",
-        "https://top14.lnr.fr/actualite/j12-de-top-14-l-aviron-bayonnais-s-offre-un-large-succes-sur-l-usa-perpignan-68-27",
-        "https://vibrez-rugby.com/bordeaux-begles-pau-en-direct-3/",
-        "https://www.rugbypass.com/fr/news/top-14-2026-2027-journee-12-resultats-stats/"
+        "https://wetalkrugby.com/fr/competition/top-14/tables/",
+        "https://www.xvovalie.com/castres-ubb-17-45-six-essais-le-co-lanterne-rouge/",
+        "https://www.rugby-addict.com/fr/article/general/replay-mhr-bayonne-maladroit-montpellier-s-arrache-pour-s-offrir-le-bonus-offensif-et-le-podium-pour-cloturer-l-annee/6b3147f993243fb3d105529a",
+        "https://vibrez-rugby.com/toulouse-toulon-en-direct-3/"
       ]
     },
     {

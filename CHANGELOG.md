@@ -1,5 +1,15 @@
 # Journal des mises à jour
 
+## 2026-12-27 · Classements (passage du soir)
+
+Clé `verified` au 27/12. Un seul tableau change : le Top 14, après sa 13e journée (fin de la phase aller), jouée en entier le 27/12.
+- Résultats : Pau 30-26 Clermont, Perpignan 17-15 Lyon, Vannes 32-30 La Rochelle, Castres 17-45 Bordeaux-Bègles (bonus offensif), Montpellier 27-13 Bayonne (bonus offensif), Racing 92 37-39 Stade Français, Toulouse 31-6 Toulon (bonus offensif).
+  - Montpellier passe de 4e à 3e (33 → 38 pts). Pau 1er (46), Toulouse 2e (43), Bordeaux-Bègles 4e et Lyon 5e (37), Toulon 6e (31), Bayonne 7e (30), Clermont 8e et Stade Français 9e (29), La Rochelle 10e (27), Racing 92 11e (24), Perpignan 12e et Vannes 13e (20), Castres 14e (19).
+  - Source 1, tableau complet avec bonus : https://rugbypass.com/top-14/standings
+  - Source 2 : tableau vérifié de la 12e journée plus les résultats de la 13e, qui redonnent exactement les matchs, points marqués et encaissés de la source 1 : https://wetalkrugby.com/fr/competition/top-14/tables/ (scores et points pour/contre identiques ; ce site ne compte pas les bonus, ses points ne sont donc pas utilisés). Bonus offensifs : https://www.rugby-addict.com/fr/article/general/replay-mhr-bayonne-maladroit-montpellier-s-arrache-pour-s-offrir-le-bonus-offensif-et-le-podium-pour-cloturer-l-annee/6b3147f993243fb3d105529a (Montpellier), https://www.xvovalie.com/castres-ubb-17-45-six-essais-le-co-lanterne-rouge/ et https://www.rugbyscope.fr/top-14-lubb-retrouve-des-couleurs-et-simpose-avec-le-bonus-offensif-a-castres/ (UBB ; xvovalie donne aussi Pau 46, Montpellier 38, UBB et Lyon 37, Castres 19), https://vibrez-rugby.com/toulouse-toulon-en-direct-3/ (Toulouse). Bonus défensifs (défaite de 5 points ou moins) : Clermont, Lyon, La Rochelle, Racing 92.
+  - Égalités Clermont/Stade Français (29) et Perpignan/Vannes (20) : ordre de rugbypass, cohérent avec la différence de points.
+- Ligue 2 (trêve, reprise le 02/01), Champions Cup (poule 4), Starligue (après la 15e journée), Ligue A volley (après la 12e journée), Ligue des champions CEV (poule B), Division 2 hockey (après la 12e journée) : aucun match depuis le dernier passage, tableaux inchangés. Ligue des champions EHF : phase de groupes terminée, non reconsultée.
+
 ## 2026-12-26 · Classements (passage du soir)
 
 Clé `verified` au 26/12. Aucun tableau ne change : aucun match des compétitions suivies le 26/12.
