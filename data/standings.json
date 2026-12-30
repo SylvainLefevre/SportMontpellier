@@ -944,28 +944,28 @@
         "Sets",
         "Pts"
       ],
-      "as_of": "Après la 12e journée",
+      "as_of": "Après la 13e journée",
       "verified": true,
       "rows": [
         {
           "rank": 1,
-          "team": "Tourcoing",
+          "team": "Toulouse",
           "values": [
-            12,
+            13,
             10,
-            2,
-            "34-15",
-            29
+            3,
+            "34-14",
+            32
           ]
         },
         {
           "rank": 2,
-          "team": "Toulouse",
+          "team": "Tourcoing",
           "values": [
-            12,
-            9,
+            13,
+            10,
             3,
-            "31-14",
+            "35-18",
             29
           ]
         },
@@ -973,10 +973,10 @@
           "rank": 3,
           "team": "Tours",
           "values": [
-            12,
+            13,
             10,
-            2,
-            "32-17",
+            3,
+            "33-20",
             28
           ]
         },
@@ -984,87 +984,87 @@
           "rank": 4,
           "team": "Cannes",
           "values": [
-            12,
-            9,
+            13,
+            10,
             3,
-            "29-17",
-            25
+            "32-19",
+            27
           ]
         },
         {
           "rank": 5,
           "team": "Chaumont",
           "values": [
-            12,
-            8,
+            13,
+            9,
             4,
-            "27-17",
-            24
+            "30-18",
+            27
           ]
         },
         {
           "rank": 6,
           "team": "Nice",
           "values": [
-            12,
+            13,
             8,
-            4,
-            "28-19",
-            24
+            5,
+            "30-22",
+            25
           ]
         },
         {
           "rank": 7,
           "team": "Poitiers",
           "values": [
-            12,
+            13,
+            7,
             6,
-            6,
-            "25-24",
-            18
+            "28-25",
+            21
           ]
         },
         {
           "rank": 8,
           "team": "Montpellier",
           "values": [
-            12,
+            13,
             5,
-            7,
-            "22-24",
-            16
+            8,
+            "24-27",
+            17
           ]
         },
         {
           "rank": 9,
           "team": "Saint-Nazaire",
           "values": [
-            12,
+            13,
             5,
-            7,
-            "19-26",
-            13
+            8,
+            "21-29",
+            14
           ]
         },
         {
           "rank": 10,
           "team": "Sète",
           "values": [
-            12,
-            3,
+            13,
+            4,
             9,
-            "17-28",
-            11
+            "20-30",
+            13
           ]
         },
         {
           "rank": 11,
           "team": "Narbonne",
           "values": [
-            12,
+            13,
             4,
-            8,
-            "16-28",
+            9,
+            "16-31",
             10
           ]
         },
@@ -1072,10 +1072,10 @@
           "rank": 12,
           "team": "Plessis-Robinson",
           "values": [
-            12,
+            13,
             2,
-            10,
-            "13-31",
+            11,
+            "14-34",
             9
           ]
         },
@@ -1083,33 +1083,31 @@
           "rank": 13,
           "team": "Royan",
           "values": [
-            12,
-            2,
+            13,
+            3,
             10,
-            "13-34",
-            6
+            "16-36",
+            8
           ]
         },
         {
           "rank": 14,
           "team": "Paris",
           "values": [
-            12,
-            3,
+            13,
+            4,
             9,
-            "15-27",
-            4
+            "18-28",
+            7
           ]
         }
       ],
-      "note": "Paris : 6 points retirés par la DNACG (décision du 20/12), rétrogradé à titre conservatoire et exclu des phases finales.",
+      "note": "Paris : 6 points retirés par la DNACG (décision du 20/12), rétrogradé à titre conservatoire et exclu des phases finales. Cannes devance Chaumont au nombre de victoires.",
       "sources": [
-        "https://spikelive.fr/ligue/lam/calendrier",
-        "https://spikelive.fr/ligue/lam",
-        "https://volstar.live/club/plessis-robinson",
-        "https://m.aiscore.com/volleyball/tournament-ligue-a/yzrkn9ilnzbjqle",
-        "https://www.365scores.com/fr/volleyball/team/nice-vb-15924/standings",
-        "https://www.nicepremium.fr/sports/resultats-sportifs-cote-azur-22-decembre-2026/",
+        "https://spikelive.fr/resultats?ligue=lam",
+        "https://spikelive.fr/rencontre/2026-27/D1M087",
+        "https://www.sofascore.com/en-us/volleyball/tournament/france/ligue-a/833",
+        "https://www.365scores.com/volleyball/team/montpellier-15921/standings",
         "https://www.ouest-france.fr/sport/volley/volley-retrogradation-a-titre-conservatoire-retrait-de-six-points-paris-18-fois-champion-de-france-lourdement-sanctionne-par-la-dnacg-4a704502-fcbd-11f1-ac39-07ca3283b1bc"
       ]
     },

@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 2026-12-30 · Classements (passage du soir)
+
+Clé `verified` au 30/12. Un seul tableau change : la Ligue A volley, après sa 13e journée, jouée en entier le 30/12.
+- Résultats : Montpellier 2-3 Sète (23-25, 18-25, 26-24, 25-21, 13-15), Tours 1-3 Poitiers, Cannes 3-2 Nice, Narbonne 0-3 Toulouse, Chaumont 3-1 Tourcoing, Paris 3-1 Plessis-Robinson, Saint-Nazaire 2-3 Royan.
+- Montpellier reste 8e, 16 → 17 pts. Toulouse passe 1er (32 pts) devant Tourcoing (29) et Tours (28) ; Cannes 4e devant Chaumont (27 pts chacun, départagés au nombre de victoires) ; Royan (8 pts) repasse devant Paris (7 pts après le retrait de 6 points).
+- Concordance : les six premiers scores et le match Montpellier – Sète par SpikeLive (données LNV), qui n'avait pas encore Saint-Nazaire – Royan ; tableau complet identique (ordre, points, sets) chez Sofascore et 365scores, qui n'appliquent pas la pénalité de Paris (13 pts affichés, 7 après retrait). Sources : https://spikelive.fr/resultats?ligue=lam ; https://spikelive.fr/rencontre/2026-27/D1M087 ; https://www.sofascore.com/en-us/volleyball/tournament/france/ligue-a/833 ; https://www.365scores.com/volleyball/team/montpellier-15921/standings
+- Ligue 2 (après la 15e journée, reprise le 02/01), Top 14 (après la 13e journée), Champions Cup (poule 4), Starligue (après la 15e journée), Ligue des champions EHF (phase de groupes terminée), Ligue des champions CEV (poule B, Montpellier – Perugia le 05/01) : aucun match depuis le passage précédent, tableaux inchangés.
+- Division 2 hockey : aucun résultat depuis le 20/12, Vipers toujours 1ers avec 31 pts (https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9).
+
 ## 2026-12-30 · Mise à jour hebdo
 
 Calendrier (`data/matches.json`, `verified` au 30/12)
