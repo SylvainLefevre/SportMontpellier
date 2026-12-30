@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "verified": "2026-12-23",
+  "verified": "2026-12-30",
   "matches": [
     {
       "date": "2026-08-08",
@@ -656,12 +656,11 @@
       "venue": "",
       "date_ok": true,
       "time_ok": true,
-      "score": "",
+      "score": "27-13",
       "note": "13e journée (Boxing Day), programmée par la LNR le dimanche 27/12 à 16h00 (Canal+ Live)",
       "sources": [
-        "https://www.montpellier-rugby.com/equipes/equipe-pro/calendrier/match/mhr-vs-bayonne-2",
-        "https://www.allrugby.com/news/top-14-2027-j13-programmation-3924.html",
-        "https://www.rugbypass.com/fr/live/bayonne-vs-montpellier/?g=948016"
+        "https://vibrez-rugby.com/top-14-montpellier-dompte-bayonne-en-seconde-periode-et-decroche-le-bonus-offensif/",
+        "https://pensebet.com/rugby-montpellier-bayonne-27-13-bonus-top-14/"
       ]
     },
     {
@@ -676,8 +675,8 @@
       "score": "",
       "note": "Boxing Day",
       "sources": [
-        "https://spikelive.fr/ligue/lam/calendrier",
-        "https://www.herault-tourisme.com/fr/fiche/fetes-et-manifestations/volley-mhsc-vb-vs-sete-castelnau-le-lez_TFOFMALAR034V52VWS0/"
+        "https://www.herault-tourisme.com/fr/fiche/fetes-et-manifestations/volley-mhsc-vb-vs-sete-castelnau-le-lez_TFOFMALAR034V52VWS0/",
+        "https://www.365scores.com/en-us/volleyball/team/montpellier-15921"
       ]
     },
     {
@@ -771,25 +770,27 @@
       "date_ok": true,
       "time_ok": false,
       "score": "",
-      "note": "Horaire non publié par le club ; l'agenda Graden indique 18h00, à recouper",
+      "note": "Horaire non publié par le club ; Graden indique 18h00, events4you 19h00 : désaccord",
       "sources": [
         "https://www.montpellier-vipers.com/prochains-matchs-vipers/",
-        "https://www.graden.fr/event/montpellier-dijon-m-2027"
+        "https://www.graden.fr/event/montpellier-dijon-m-2027",
+        "https://events4you.app/evenements/clubs/ducs-de-dijon/"
       ]
     },
     {
       "date": "2027-01-23",
       "sport": "rugby",
-      "time": "",
+      "time": "16h35",
       "opponent": "Stade Français",
       "competition": "Top 14",
       "venue": "",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "15e journée, samedi 23/01 selon la LNR (non encore programmée, jour et horaire à confirmer)",
+      "note": "15e journée, programmée par la LNR le samedi 23/01 à 16h35 (Canal+ Live)",
       "sources": [
-        "https://www.tv-direct.fr/sport-direct/rugby/"
+        "https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j15",
+        "https://www.allrugby.com/news/top-14-2027-j15-programmation-3962.html"
       ]
     },
     {
@@ -889,19 +890,19 @@
       ]
     },
     {
-      "date": "2027-02-12",
+      "date": "2027-02-13",
       "sport": "foot",
-      "time": "",
+      "time": "14h00",
       "opponent": "Reims",
       "competition": "Ligue 2",
       "venue": "Stade de la Mosson",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "Date de la journée, pas encore programmée par la LFP",
+      "note": "21e journée, programmée par la LFP le samedi 13/02 à 14h00 (beIN SPORTS 1)",
       "sources": [
-        "https://www.liguesdefoot.fr/en/championnats/2026-2027/national/ligue-2.md",
-        "https://www.jds.fr/artistes/montpellier-hsc-12956_N"
+        "https://ligue1.com/fr/articles/l1_article_6202-",
+        "https://www.fotmob.com/matches/reims-vs-montpellier/3c42ca"
       ]
     },
     {
@@ -974,13 +975,13 @@
       "opponent": "PSG",
       "competition": "Starligue",
       "venue": "Sud de France Arena",
-      "date_ok": false,
-      "time_ok": false,
+      "date_ok": true,
+      "time_ok": true,
       "score": "",
-      "note": "18e journée. Dimanche 21/02 à 17h00 selon le club ; le PSG affiche encore le vendredi 19/02 « à confirmer »",
+      "note": "18e journée, dimanche (Sud de France Arena)",
       "sources": [
         "https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier",
-        "https://www.psg.fr/en/handball/fixtures/season/2026-27"
+        "https://www.psg.fr/handball/calendrier?period=Feb"
       ]
     },
     {

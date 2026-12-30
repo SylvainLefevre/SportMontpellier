@@ -1,5 +1,24 @@
 # Journal des mises à jour
 
+## 2026-12-30 · Mise à jour hebdo
+
+Calendrier (`data/matches.json`, `verified` au 30/12)
+- Score : Montpellier 27-13 Bayonne (rugby, Top 14, 13e journée, 27/12, bonus offensif). Sources : https://vibrez-rugby.com/top-14-montpellier-dompte-bayonne-en-seconde-periode-et-decroche-le-bonus-offensif/ ; https://pensebet.com/rugby-montpellier-bayonne-27-13-bonus-top-14/ (aussi le widget de https://www.rugbypass.com/live/bayonne-vs-montpellier/stats/?g=948016).
+- MHR – Stade Français (15e journée) : programmé par la LNR le samedi 23/01 à 16h35 (Canal+ Live). Horaire vide → 16h35, `date_ok` et `time_ok` false → true. Sources : https://top14.lnr.fr/calendrier-et-resultats/2026-2027/j15 ; https://www.allrugby.com/news/top-14-2027-j15-programmation-3962.html (publié le 28/12).
+- MHSC – Reims (Ligue 2, 21e journée) : date 12/02 → samedi 13/02, horaire vide → 14h00 (beIN SPORTS 1), `date_ok` et `time_ok` false → true. Sources : https://ligue1.com/fr/articles/l1_article_6202- (LFP, programmation J21) ; https://www.fotmob.com/matches/reims-vs-montpellier/3c42ca (13:00 UTC).
+- MHB – PSG (Starligue, 18e journée, 21/02) : le PSG affiche désormais le dimanche 21/02 à 17h00 à la Sud de France Arena, comme le club. `date_ok` et `time_ok` false → true, note mise à jour. Sources : https://www.psg.fr/handball/calendrier?period=Feb ; https://www.montpellierhandball.com/fr/l-equipe-pro/calendrier.
+- Volley – Sète 30/12 18h00 : reconfirmé. Sources : https://www.herault-tourisme.com/fr/fiche/fetes-et-manifestations/volley-mhsc-vb-vs-sete-castelnau-le-lez_TFOFMALAR034V52VWS0/ ; https://www.365scores.com/en-us/volleyball/team/montpellier-15921 (17:00 UTC). 365scores confirme aussi Saint-Nazaire 08/01 (19:00 UTC = 20h00) ; il donne Perugia 05/01 à 18:00 (19h00), seul contre trois sources (21h00), non retenu.
+- MHSC – Guingamp 02/01 19h00 : reconfirmé par https://www.herault-tourisme.com/fr/fiche/fetes-et-manifestations/football-mhsc-vs-ea-guingamp-montpellier_TFOFMALAR034V52VRER/ (en plus de la programmation LFP déjà citée). MHSC – Rodez 29/01 20h00 : programmation LFP J19 reconsultée (https://ligue1.com/fr/articles/l1_article_6163-), inchangé.
+- Vipers – Dijon 16/01 : désaccord sur l'horaire, Graden 18h00 contre events4you 19h00 (https://events4you.app/evenements/clubs/ducs-de-dijon/), le club ne publie pas d'heure (https://www.montpellier-vipers.com/prochains-matchs-vipers/). `time_ok` reste false, note mise à jour.
+- Toujours non confirmés : Vipers – Roanne 06/02 (date donnée par le club seul ; scorenco et Sofascore n'affichent aucun match à venir), horaire de Vipers – Dijon.
+- Autres matchs des 6 prochaines semaines (Perugia 05/01, Saint-Nazaire 08/01, Northampton 09/01, Clermont 15/01, Royan 24/01, Poitiers 02/02, Tremblay 07/02, Ziraat Bankası 09/02) : aucune contradiction nouvelle trouvée, valeurs confirmées conservées.
+
+Grands Prix (`data/gp.json`, `verified` au 30/12)
+- F1 Arabie saoudite (19-21/03) : note complétée. Des médias évoquent un échange avec le Qatar (Lusail le 21/03, Djeddah le 05/12), non officiel : https://www.sportbible.com/formula-1/fia-f1-2027-calendar-change-report-462645-20261228 ; https://bvmsports.com/2026/12/28/f1-2027-calendar-change-rumor-saudi-qatar-swap-considered/. Dates et horaires conservés.
+- MotoGP Thaïlande (05-07/03) : horaires des essais et qualifications toujours non publiés (https://www.motogp.com/pt/calendar/2027/event/thailand/8ab8c4e8-5069-499c-a330-42176595b117 ; https://www.motorcycles.news/en/event/motogp-thailand-grand-prix-2027/). F1 Bahreïn et MotoGP Qatar (12-14/03) : aucun changement officiel.
+
+Classements (`data/standings.json`, `verified` au 30/12) : aucun match des compétitions suivies depuis le passage du 29/12 au soir. Tableaux inchangés (Division 2 hockey reconsultée : https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9, Vipers 1ers avec 31 pts). Ligue A : Montpellier – Sète ce 30/12 au soir, à intégrer au prochain passage.
+
 ## 2026-12-29 · Classements (passage du soir)
 
 Clé `verified` au 29/12. Aucun tableau ne change : aucun match des compétitions suivies depuis le passage du 28/12.
