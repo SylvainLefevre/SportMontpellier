@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 2026-12-31 · Classements (passage du soir)
+
+Clé `verified` au 31/12. Aucun tableau ne change : aucun match des compétitions suivies depuis le passage du 30/12.
+- Ligue 2 (après la 15e journée, reprise le 02/01), Top 14 (après la 13e journée), Champions Cup (poule 4), Starligue (après la 15e journée), Ligue des champions EHF (phase de groupes terminée), Ligue des champions CEV (poule B, Montpellier – Perugia le 05/01) : tableaux inchangés.
+- Ligue A volley : toujours après la 13e journée, tableau identique chez Sofascore (Montpellier 8e, 17 pts) : https://www.sofascore.com/en-us/volleyball/tournament/france/ligue-a/833
+- Division 2 hockey : aucun résultat ni match à venir (« Repos »), Vipers toujours 1ers avec 31 pts, classement de la poule identique : https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9
+
 ## 2026-12-30 · Classements (passage du soir)
 
 Clé `verified` au 30/12. Un seul tableau change : la Ligue A volley, après sa 13e journée, jouée en entier le 30/12.
