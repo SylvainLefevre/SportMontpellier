@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 2027-01-01 · Classements (passage du soir)
+
+Clé `verified` au 01/01. Aucun tableau ne change : aucun match des compétitions suivies le jour de l'An.
+- Ligue 2 (après la 15e journée, reprise le 02/01 avec Montpellier – Guingamp), Top 14 (après la 13e journée), Champions Cup (poule 4), Starligue (après la 15e journée), Ligue des champions EHF (phase de groupes terminée), Ligue A volley (après la 13e journée), Ligue des champions CEV (poule B, Montpellier – Perugia le 05/01) : tableaux inchangés.
+- Division 2 hockey : aucun résultat nouveau trouvé, Vipers toujours 1ers avec 31 pts. Les copies de scorenco (https://scorenco.com/hockey-sur-glace/clubs/vipers-de-montpellier-3epe/1-5xo9) et de Sofascore (https://www.sofascore.com/volleyball/tournament/france/ligue-a/833) servies ce soir étaient anciennes (26/10 et 28/12), non utilisées.
+
 ## 2026-12-31 · Classements (passage du soir)
 
 Clé `verified` au 31/12. Aucun tableau ne change : aucun match des compétitions suivies depuis le passage du 30/12.
